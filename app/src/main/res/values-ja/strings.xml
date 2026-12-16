@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TV Ambience</string>
+    <string name="brand_tagline">4K アンビエント＆サウンド体験</string>
+    <string name="home_play_hint">OKを押して再生</string>
+    <string name="home_browse_hint">リモコンの方向キーでテーマを探索</string>
+
+    <string name="mood_all">すべて</string>
+    <string name="mood_cozy_lounge">くつろぎ＆ラウンジ</string>
+    <string name="mood_nature_seasons">自然＆季節</string>
+    <string name="mood_animals">動物</string>
+    <string name="mood_cosmos_epic">宇宙＆壮大</string>
+
+    <string name="shelf_favorites">お気に入り</string>
+    <string name="shelf_recents">最近の視聴</string>
+    <string name="home_surprise_action">おまかせ</string>
+    <string name="home_slideshow_subtitle_fmt">このテーマの%dシーンが設定時間でシネマティックに切り替わります。</string>
+    <string name="home_slideshow_badge_fmt">%dシーン スライドショー</string>
+    <string name="home_music_count_fmt">%d曲</string>
+    <string name="home_slideshow_play_hint">OKでスライドショー開始</string>
+    <string name="home_count_scenes_fmt">•  %d シーン</string>
+    <string name="home_count_video_image_fmt">•  %1$d 動画 • %2$d 写真</string>
+    <string name="slideshow_auto_count_fmt">自動切替 • %d シーン</string>
+    <string name="home_drawer_title">テーマ</string>
+    <string name="home_drawer_hint">選択: OK  •  閉じる: ▶ / 戻る</string>
+    <string name="home_drawer_edge_hint">◀ メニュー</string>
+    <string name="home_drawer_settings">設定</string>
+    <string name="home_drawer_settings_subtitle">音声・スライド・画面</string>
+    <string name="home_settings_title">スライド＆環境設定</string>
+    <string name="home_settings_subtitle">すべてのシーンとスライドの既定設定</string>
+    <string name="home_settings_display_section">スライド＆表示</string>
+    <string name="modal_back_close_hint">閉じる: 戻る</string>
+
+    <string name="badge_video">動画</string>
+    <string name="badge_image">画像</string>
+    <string name="badge_silent">無音</string>
+
+    <string name="audio_mode_silent">消音</string>
+    <string name="audio_mode_ambience">環境音のみ</string>
+    <string name="audio_mode_music">音楽のみ</string>
+    <string name="audio_mode_both">環境音＋音楽</string>
+
+    <string name="volume_ambience_default">環境音</string>
+    <string name="volume_music_prefix">音楽</string>
+    <string name="change_music">音楽を変更</string>
+
+    <string name="slideshow_single">静止画</string>
+    <string name="slideshow_playing">スライド再生中</string>
+    <string name="slideshow_start_card">スライドショー</string>
+    <string name="slideshow_interval_fmt">%d秒</string>
+    <string name="slideshow_play_action">スライド開始</string>
+    <string name="slideshow_pause_action">写真で停止</string>
+
+    <string name="sleep_timer_off">オフ</string>
+    <string name="sleep_timer_minutes">%d分</string>
+    <string name="clock_toggle">時計</string>
+    <string name="back_to_home">メインへ</string>
+
+    <string name="player_audio_mixer">音声＆音楽</string>
+    <string name="player_scenes">シーン</string>
+    <string name="player_settings">設定</string>
+    <string name="player_favorite_add">お気に入りに追加</string>
+    <string name="player_favorite_remove">お気に入り解除</string>
+    <string name="player_favorite_added_toast">お気に入りに追加しました</string>
+    <string name="player_favorite_removed_toast">お気に入りから削除しました</string>
+    <string name="player_now_playing">再生中</string>
+    <string name="player_prev_scene">前のシーン</string>
+    <string name="player_next_scene">次のシーン</string>
+    <string name="player_play_pause">再生 / 一時停止</string>
+    <string name="player_image_counter_fmt">シーン %1$d / %2$d</string>
+    <string name="player_osd_compact_hint">◀ ▶ シーン  •  ▲ 一覧  •  戻る 非表示</string>
+
+    <string name="drawer_audio_title">音声＆音楽ミキサー</string>
+    <string name="drawer_audio_mode_section">音声モード</string>
+    <string name="drawer_volume_section">音量レベル</string>
+    <string name="drawer_volume_hint">◀ / ▶ で調整</string>
+    <string name="drawer_volume_percent_fmt">◀ %d%% ▶</string>
+    <string name="drawer_tracks_section">音楽トラック</string>
+    <string name="drawer_volume_off">オフ</string>
+
+    <string name="drawer_settings_title">環境設定</string>
+    <string name="setting_slideshow_interval">スライド間隔</string>
+    <string name="setting_sleep_timer">スリープタイマー</string>
+    <string name="setting_clock_style">時計スタイル</string>
+    <string name="setting_night_dimmer">ナイト減光</string>
+    <string name="setting_language">言語</string>
+    <string name="language_system_auto">自動 (TV)</string>
+
+    <string name="clock_style_off">オフ</string>
+    <string name="clock_style_minimal">隅・ミニマル</string>
+    <string name="clock_style_date">隅＋日付</string>
+    <string name="clock_style_large">大きな時計</string>
+
+    <string name="dimmer_off">オフ</string>
+    <string name="dimmer_percent_fmt">%d%% 減光</string>
+    <string name="sleep_remaining_min_fmt">タイマー: %d分</string>
+
+    <string name="filmstrip_title_fmt">%s • シーン</string>
+    <string name="filmstrip_hint">OKで選択 • 戻るで閉じる</string>
+
+    <!-- Categories -->
+    <string name="cat_christmas_title">クリスマス＆ホリデー</string>
+    <string name="cat_christmas_subtitle">温かいイルミネーション、暖炉と冬の魔法</string>
+    <string name="cat_warm_fire_title">ぬくもり＆暖炉</string>
+    <string name="cat_warm_fire_subtitle">薪の爆ぜる音と柔らかな夜の灯り</string>
+    <string name="cat_winter_snow_title">冬＆雪景色</string>
+    <string name="cat_winter_snow_subtitle">静かな降雪と山小屋のぬくもり</string>
+    <string name="cat_sea_summer_title">海＆サマー</string>
+    <string name="cat_sea_summer_subtitle">夕暮れの波と心地よい夏の風</string>
+    <string name="cat_spring_nature_title">春＆自然</string>
+    <string name="cat_spring_nature_subtitle">雨上がりの森の清々しさと癒やしの自然</string>
+    <string name="cat_wine_lounge_title">ワイン＆ラウンジ</string>
+    <string name="cat_wine_lounge_subtitle">落ち着いた夜の灯りとジャズの調べ</string>
+    <string name="cat_romantic_title">ロマンチック</string>
+    <string name="cat_romantic_subtitle">星空の輝きと穏やかなメロディ</string>
+    <string name="cat_dance_party_title">ダンス＆パーティー</string>
+    <string name="cat_dance_party_subtitle">ネオンビートとエネルギッシュな夜景</string>
+    <string name="cat_fantasy_realms_title">ファンタジーの世界</string>
+    <string name="cat_fantasy_realms_subtitle">幻想的で魅惑的な魔法と宇宙の風景</string>
+    <string name="cat_cute_animals_title">かわいい動物</string>
+    <string name="cat_cute_animals_subtitle">猫、子犬、うさぎなど愛らしい仲間たち</string>
+    <string name="cat_wild_predators_title">野生の猛獣</string>
+    <string name="cat_wild_predators_subtitle">ライオン、トラ、ユキヒョウと雄大な野生</string>
+    <string name="cat_birds_of_prey_title">猛禽類</string>
+    <string name="cat_birds_of_prey_subtitle">ワシ、フクロウ、ハヤブサなど大空の覇者</string>
+    <string name="cat_cute_birds_title">小鳥＆南国の鳥</string>
+    <string name="cat_cute_birds_subtitle">小鳥のさえずりと色鮮やかな春の花鳥</string>
+    <string name="cat_landscapes_title">絶景＆風景</string>
+    <string name="cat_landscapes_subtitle">実写2Kの山々、湖、滝と大自然パノラマ</string>
+    <string name="cat_space_title">宇宙＆コスモス</string>
+    <string name="cat_space_subtitle">銀河、星雲、天の川と深宇宙の神秘</string>
+    <string name="cat_volcano_title">火山＆溶岩</string>
+    <string name="cat_volcano_subtitle">灼熱の溶岩流、火口と大自然の炎の力</string>
+
+    <!-- Ambience Sound Labels -->
+    <string name="amb_fire_crackle">焚き火の音</string>
+    <string name="amb_rain_window">窓の雨音</string>
+    <string name="amb_ocean_waves">海の波</string>
+    <string name="amb_deep_ocean">深海</string>
+    <string name="amb_nature_wind">自然＆風</string>
+    <string name="amb_calm_water">静かな水面</string>
+    <string name="amb_night_waves">夜の波音</string>
+    <string name="amb_sky_breeze">大空のそよ風</string>
+    <string name="amb_campfire">キャンプファイア</string>
+    <string name="amb_cosmic_depth">宇宙の静寂</string>
+    <string name="amb_cosmic_wind">星風の音</string>
+    <string name="amb_beach_waves">砂浜の波</string>
+    <string name="amb_birdsong">鳥のさえずり</string>
+    <string name="amb_winter_wind">冬の風</string>
+    <string name="amb_lava_fire">溶岩＆炎</string>
+    <string name="amb_forest_birds">森＆小鳥</string>
+    <string name="amb_calm_night">静かな夜</string>
+    <string name="amb_warm_ambience">穏やかな空間</string>
+    <string name="amb_wild_wind">荒野の風</string>
+    <string name="amb_summit_wind">山頂の風</string>
+    <string name="amb_fireplace_winter">暖炉＆冬</string>
+
+    <!-- Music Track Titles -->
+    <string name="track_spring_chill">春のチル</string>
+    <string name="track_beach_chill">海辺のチル</string>
+    <string name="track_calm_acoustic">穏やかアコースティック</string>
+    <string name="track_soft_acoustic">優しいアコースティック</string>
+    <string name="track_deep_house">ディープハウス・ビート</string>
+    <string name="track_epic_melody">壮大なメロディ</string>
+    <string name="track_cosmic_melody">宇宙のメロディ</string>
+    <string name="track_romantic_melody">ロマンチック・メロディ</string>
+    <string name="track_calm_melody">静かなメロディ</string>
+    <string name="track_deep_piano">ディープ・ピアノ</string>
+    <string name="track_morning_piano">朝のピアノ</string>
+    <string name="track_warm_piano">温もりピアノ</string>
+    <string name="track_uplifting_piano">澄みわたるピアノ</string>
+    <string name="track_starlight_piano">星空ピアノ</string>
+    <string name="track_evening_jazz">夜のジャズ</string>
+</resources>

@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TV Ambience</string>
+    <string name="brand_tagline">4K-Ambiente &amp; Klangerlebnis</string>
+    <string name="home_play_hint">Zum Abspielen OK drücken</string>
+    <string name="home_browse_hint">Themen mit den Richtungstasten entdecken</string>
+
+    <string name="mood_all">Alle</string>
+    <string name="mood_cozy_lounge">Gemütlich &amp; Lounge</string>
+    <string name="mood_nature_seasons">Natur &amp; Jahreszeiten</string>
+    <string name="mood_animals">Tiere</string>
+    <string name="mood_cosmos_epic">Kosmos &amp; Episch</string>
+
+    <string name="shelf_favorites">Favoriten</string>
+    <string name="shelf_recents">Zuletzt gesehen</string>
+    <string name="home_surprise_action">Überraschung</string>
+    <string name="home_slideshow_subtitle_fmt">%d Szenen dieses Themas wechseln filmisch im gewählten Intervall.</string>
+    <string name="home_slideshow_badge_fmt">%d-Szenen-Diashow</string>
+    <string name="home_music_count_fmt">%d Titel</string>
+    <string name="home_slideshow_play_hint">OK drücken für Diashow</string>
+    <string name="home_count_scenes_fmt">•  %d Szenen</string>
+    <string name="home_count_video_image_fmt">•  %1$d Video • %2$d Bilder</string>
+    <string name="slideshow_auto_count_fmt">Auto-Übergang • %d Szenen</string>
+    <string name="home_drawer_title">Themen</string>
+    <string name="home_drawer_hint">Wählen: OK  •  Schließen: ▶ / Zurück</string>
+    <string name="home_drawer_edge_hint">◀ Menü</string>
+    <string name="home_drawer_settings">Einstellungen</string>
+    <string name="home_drawer_settings_subtitle">Ton, Diashow &amp; Anzeige</string>
+    <string name="home_settings_title">Diashow- &amp; Ambiente-Einstellungen</string>
+    <string name="home_settings_subtitle">Standardeinstellungen für alle Szenen und Diashows</string>
+    <string name="home_settings_display_section">Diashow &amp; Anzeige</string>
+    <string name="modal_back_close_hint">Schließen: Zurück</string>
+
+    <string name="badge_video">VIDEO</string>
+    <string name="badge_image">BILD</string>
+    <string name="badge_silent">Stumm</string>
+
+    <string name="audio_mode_silent">Stumm</string>
+    <string name="audio_mode_ambience">Nur Ambiente</string>
+    <string name="audio_mode_music">Nur Musik</string>
+    <string name="audio_mode_both">Ambiente + Musik</string>
+
+    <string name="volume_ambience_default">Umgebungston</string>
+    <string name="volume_music_prefix">Musik</string>
+    <string name="change_music">Musik wechseln</string>
+
+    <string name="slideshow_single">Einzelbild</string>
+    <string name="slideshow_playing">Diashow Ein</string>
+    <string name="slideshow_start_card">Diashow</string>
+    <string name="slideshow_interval_fmt">%d s</string>
+    <string name="slideshow_play_action">Diashow starten</string>
+    <string name="slideshow_pause_action">Auf Bild bleiben</string>
+
+    <string name="sleep_timer_off">Aus</string>
+    <string name="sleep_timer_minutes">%d Min</string>
+    <string name="clock_toggle">Uhr</string>
+    <string name="back_to_home">Hauptmenü</string>
+
+    <string name="player_audio_mixer">Ton &amp; Musik</string>
+    <string name="player_scenes">Szenen</string>
+    <string name="player_settings">Einstellungen</string>
+    <string name="player_favorite_add">Zu Favoriten</string>
+    <string name="player_favorite_remove">Aus Favoriten</string>
+    <string name="player_favorite_added_toast">Zu Favoriten hinzugefügt</string>
+    <string name="player_favorite_removed_toast">Aus Favoriten entfernt</string>
+    <string name="player_now_playing">Läuft gerade</string>
+    <string name="player_prev_scene">Vorherige Szene</string>
+    <string name="player_next_scene">Nächste Szene</string>
+    <string name="player_play_pause">Wiedergabe / Pause</string>
+    <string name="player_image_counter_fmt">SZENE %1$d / %2$d</string>
+    <string name="player_osd_compact_hint">◀ ▶ Szene  •  ▲ Szenen  •  Zurück Ausblenden</string>
+
+    <string name="drawer_audio_title">Ton- &amp; Musik-Mixer</string>
+    <string name="drawer_audio_mode_section">Audiomodus</string>
+    <string name="drawer_volume_section">Lautstärke</string>
+    <string name="drawer_volume_hint">Mit ◀ / ▶ regeln</string>
+    <string name="drawer_volume_percent_fmt">◀ %d%% ▶</string>
+    <string name="drawer_tracks_section">Musiktitel</string>
+    <string name="drawer_volume_off">Aus</string>
+
+    <string name="drawer_settings_title">Ambiente-Einstellungen</string>
+    <string name="setting_slideshow_interval">Diashow-Dauer</string>
+    <string name="setting_sleep_timer">Schlaf-Timer</string>
+    <string name="setting_clock_style">Uhranzeige</string>
+    <string name="setting_night_dimmer">Nachtdimmer</string>
+    <string name="setting_language">Sprache</string>
+    <string name="language_system_auto">Auto (TV)</string>
+
+    <string name="clock_style_off">Aus</string>
+    <string name="clock_style_minimal">Ecke Minimal</string>
+    <string name="clock_style_date">Ecke + Datum</string>
+    <string name="clock_style_large">Große Uhr</string>
+
+    <string name="dimmer_off">Aus</string>
+    <string name="dimmer_percent_fmt">%d%% Dimmen</string>
+    <string name="sleep_remaining_min_fmt">Timer: %d Min</string>
+
+    <string name="filmstrip_title_fmt">%s • Szenen</string>
+    <string name="filmstrip_hint">Auswählen mit OK • Schließen mit Zurück</string>
+
+    <!-- Categories -->
+    <string name="cat_christmas_title">Weihnachten &amp; Festtage</string>
+    <string name="cat_christmas_subtitle">Warme Lichter, Kamin und Winterzauber</string>
+    <string name="cat_warm_fire_title">Wärme &amp; Kaminfeuer</string>
+    <string name="cat_warm_fire_subtitle">Knisterndes Holz und warmer Abendschein</string>
+    <string name="cat_winter_snow_title">Winter &amp; Schnee</string>
+    <string name="cat_winter_snow_subtitle">Leiser Schneefall und behagliche Berghütten</string>
+    <string name="cat_sea_summer_title">Meer &amp; Sommer</string>
+    <string name="cat_sea_summer_subtitle">Sonnenuntergangswellen und leichte Sommerbrise</string>
+    <string name="cat_spring_nature_title">Frühling &amp; Natur</string>
+    <string name="cat_spring_nature_subtitle">Waldfrische nach dem Regen und ruhige Natur</string>
+    <string name="cat_wine_lounge_title">Wein &amp; Lounge</string>
+    <string name="cat_wine_lounge_subtitle">Sanftes Abendlicht und weiche Jazzklänge</string>
+    <string name="cat_romantic_title">Romantik</string>
+    <string name="cat_romantic_subtitle">Sternenklare Nächte und sanfte Melodien</string>
+    <string name="cat_dance_party_title">Tanz &amp; Party</string>
+    <string name="cat_dance_party_subtitle">Neon-Beats und lebendige Nachtstimmung</string>
+    <string name="cat_fantasy_realms_title">Fantasiewelten</string>
+    <string name="cat_fantasy_realms_subtitle">Wundersame magische und kosmische Reiche</string>
+    <string name="cat_cute_animals_title">Niedliche Tiere</string>
+    <string name="cat_cute_animals_subtitle">Katzen, Welpen, Hasen und kuschelige Freunde</string>
+    <string name="cat_wild_predators_title">Wilde Raubtiere</string>
+    <string name="cat_wild_predators_subtitle">Löwen, Tiger, Schneeleoparden und wilde Natur</string>
+    <string name="cat_birds_of_prey_title">Greifvögel</string>
+    <string name="cat_birds_of_prey_subtitle">Adler, Eulen, Falken und Herrscher der Lüfte</string>
+    <string name="cat_cute_birds_title">Sing- &amp; Ziervögel</string>
+    <string name="cat_cute_birds_subtitle">Vogelgezwitscher und farbenfrohe Frühlingsvögel</string>
+    <string name="cat_landscapes_title">Landschaften</string>
+    <string name="cat_landscapes_subtitle">Echte 2K-Berge, Seen, Wasserfälle und Naturpanoramen</string>
+    <string name="cat_space_title">Weltraum &amp; Kosmos</string>
+    <string name="cat_space_subtitle">Galaxien, Nebel, Milchstraße und tiefes All</string>
+    <string name="cat_volcano_title">Vulkan &amp; Lava</string>
+    <string name="cat_volcano_subtitle">Glühende Lavaströme, Krater und Kraft des Feuers</string>
+
+    <!-- Ambience Sound Labels -->
+    <string name="amb_fire_crackle">Feuerknistern</string>
+    <string name="amb_rain_window">Regen am Fenster</string>
+    <string name="amb_ocean_waves">Meereswellen</string>
+    <string name="amb_deep_ocean">Tiefer Ozean</string>
+    <string name="amb_nature_wind">Natur &amp; Wind</string>
+    <string name="amb_calm_water">Ruhiges Wasser</string>
+    <string name="amb_night_waves">Nachtwellen</string>
+    <string name="amb_sky_breeze">Himmelsbrise</string>
+    <string name="amb_campfire">Lagerfeuer</string>
+    <string name="amb_cosmic_depth">Kosmische Tiefe</string>
+    <string name="amb_cosmic_wind">Kosmischer Wind</string>
+    <string name="amb_beach_waves">Strandwellen</string>
+    <string name="amb_birdsong">Vogelgesang</string>
+    <string name="amb_winter_wind">Winterwind</string>
+    <string name="amb_lava_fire">Lava &amp; Feuer</string>
+    <string name="amb_forest_birds">Wald &amp; Vögel</string>
+    <string name="amb_calm_night">Ruhige Nacht</string>
+    <string name="amb_warm_ambience">Warmes Ambiente</string>
+    <string name="amb_wild_wind">Wilder Wind</string>
+    <string name="amb_summit_wind">Gipfelwind</string>
+    <string name="amb_fireplace_winter">Kamin &amp; Winter</string>
+
+    <!-- Music Track Titles -->
+    <string name="track_spring_chill">Frühlings-Chill</string>
+    <string name="track_beach_chill">Küsten-Chill</string>
+    <string name="track_calm_acoustic">Ruhige Akustik</string>
+    <string name="track_soft_acoustic">Sanfte Akustik</string>
+    <string name="track_deep_house">Deep-House-Beat</string>
+    <string name="track_epic_melody">Epische Melodie</string>
+    <string name="track_cosmic_melody">Kosmische Melodie</string>
+    <string name="track_romantic_melody">Romantische Melodie</string>
+    <string name="track_calm_melody">Ruhige Melodie</string>
+    <string name="track_deep_piano">Tiefes Klavier</string>
+    <string name="track_morning_piano">Morgenklavier</string>
+    <string name="track_warm_piano">Warmes Klavier</string>
+    <string name="track_uplifting_piano">Weites Klavier</string>
+    <string name="track_starlight_piano">Sternenklavier</string>
+    <string name="track_evening_jazz">Abendjazz</string>
+</resources>

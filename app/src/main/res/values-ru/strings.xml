@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TV Ambience</string>
+    <string name="brand_tagline">4K Атмосфера и Звук</string>
+    <string name="home_play_hint">Нажмите OK для запуска</string>
+    <string name="home_browse_hint">Используйте стрелки пульта для выбора тем</string>
+
+    <string name="mood_all">Все</string>
+    <string name="mood_cozy_lounge">Уют и Лаунж</string>
+    <string name="mood_nature_seasons">Природа и Сезоны</string>
+    <string name="mood_animals">Животные</string>
+    <string name="mood_cosmos_epic">Космос и Эпика</string>
+
+    <string name="shelf_favorites">Избранное</string>
+    <string name="shelf_recents">Недавние</string>
+    <string name="home_surprise_action">Сюрприз</string>
+    <string name="home_slideshow_subtitle_fmt">%d сцен этой темы плавно сменяются через заданный интервал.</string>
+    <string name="home_slideshow_badge_fmt">Слайд-шоу: %d сцен</string>
+    <string name="home_music_count_fmt">%d треков</string>
+    <string name="home_slideshow_play_hint">Нажмите OK для слайд-шоу</string>
+    <string name="home_count_scenes_fmt">•  %d сцен</string>
+    <string name="home_count_video_image_fmt">•  %1$d видео • %2$d фото</string>
+    <string name="slideshow_auto_count_fmt">Автопереход • %d сцен</string>
+    <string name="home_drawer_title">Темы</string>
+    <string name="home_drawer_hint">Выбрать: OK  •  Закрыть: ▶ / Назад</string>
+    <string name="home_drawer_edge_hint">◀ Меню</string>
+    <string name="home_drawer_settings">Настройки</string>
+    <string name="home_drawer_settings_subtitle">Звук, слайд-шоу и экран</string>
+    <string name="home_settings_title">Настройки слайд-шоу и атмосферы</string>
+    <string name="home_settings_subtitle">Параметры по умолчанию для всех сцен</string>
+    <string name="home_settings_display_section">Слайд-шоу и экран</string>
+    <string name="modal_back_close_hint">Закрыть: Назад</string>
+
+    <string name="badge_video">ВИДЕО</string>
+    <string name="badge_image">ФОТО</string>
+    <string name="badge_silent">Без звука</string>
+
+    <string name="audio_mode_silent">Без звука</string>
+    <string name="audio_mode_ambience">Только фон</string>
+    <string name="audio_mode_music">Только музыка</string>
+    <string name="audio_mode_both">Фон + Музыка</string>
+
+    <string name="volume_ambience_default">Звук окружения</string>
+    <string name="volume_music_prefix">Музыка</string>
+    <string name="change_music">Сменить музыку</string>
+
+    <string name="slideshow_single">Одно фото</string>
+    <string name="slideshow_playing">Слайд-шоу вкл.</string>
+    <string name="slideshow_start_card">Слайд-шоу</string>
+    <string name="slideshow_interval_fmt">%d с</string>
+    <string name="slideshow_play_action">Запустить слайды</string>
+    <string name="slideshow_pause_action">Оставить фото</string>
+
+    <string name="sleep_timer_off">Выкл.</string>
+    <string name="sleep_timer_minutes">%d мин</string>
+    <string name="clock_toggle">Часы</string>
+    <string name="back_to_home">Главное меню</string>
+
+    <string name="player_audio_mixer">Звук и музыка</string>
+    <string name="player_scenes">Сцены</string>
+    <string name="player_settings">Настройки</string>
+    <string name="player_favorite_add">В избранное</string>
+    <string name="player_favorite_remove">Из избранного</string>
+    <string name="player_favorite_added_toast">Добавлено в избранное</string>
+    <string name="player_favorite_removed_toast">Удалено из избранного</string>
+    <string name="player_now_playing">Сейчас играет</string>
+    <string name="player_prev_scene">Предыдущая сцена</string>
+    <string name="player_next_scene">Следующая сцена</string>
+    <string name="player_play_pause">Пуск / Пауза</string>
+    <string name="player_image_counter_fmt">СЦЕНА %1$d / %2$d</string>
+    <string name="player_osd_compact_hint">◀ ▶ Сцена  •  ▲ Сцены  •  Назад Скрыть</string>
+
+    <string name="drawer_audio_title">Микшер звука и музыки</string>
+    <string name="drawer_audio_mode_section">Режим звука</string>
+    <string name="drawer_volume_section">Громкость</string>
+    <string name="drawer_volume_hint">Регулировка ◀ / ▶</string>
+    <string name="drawer_volume_percent_fmt">◀ %d%% ▶</string>
+    <string name="drawer_tracks_section">Музыкальные треки</string>
+    <string name="drawer_volume_off">Выкл.</string>
+
+    <string name="drawer_settings_title">Настройки атмосферы</string>
+    <string name="setting_slideshow_interval">Интервал слайдов</string>
+    <string name="setting_sleep_timer">Таймер сна</string>
+    <string name="setting_clock_style">Стиль часов</string>
+    <string name="setting_night_dimmer">Ночное затемнение</string>
+    <string name="setting_language">Язык</string>
+    <string name="language_system_auto">Авто (ТВ)</string>
+
+    <string name="clock_style_off">Выкл.</string>
+    <string name="clock_style_minimal">В углу</string>
+    <string name="clock_style_date">В углу + Дата</string>
+    <string name="clock_style_large">Крупные часы</string>
+
+    <string name="dimmer_off">Выкл.</string>
+    <string name="dimmer_percent_fmt">%d%% темнее</string>
+    <string name="sleep_remaining_min_fmt">Сон: %d мин</string>
+
+    <string name="filmstrip_title_fmt">%s • Сцены</string>
+    <string name="filmstrip_hint">OK — выбрать • Назад — закрыть</string>
+
+    <!-- Categories -->
+    <string name="cat_christmas_title">Рождество и Новый год</string>
+    <string name="cat_christmas_subtitle">Тёплые огни, камин и зимнее волшебство</string>
+    <string name="cat_warm_fire_title">Тепло и Камин</string>
+    <string name="cat_warm_fire_subtitle">Треск поленьев и мягкий вечерний свет</string>
+    <string name="cat_winter_snow_title">Зима и Снег</string>
+    <string name="cat_winter_snow_subtitle">Тихий снегопад и уют горного шале</string>
+    <string name="cat_sea_summer_title">Море и Лето</string>
+    <string name="cat_sea_summer_subtitle">Волны на закате и тёплый летний бриз</string>
+    <string name="cat_spring_nature_title">Весна и Природа</string>
+    <string name="cat_spring_nature_subtitle">Свежесть леса после дождя и покой природы</string>
+    <string name="cat_wine_lounge_title">Вино и Лаунж</string>
+    <string name="cat_wine_lounge_subtitle">Приглушённый вечерний свет и ритмы джаза</string>
+    <string name="cat_romantic_title">Романтика</string>
+    <string name="cat_romantic_subtitle">Звёздная ночь и спокойные мелодии</string>
+    <string name="cat_dance_party_title">Танцы и Вечеринка</string>
+    <string name="cat_dance_party_subtitle">Неоновые ритмы и энергия ночного города</string>
+    <string name="cat_fantasy_realms_title">Фантастические миры</string>
+    <string name="cat_fantasy_realms_subtitle">Удивительные волшебные и космические миры</string>
+    <string name="cat_cute_animals_title">Милые животные</string>
+    <string name="cat_cute_animals_subtitle">Коты, щенки, кролики и пушистые друзья</string>
+    <string name="cat_wild_predators_title">Дикие хищники</string>
+    <string name="cat_wild_predators_subtitle">Львы, тигры, снежные барсы и дикая природа</string>
+    <string name="cat_birds_of_prey_title">Хищные птицы</string>
+    <string name="cat_birds_of_prey_subtitle">Орлы, совы, соколы и властелины неба</string>
+    <string name="cat_cute_birds_title">Певчие птицы</string>
+    <string name="cat_cute_birds_subtitle">Пение птиц и яркие весенние пернатые</string>
+    <string name="cat_landscapes_title">Пейзажи</string>
+    <string name="cat_landscapes_subtitle">Реальные 2K-горы, озёра, водопады и виды природы</string>
+    <string name="cat_space_title">Космос и Вселенная</string>
+    <string name="cat_space_subtitle">Галактики, туманности, Млечный Путь и глубины космоса</string>
+    <string name="cat_volcano_title">Вулканы и Лава</string>
+    <string name="cat_volcano_subtitle">Огненные реки лавы, кратеры и стихия огня</string>
+
+    <!-- Ambience Sound Labels -->
+    <string name="amb_fire_crackle">Треск огня</string>
+    <string name="amb_rain_window">Дождь по стеклу</string>
+    <string name="amb_ocean_waves">Морские волны</string>
+    <string name="amb_deep_ocean">Глубокий океан</string>
+    <string name="amb_nature_wind">Природа и ветер</string>
+    <string name="amb_calm_water">Тихая вода</string>
+    <string name="amb_night_waves">Ночные волны</string>
+    <string name="amb_sky_breeze">Небесный бриз</string>
+    <string name="amb_campfire">Костёр</string>
+    <string name="amb_cosmic_depth">Космическая глубина</string>
+    <string name="amb_cosmic_wind">Космический ветер</string>
+    <string name="amb_beach_waves">Волны у пляжа</string>
+    <string name="amb_birdsong">Пение птиц</string>
+    <string name="amb_winter_wind">Зимний ветер</string>
+    <string name="amb_lava_fire">Лава и огонь</string>
+    <string name="amb_forest_birds">Лес и птицы</string>
+    <string name="amb_calm_night">Тихая ночь</string>
+    <string name="amb_warm_ambience">Тёплая атмосфера</string>
+    <string name="amb_wild_wind">Дикий ветер</string>
+    <string name="amb_summit_wind">Ветер вершин</string>
+    <string name="amb_fireplace_winter">Камин и зима</string>
+
+    <!-- Music Track Titles -->
+    <string name="track_spring_chill">Весенний чилл</string>
+    <string name="track_beach_chill">Пляжный чилл</string>
+    <string name="track_calm_acoustic">Тихая акустика</string>
+    <string name="track_soft_acoustic">Мягкая акустика</string>
+    <string name="track_deep_house">Deep House ритм</string>
+    <string name="track_epic_melody">Эпическая мелодия</string>
+    <string name="track_cosmic_melody">Космическая мелодия</string>
+    <string name="track_romantic_melody">Романтическая мелодия</string>
+    <string name="track_calm_melody">Спокойная мелодия</string>
+    <string name="track_deep_piano">Глубокое пианино</string>
+    <string name="track_morning_piano">Утреннее пианино</string>
+    <string name="track_warm_piano">Тёплое пианино</string>
+    <string name="track_uplifting_piano">Светлое пианино</string>
+    <string name="track_starlight_piano">Звёздное пианино</string>
+    <string name="track_evening_jazz">Вечерний джаз</string>
+</resources>

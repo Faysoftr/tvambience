@@ -1,12 +1,14 @@
 package com.faysoft.tvambience.player
 
 import android.app.Application
+import android.content.Context
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import com.faysoft.tvambience.data.model.AmbienceCatalog
 import com.faysoft.tvambience.data.model.AudioMode
 import com.faysoft.tvambience.data.model.SceneItem
 import com.faysoft.tvambience.data.model.VisualType
+import com.faysoft.tvambience.data.preferences.AppLanguage
 import com.faysoft.tvambience.data.preferences.PreferenceListHelper
 import com.faysoft.tvambience.data.preferences.SharedPreferencesUserStore
 import com.faysoft.tvambience.data.preferences.UserPreferencesState
@@ -15,6 +17,7 @@ import com.faysoft.tvambience.data.repository.CatalogRepository
 import com.faysoft.tvambience.ui.home.HomeCatalogOrganizer
 import com.faysoft.tvambience.ui.home.HomeMood
 import com.faysoft.tvambience.ui.home.HomeSelectionState
+import com.faysoft.tvambience.ui.locale.LocaleHelper
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -57,6 +60,40 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
     private var toastJob: Job? = null
     private var sleepJob: Job? = null
     private var slideshowJob: Job? = null
+    private var appliedLangCode: String? = null
+
+    init {
+        val initLangCode = LocaleHelper.resolveEffectiveCode(initialPrefs.languageTag)
+        val initLocalizedCtx = LocaleHelper.createLocalizedContext(
+            application.applicationContext,
+            LocaleHelper.resolveEffectiveLocale(initialPrefs.languageTag)
+        )
+        applyLocalization(initLangCode, initLocalizedCtx)
+    }
+
+    fun stepLanguage(delta: Int) {
+        val current = AppLanguage.fromTag(_userPrefs.value.languageTag)
+        val next = AppLanguage.step(current, delta)
+        updateAndSavePrefs { it.copy(languageTag = next.tag) }
+    }
+
+    fun applyLocalization(langCode: String, localizedContext: Context) {
+        if (appliedLangCode == langCode) return
+        appliedLangCode = langCode
+        repository.updateLocalization(langCode, localizedContext)
+        _catalog.value = repository.getCatalog()
+
+        val currentScene = _uiState.value.currentScene ?: return
+        val localizedScene = repository.getSceneById(currentScene.id) ?: currentScene
+        val localizedCategory = repository.getCategoryById(localizedScene.categoryId)
+        _uiState.update { state ->
+            state.copy(
+                currentScene = localizedScene,
+                currentCategoryTitle = localizedCategory?.title ?: state.currentCategoryTitle,
+                currentCategoryScenes = localizedCategory?.scenes ?: state.currentCategoryScenes
+            )
+        }
+    }
 
     fun setSelectedMood(mood: HomeMood) {
         _selectedMood.value = mood
@@ -71,8 +108,14 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
         val category = repository.getCategoryById(scene.categoryId)
         val categoryTitle = category?.title.orEmpty()
         val categoryScenes = category?.scenes.orEmpty()
+        val prefsSnapshot = _userPrefs.value
+        val requestedMode = if (prefsSnapshot.hasCustomAudioPrefs) {
+            prefsSnapshot.preferredAudioMode
+        } else {
+            scene.defaultAudioMode
+        }
         val resolvedMode = AudioMixCalculator.resolveModeForScene(
-            requested = scene.defaultAudioMode,
+            requested = requestedMode,
             hasAmbience = scene.hasAmbienceAudio,
             hasMusic = scene.hasMusic
         )
@@ -84,6 +127,28 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
 
         val current = _uiState.value
         val prefs = _userPrefs.value
+        val ambienceVol = if (!scene.hasAmbienceAudio) {
+            0f
+        } else if (prefs.hasCustomAudioPrefs) {
+            if (resolvedMode == AudioMode.AMBIENCE_ONLY || resolvedMode == AudioMode.BOTH) {
+                prefs.preferredAmbienceVolume.coerceAtLeast(0.15f)
+            } else {
+                prefs.preferredAmbienceVolume.coerceIn(0f, 1f)
+            }
+        } else {
+            scene.defaultAmbienceVolume.coerceAtLeast(0.15f)
+        }
+        val musicVol = if (!scene.hasMusic) {
+            0f
+        } else if (prefs.hasCustomAudioPrefs) {
+            if (resolvedMode == AudioMode.MUSIC_ONLY || resolvedMode == AudioMode.BOTH) {
+                prefs.preferredMusicVolume.coerceAtLeast(0.15f)
+            } else {
+                prefs.preferredMusicVolume.coerceIn(0f, 1f)
+            }
+        } else {
+            scene.defaultMusicVolume.coerceAtLeast(0.15f)
+        }
         val nextState = PlayerUiState(
             currentScene = scene,
             currentCategoryTitle = categoryTitle,
@@ -92,8 +157,8 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
             isPlaying = true,
             isFavorite = scene.id in prefs.favoriteSceneIds,
             audioMode = resolvedMode,
-            ambienceVolume = if (scene.hasAmbienceAudio) scene.defaultAmbienceVolume.coerceAtLeast(0.15f) else 0f,
-            musicVolume = if (scene.hasMusic) scene.defaultMusicVolume.coerceAtLeast(0.15f) else 0f,
+            ambienceVolume = ambienceVol,
+            musicVolume = musicVol,
             selectedMusicIndex = 0,
             sleepTimerMinutes = current.sleepTimerMinutes,
             sleepRemainingSeconds = current.sleepRemainingSeconds,
@@ -115,6 +180,9 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
         _uiState.value = nextState
         playerEngine.loadScene(scene, nextState)
         restartSlideshowLoopIfActive()
+        if (nextState.sleepTimerMinutes != null && sleepJob == null) {
+            startSleepCountdownLoop()
+        }
 
         if (showSwitchToast) {
             scheduleToastClear()
@@ -264,15 +332,22 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
     }
 
     fun cycleSlideshowInterval() {
-        val nextInterval = when (_uiState.value.slideshowIntervalSeconds) {
-            10 -> 15
-            15 -> 30
-            30 -> 60
-            else -> 10
-        }
+        val nextInterval = PreferenceListHelper.nextSlideshowInterval(_uiState.value.slideshowIntervalSeconds)
         _uiState.update { it.copy(slideshowIntervalSeconds = nextInterval) }
         updateAndSavePrefs { it.copy(slideshowIntervalSeconds = nextInterval) }
         restartSlideshowLoopIfActive()
+    }
+
+    fun setPreferredAudioMode(requested: AudioMode) {
+        updateAndSavePrefs { PreferenceListHelper.applyDefaultAudioMode(it, requested) }
+    }
+
+    fun adjustPreferredAmbienceVolume(delta: Float) {
+        updateAndSavePrefs { PreferenceListHelper.adjustDefaultAmbienceVolume(it, delta) }
+    }
+
+    fun adjustPreferredMusicVolume(delta: Float) {
+        updateAndSavePrefs { PreferenceListHelper.adjustDefaultMusicVolume(it, delta) }
     }
 
     fun togglePlayPause() {
@@ -308,6 +383,26 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
             playerEngine.applyPlaybackAndVolumes(updated)
             updated
         }
+        val state = _uiState.value
+        val scene = state.currentScene
+        if (scene != null) {
+            updateAndSavePrefs { prefs ->
+                prefs.copy(
+                    preferredAudioMode = state.audioMode,
+                    preferredAmbienceVolume = if (scene.hasAmbienceAudio) {
+                        state.ambienceVolume.coerceIn(0f, 1f)
+                    } else {
+                        prefs.preferredAmbienceVolume
+                    },
+                    preferredMusicVolume = if (scene.hasMusic) {
+                        state.musicVolume.coerceIn(0f, 1f)
+                    } else {
+                        prefs.preferredMusicVolume
+                    },
+                    hasCustomAudioPrefs = true
+                )
+            }
+        }
     }
 
     fun adjustAmbienceVolume(delta: Float) {
@@ -334,6 +429,17 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
             playerEngine.applyPlaybackAndVolumes(updated)
             updated
         }
+        val state = _uiState.value
+        val scene = state.currentScene
+        if (scene != null && scene.hasAmbienceAudio) {
+            updateAndSavePrefs { prefs ->
+                prefs.copy(
+                    preferredAudioMode = state.audioMode,
+                    preferredAmbienceVolume = state.ambienceVolume.coerceIn(0f, 1f),
+                    hasCustomAudioPrefs = true
+                )
+            }
+        }
     }
 
     fun adjustMusicVolume(delta: Float) {
@@ -359,6 +465,17 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
             )
             playerEngine.applyPlaybackAndVolumes(updated)
             updated
+        }
+        val state = _uiState.value
+        val scene = state.currentScene
+        if (scene != null && scene.hasMusic) {
+            updateAndSavePrefs { prefs ->
+                prefs.copy(
+                    preferredAudioMode = state.audioMode,
+                    preferredMusicVolume = state.musicVolume.coerceIn(0f, 1f),
+                    hasCustomAudioPrefs = true
+                )
+            }
         }
     }
 
@@ -496,7 +613,7 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
             60 -> 120
             else -> null
         }
-        sleepJob?.cancel()
+        cancelSleepTimer()
         if (nextMinutes == null) {
             _uiState.update { it.copy(sleepTimerMinutes = null, sleepRemainingSeconds = null) }
             return
@@ -507,6 +624,13 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
                 sleepRemainingSeconds = nextMinutes * 60
             )
         }
+        if (_uiState.value.currentScene != null) {
+            startSleepCountdownLoop()
+        }
+    }
+
+    private fun startSleepCountdownLoop() {
+        cancelSleepTimer()
         sleepJob = viewModelScope.launch {
             while (true) {
                 delay(1000L)

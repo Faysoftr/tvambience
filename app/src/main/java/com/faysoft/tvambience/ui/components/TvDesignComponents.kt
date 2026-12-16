@@ -28,6 +28,7 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -124,9 +125,10 @@ fun TvBrandMark(
 @OptIn(ExperimentalTvMaterial3Api::class)
 @Composable
 fun LiveHeaderClock(modifier: Modifier = Modifier) {
+    val activeLocale = LocalConfiguration.current.locales[0] ?: Locale.getDefault()
     var timeText by remember { mutableStateOf("") }
-    LaunchedEffect(Unit) {
-        val formatter = SimpleDateFormat("HH:mm", Locale.getDefault())
+    LaunchedEffect(activeLocale) {
+        val formatter = SimpleDateFormat("HH:mm", activeLocale)
         while (true) {
             timeText = formatter.format(Date())
             delay(15_000L)

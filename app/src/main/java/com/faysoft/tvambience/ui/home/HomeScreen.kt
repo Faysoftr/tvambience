@@ -1,6 +1,9 @@
 package com.faysoft.tvambience.ui.home
 
+import android.view.KeyEvent as AndroidKeyEvent
+import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.LinearEasing
 import androidx.compose.animation.core.RepeatMode
@@ -10,6 +13,10 @@ import androidx.compose.animation.core.rememberInfiniteTransition
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
+import androidx.compose.animation.scaleIn
+import androidx.compose.animation.scaleOut
+import androidx.compose.animation.slideInHorizontally
+import androidx.compose.animation.slideOutHorizontally
 import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.ExperimentalFoundationApi
@@ -22,6 +29,7 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -55,6 +63,7 @@ import androidx.compose.material.icons.rounded.Park
 import androidx.compose.material.icons.rounded.Pets
 import androidx.compose.material.icons.rounded.PlayArrow
 import androidx.compose.material.icons.rounded.Public
+import androidx.compose.material.icons.rounded.Settings
 import androidx.compose.material.icons.rounded.Videocam
 import androidx.compose.material.icons.rounded.Waves
 import androidx.compose.material.icons.rounded.Whatshot
@@ -62,6 +71,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
@@ -75,10 +85,15 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.input.key.KeyEventType
+import androidx.compose.ui.input.key.onPreviewKeyEvent
+import androidx.compose.ui.input.key.type
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.tv.material3.Border
@@ -94,6 +109,7 @@ import coil.compose.AsyncImage
 import com.faysoft.tvambience.R
 import com.faysoft.tvambience.data.model.AmbienceCatalog
 import com.faysoft.tvambience.data.model.AmbienceCategory
+import com.faysoft.tvambience.data.model.AudioMode
 import com.faysoft.tvambience.data.model.SceneItem
 import com.faysoft.tvambience.data.model.VisualType
 import com.faysoft.tvambience.data.preferences.UserPreferencesState
@@ -112,10 +128,19 @@ fun HomeScreen(
     userPrefs: UserPreferencesState,
     selectedMood: HomeMood,
     lastSelection: HomeSelectionState,
+    sleepTimerMinutes: Int?,
     onMoodSelected: (HomeMood) -> Unit,
     onSceneSelected: (SceneItem, String) -> Unit,
     onStartCategorySlideshow: (String) -> Unit,
-    onSurpriseMe: () -> Unit
+    onSurpriseMe: () -> Unit,
+    onSelectDefaultAudioMode: (AudioMode) -> Unit,
+    onAdjustDefaultAmbienceVolume: (Float) -> Unit,
+    onAdjustDefaultMusicVolume: (Float) -> Unit,
+    onCycleSlideshowInterval: () -> Unit,
+    onCycleSleepTimer: () -> Unit,
+    onCycleClockMode: () -> Unit,
+    onCycleDimmerLevel: () -> Unit,
+    onStepLanguage: (Int) -> Unit
 ) {
     val favoritesTitle = stringResource(R.string.shelf_favorites)
     val recentsTitle = stringResource(R.string.shelf_recents)
@@ -138,33 +163,111 @@ fun HomeScreen(
         )
     }
 
-    val focusTarget = remember(displayedCatalog, lastSelection) {
-        HomeFocusResolver.resolve(displayedCatalog, lastSelection)
+    val drawerCatalog = remember(
+        catalog,
+        userPrefs.favoriteSceneIds,
+        userPrefs.recentSceneIds,
+        favoritesTitle,
+        recentsTitle
+    ) {
+        HomeCatalogOrganizer.buildDisplayedCatalog(
+            catalog = catalog,
+            mood = HomeMood.ALL,
+            favoriteIds = userPrefs.favoriteSceneIds,
+            recentIds = userPrefs.recentSceneIds,
+            favoritesTitle = favoritesTitle,
+            recentsTitle = recentsTitle
+        )
+    }
+
+    var isDrawerOpen by remember { mutableStateOf(false) }
+    var isSettingsOpen by remember { mutableStateOf(false) }
+    var localSelection by remember(lastSelection) { mutableStateOf(lastSelection) }
+    var pendingFocusRequestId by remember { mutableLongStateOf(1L) }
+    var handledFocusRequestId by remember { mutableLongStateOf(0L) }
+
+    val focusTarget = remember(displayedCatalog, localSelection) {
+        HomeFocusResolver.resolve(displayedCatalog, localSelection)
     }
     val initialCategory = displayedCatalog.categories.getOrNull(focusTarget.categoryIndex)
 
     var focusedScene by remember { mutableStateOf(focusTarget.scene) }
     var focusedCategory by remember { mutableStateOf(initialCategory) }
     var focusedIsSlideshowCard by remember { mutableStateOf(focusTarget.isSlideshowCard) }
-    var initialFocusApplied by remember { mutableStateOf(false) }
 
     val columnState = rememberLazyListState(initialFirstVisibleItemIndex = focusTarget.categoryIndex)
     val targetCardFocusRequester = remember { FocusRequester() }
 
     val favoriteIdsSet = remember(userPrefs.favoriteSceneIds) { userPrefs.favoriteSceneIds.toSet() }
 
-    LaunchedEffect(focusTarget) {
-        if (!initialFocusApplied) {
+    fun openDrawer() {
+        localSelection = HomeSelectionState(
+            categoryId = focusedCategory?.id,
+            sceneId = focusedScene?.id,
+            isSlideshowCard = focusedIsSlideshowCard
+        )
+        isSettingsOpen = false
+        isDrawerOpen = true
+    }
+
+    fun closeDrawerAndRestoreFocus() {
+        isDrawerOpen = false
+        pendingFocusRequestId++
+    }
+
+    fun openSettingsFromDrawer() {
+        isDrawerOpen = false
+        isSettingsOpen = true
+    }
+
+    fun closeSettingsAndRestoreFocus() {
+        isSettingsOpen = false
+        pendingFocusRequestId++
+    }
+
+    fun selectDrawerCategory(categoryId: String) {
+        localSelection = HomeSelectionState(
+            categoryId = categoryId,
+            sceneId = null,
+            isSlideshowCard = false
+        )
+        if (selectedMood != HomeMood.ALL && displayedCatalog.categories.none { it.id == categoryId }) {
+            onMoodSelected(HomeMood.ALL)
+        }
+        isDrawerOpen = false
+        pendingFocusRequestId++
+    }
+
+    BackHandler(enabled = isDrawerOpen || isSettingsOpen) {
+        if (isSettingsOpen) {
+            closeSettingsAndRestoreFocus()
+        } else {
+            closeDrawerAndRestoreFocus()
+        }
+    }
+
+    LaunchedEffect(pendingFocusRequestId, displayedCatalog, isDrawerOpen, isSettingsOpen) {
+        if (!isDrawerOpen && !isSettingsOpen && pendingFocusRequestId != handledFocusRequestId) {
+            val targetCategoryId = localSelection.categoryId
+            if (targetCategoryId != null &&
+                selectedMood != HomeMood.ALL &&
+                displayedCatalog.categories.none { it.id == targetCategoryId }
+            ) {
+                return@LaunchedEffect
+            }
+            handledFocusRequestId = pendingFocusRequestId
+            focusedScene = focusTarget.scene
+            focusedCategory = displayedCatalog.categories.getOrNull(focusTarget.categoryIndex)
+            focusedIsSlideshowCard = focusTarget.isSlideshowCard
+            columnState.scrollToItem(focusTarget.categoryIndex)
             if (focusTarget.scene != null) {
-                columnState.scrollToItem(focusTarget.categoryIndex)
                 requestFocusSafely(targetCardFocusRequester)
             }
-            initialFocusApplied = true
         }
     }
 
     LaunchedEffect(selectedMood) {
-        if (initialFocusApplied) {
+        if (handledFocusRequestId > 0L && localSelection.categoryId == null) {
             focusedScene = focusTarget.scene
             focusedCategory = displayedCatalog.categories.getOrNull(focusTarget.categoryIndex)
             focusedIsSlideshowCard = focusTarget.isSlideshowCard
@@ -182,6 +285,7 @@ fun HomeScreen(
     )
 
     val verticalPivotSpec = remember { TvPivotBringIntoViewSpec(parentFraction = 0.06f) }
+    val isRtl = LocalLayoutDirection.current == LayoutDirection.Rtl
 
     Box(
         modifier = Modifier
@@ -199,7 +303,11 @@ fun HomeScreen(
             HomeTopBar(
                 accent = animatedAccent,
                 selectedMood = selectedMood,
-                onMoodSelected = onMoodSelected,
+                onMoodSelected = { mood ->
+                    localSelection = HomeSelectionState()
+                    onMoodSelected(mood)
+                },
+                onOpenCategoryDrawer = ::openDrawer,
                 onSurpriseMe = onSurpriseMe
             )
 
@@ -243,12 +351,63 @@ fun HomeScreen(
                                 focusedCategory = category
                                 focusedIsSlideshowCard = isSlideshow
                             },
+                            onOpenCategoryDrawer = ::openDrawer,
                             onSceneClick = { scene -> onSceneSelected(scene, category.id) },
                             onSlideshowClick = { onStartCategorySlideshow(category.id) }
                         )
                     }
                 }
             }
+        }
+
+        // 3. Dim Scrim & Overlays: Left Menu Drawer + Centered Settings Modal
+        AnimatedVisibility(
+            visible = isDrawerOpen || isSettingsOpen,
+            enter = fadeIn(tween(200)),
+            exit = fadeOut(tween(180))
+        ) {
+            Box(
+                modifier = Modifier
+                    .fillMaxSize()
+                    .background(Color(0xA604060A))
+            )
+        }
+
+        AnimatedVisibility(
+            visible = isDrawerOpen,
+            enter = slideInHorizontally(tween(220)) { if (isRtl) it else -it } + fadeIn(tween(180)),
+            exit = slideOutHorizontally(tween(180)) { if (isRtl) it else -it } + fadeOut(tween(140)),
+            modifier = Modifier.align(Alignment.CenterStart)
+        ) {
+            HomeCategoryDrawer(
+                categories = drawerCatalog.categories,
+                activeCategoryId = focusedCategory?.id,
+                accent = animatedAccent,
+                onOpenSettings = ::openSettingsFromDrawer,
+                onSelectCategory = ::selectDrawerCategory,
+                onDismiss = ::closeDrawerAndRestoreFocus
+            )
+        }
+
+        AnimatedVisibility(
+            visible = isSettingsOpen,
+            enter = fadeIn(tween(220)) + scaleIn(tween(240), initialScale = 0.94f),
+            exit = fadeOut(tween(180)) + scaleOut(tween(180), targetScale = 0.96f),
+            modifier = Modifier.align(Alignment.Center)
+        ) {
+            HomeSettingsModal(
+                userPrefs = userPrefs,
+                sleepTimerMinutes = sleepTimerMinutes,
+                accent = animatedAccent,
+                onSelectAudioMode = onSelectDefaultAudioMode,
+                onAdjustAmbienceVolume = onAdjustDefaultAmbienceVolume,
+                onAdjustMusicVolume = onAdjustDefaultMusicVolume,
+                onCycleSlideshowInterval = onCycleSlideshowInterval,
+                onCycleSleepTimer = onCycleSleepTimer,
+                onCycleClockMode = onCycleClockMode,
+                onCycleDimmerLevel = onCycleDimmerLevel,
+                onStepLanguage = onStepLanguage
+            )
         }
     }
 }
@@ -346,6 +505,7 @@ private fun HomeTopBar(
     accent: Color,
     selectedMood: HomeMood,
     onMoodSelected: (HomeMood) -> Unit,
+    onOpenCategoryDrawer: () -> Unit,
     onSurpriseMe: () -> Unit
 ) {
     Row(
@@ -376,11 +536,31 @@ private fun HomeTopBar(
             horizontalArrangement = Arrangement.spacedBy(6.dp),
             verticalAlignment = Alignment.CenterVertically
         ) {
-            HomeMood.entries.forEach { mood ->
+            HomeMood.entries.forEachIndexed { index, mood ->
+                val isRtl = LocalLayoutDirection.current == LayoutDirection.Rtl
+                val openDrawerKey = if (isRtl) {
+                    AndroidKeyEvent.KEYCODE_DPAD_RIGHT
+                } else {
+                    AndroidKeyEvent.KEYCODE_DPAD_LEFT
+                }
                 MoodFilterPill(
                     label = moodLabel(mood),
                     selected = mood == selectedMood,
                     accent = accent,
+                    modifier = if (index == 0) {
+                        Modifier.onPreviewKeyEvent { event ->
+                            if (event.type == KeyEventType.KeyDown &&
+                                event.nativeKeyEvent.keyCode == openDrawerKey
+                            ) {
+                                onOpenCategoryDrawer()
+                                true
+                            } else {
+                                false
+                            }
+                        }
+                    } else {
+                        Modifier
+                    },
                     onClick = { onMoodSelected(mood) }
                 )
             }
@@ -439,11 +619,13 @@ private fun MoodFilterPill(
     label: String,
     selected: Boolean,
     accent: Color,
+    modifier: Modifier = Modifier,
     onClick: () -> Unit
 ) {
     val focusedInk = contrastingOnAccent(accent)
     Button(
         onClick = onClick,
+        modifier = modifier,
         contentPadding = PaddingValues(horizontal = 11.dp, vertical = 6.dp),
         shape = ButtonDefaults.shape(shape = RoundedCornerShape(50)),
         scale = ButtonDefaults.scale(focusedScale = 1.06f),
@@ -636,6 +818,24 @@ private fun HeroEditorialInfo(
                             fontWeight = FontWeight.SemiBold
                         )
                     }
+
+                    Text(
+                        text = "•",
+                        color = AmbienceColors.MutedText,
+                        fontSize = 12.sp
+                    )
+
+                    Text(
+                        text = stringResource(R.string.home_drawer_edge_hint),
+                        color = AmbienceColors.SecondaryText,
+                        fontSize = 12.sp,
+                        fontWeight = FontWeight.Medium,
+                        modifier = Modifier
+                            .clip(RoundedCornerShape(6.dp))
+                            .background(Color(0x99111622))
+                            .border(1.dp, AmbienceColors.GlassBorderSubtle, RoundedCornerShape(6.dp))
+                            .padding(horizontal = 8.dp, vertical = 3.dp)
+                    )
                 }
             }
         }
@@ -679,6 +879,7 @@ private fun CategoryRow(
     targetSlideshowCard: Boolean,
     targetItemRequester: FocusRequester?,
     onSceneFocused: (SceneItem, Boolean) -> Unit,
+    onOpenCategoryDrawer: () -> Unit,
     onSceneClick: (SceneItem) -> Unit,
     onSlideshowClick: () -> Unit
 ) {
@@ -687,6 +888,27 @@ private fun CategoryRow(
     val imageScenes = remember(category) { category.scenes.filter { it.visualType == VisualType.IMAGE } }
     val firstImage = imageScenes.firstOrNull()
     val allowSlideshow = !category.id.startsWith("_") && imageScenes.size > 1
+    val firstIsVideo = videoScenes.isNotEmpty()
+    val firstIsSlideshow = !firstIsVideo && allowSlideshow && firstImage != null
+    val firstIsImage = !firstIsVideo && !firstIsSlideshow && imageScenes.isNotEmpty()
+    val isRtl = LocalLayoutDirection.current == LayoutDirection.Rtl
+    val openDrawerKey = if (isRtl) {
+        AndroidKeyEvent.KEYCODE_DPAD_RIGHT
+    } else {
+        AndroidKeyEvent.KEYCODE_DPAD_LEFT
+    }
+    val leftEdgeModifier = remember(onOpenCategoryDrawer, openDrawerKey) {
+        Modifier.onPreviewKeyEvent { event ->
+            if (event.type == KeyEventType.KeyDown &&
+                event.nativeKeyEvent.keyCode == openDrawerKey
+            ) {
+                onOpenCategoryDrawer()
+                true
+            } else {
+                false
+            }
+        }
+    }
     val rowState = rememberLazyListState(initialFirstVisibleItemIndex = initialRowIndex)
     val horizontalPivotSpec = remember { TvPivotBringIntoViewSpec(parentFraction = 0.05f) }
 
@@ -743,17 +965,16 @@ private fun CategoryRow(
                 itemsIndexed(
                     items = videoScenes,
                     key = { _, scene -> "${category.id}_${scene.id}" }
-                ) { _, scene ->
+                ) { idx, scene ->
                     val isTarget = targetItemRequester != null && !targetSlideshowCard && scene.id == targetSceneId
+                    val isLeftmost = firstIsVideo && idx == 0
                     SceneCard(
                         scene = scene,
                         accent = parseHexColor(scene.accentHex, accent),
                         isFavorite = scene.id in favoriteIds,
-                        modifier = if (isTarget) {
-                            Modifier.focusRequester(targetItemRequester!!)
-                        } else {
-                            Modifier
-                        },
+                        modifier = Modifier
+                            .then(if (isLeftmost) leftEdgeModifier else Modifier)
+                            .then(if (isTarget) Modifier.focusRequester(targetItemRequester!!) else Modifier),
                         onFocused = { onSceneFocused(scene, false) },
                         onClick = { onSceneClick(scene) }
                     )
@@ -766,11 +987,9 @@ private fun CategoryRow(
                             previewScene = firstImage,
                             imageCount = imageScenes.size,
                             accent = accent,
-                            modifier = if (isTarget) {
-                                Modifier.focusRequester(targetItemRequester!!)
-                            } else {
-                                Modifier
-                            },
+                            modifier = Modifier
+                                .then(if (firstIsSlideshow) leftEdgeModifier else Modifier)
+                                .then(if (isTarget) Modifier.focusRequester(targetItemRequester!!) else Modifier),
                             onFocused = { onSceneFocused(firstImage, true) },
                             onClick = onSlideshowClick
                         )
@@ -780,17 +999,16 @@ private fun CategoryRow(
                 itemsIndexed(
                     items = imageScenes,
                     key = { _, scene -> "${category.id}_${scene.id}" }
-                ) { _, scene ->
+                ) { idx, scene ->
                     val isTarget = targetItemRequester != null && !targetSlideshowCard && scene.id == targetSceneId
+                    val isLeftmost = firstIsImage && idx == 0
                     SceneCard(
                         scene = scene,
                         accent = parseHexColor(scene.accentHex, accent),
                         isFavorite = scene.id in favoriteIds,
-                        modifier = if (isTarget) {
-                            Modifier.focusRequester(targetItemRequester!!)
-                        } else {
-                            Modifier
-                        },
+                        modifier = Modifier
+                            .then(if (isLeftmost) leftEdgeModifier else Modifier)
+                            .then(if (isTarget) Modifier.focusRequester(targetItemRequester!!) else Modifier),
                         onFocused = { onSceneFocused(scene, false) },
                         onClick = { onSceneClick(scene) }
                     )
@@ -1130,4 +1348,244 @@ private fun categoryIcon(key: String): ImageVector = when (key.uppercase()) {
     "SONGBIRD" -> Icons.Rounded.EmojiNature
     "CLOCK" -> Icons.Rounded.History
     else -> Icons.Rounded.Fireplace
+}
+
+@OptIn(ExperimentalTvMaterial3Api::class, ExperimentalFoundationApi::class)
+@Composable
+private fun HomeCategoryDrawer(
+    categories: List<AmbienceCategory>,
+    activeCategoryId: String?,
+    accent: Color,
+    onOpenSettings: () -> Unit,
+    onSelectCategory: (String) -> Unit,
+    onDismiss: () -> Unit
+) {
+    val activeIndex = remember(categories, activeCategoryId) {
+        categories.indexOfFirst { it.id == activeCategoryId }.coerceAtLeast(0)
+    }
+    val listState = rememberLazyListState(initialFirstVisibleItemIndex = activeIndex)
+    val settingsFocusRequester = remember { FocusRequester() }
+    val activeItemFocusRequester = remember { FocusRequester() }
+    val pivotSpec = remember { TvPivotBringIntoViewSpec(parentFraction = 0.12f) }
+
+    LaunchedEffect(Unit) {
+        if (categories.isNotEmpty()) {
+            listState.scrollToItem(activeIndex)
+            requestFocusSafely(activeItemFocusRequester)
+        } else {
+            requestFocusSafely(settingsFocusRequester)
+        }
+    }
+
+    val isRtl = LocalLayoutDirection.current == LayoutDirection.Rtl
+    val closeDrawerKey = if (isRtl) AndroidKeyEvent.KEYCODE_DPAD_LEFT else AndroidKeyEvent.KEYCODE_DPAD_RIGHT
+    val stayInDrawerKey = if (isRtl) AndroidKeyEvent.KEYCODE_DPAD_RIGHT else AndroidKeyEvent.KEYCODE_DPAD_LEFT
+
+    Column(
+        modifier = Modifier
+            .width(304.dp)
+            .fillMaxHeight()
+            .background(AmbienceColors.GlassDrawer)
+            .border(BorderStroke(1.dp, AmbienceColors.GlassBorder))
+            .onPreviewKeyEvent { event ->
+                if (event.type == KeyEventType.KeyDown) {
+                    when (event.nativeKeyEvent.keyCode) {
+                        closeDrawerKey -> {
+                            onDismiss()
+                            true
+                        }
+
+                        stayInDrawerKey -> true
+
+                        else -> false
+                    }
+                } else {
+                    false
+                }
+            }
+            .padding(horizontal = 18.dp, vertical = 22.dp),
+        verticalArrangement = Arrangement.spacedBy(12.dp)
+    ) {
+        // Drawer Header
+        Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(10.dp),
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                TvBrandMark(accent = accent)
+                Text(
+                    text = stringResource(R.string.home_drawer_title),
+                    color = AmbienceColors.OnSurface,
+                    fontSize = 18.sp,
+                    fontWeight = FontWeight.Bold,
+                    modifier = Modifier.weight(1f)
+                )
+                Box(
+                    modifier = Modifier
+                        .clip(RoundedCornerShape(50))
+                        .background(accent.copy(alpha = 0.22f))
+                        .padding(horizontal = 9.dp, vertical = 3.dp)
+                ) {
+                    Text(
+                        text = "${categories.size}",
+                        color = accent,
+                        fontSize = 12.sp,
+                        fontWeight = FontWeight.Bold
+                    )
+                }
+            }
+
+            Text(
+                text = stringResource(R.string.home_drawer_hint),
+                color = AmbienceColors.SecondaryText,
+                fontSize = 11.sp
+            )
+        }
+
+        // Top Pinned Settings Action
+        val settingsFocusedInk = contrastingOnAccent(accent)
+        Button(
+            onClick = onOpenSettings,
+            modifier = Modifier
+                .fillMaxWidth()
+                .focusRequester(settingsFocusRequester),
+            contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
+            shape = ButtonDefaults.shape(shape = RoundedCornerShape(12.dp)),
+            scale = ButtonDefaults.scale(focusedScale = 1.03f),
+            colors = ButtonDefaults.colors(
+                containerColor = accent.copy(alpha = 0.16f),
+                contentColor = AmbienceColors.OnSurface,
+                focusedContainerColor = accent,
+                focusedContentColor = settingsFocusedInk
+            ),
+            border = ButtonDefaults.border(
+                border = Border(
+                    border = BorderStroke(1.dp, accent.copy(alpha = 0.55f)),
+                    shape = RoundedCornerShape(12.dp)
+                ),
+                focusedBorder = Border(
+                    border = BorderStroke(2.dp, Color.White.copy(alpha = 0.85f)),
+                    shape = RoundedCornerShape(12.dp)
+                )
+            )
+        ) {
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(10.dp),
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                Icon(
+                    imageVector = Icons.Rounded.Settings,
+                    contentDescription = null,
+                    modifier = Modifier.size(19.dp)
+                )
+                Column(modifier = Modifier.weight(1f)) {
+                    Text(
+                        text = stringResource(R.string.home_drawer_settings),
+                        fontSize = 14.sp,
+                        fontWeight = FontWeight.Bold,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                    Text(
+                        text = stringResource(R.string.home_drawer_settings_subtitle),
+                        fontSize = 11.sp,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis,
+                        modifier = Modifier.graphicsLayer { alpha = 0.78f }
+                    )
+                }
+            }
+        }
+
+        Box(
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(1.dp)
+                .background(AmbienceColors.GlassBorderSubtle)
+        )
+
+        // Category Jump List
+        CompositionLocalProvider(LocalBringIntoViewSpec provides pivotSpec) {
+            LazyColumn(
+                state = listState,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .weight(1f),
+                contentPadding = PaddingValues(vertical = 4.dp),
+                verticalArrangement = Arrangement.spacedBy(6.dp)
+            ) {
+                itemsIndexed(
+                    items = categories,
+                    key = { _, cat -> "drawer_${cat.id}" }
+                ) { idx, category ->
+                    val catAccent = parseHexColor(category.accentHex, accent)
+                    val isActive = category.id == activeCategoryId
+                    val focusedInk = contrastingOnAccent(catAccent)
+
+                    Button(
+                        onClick = { onSelectCategory(category.id) },
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .then(
+                                if (idx == activeIndex) {
+                                    Modifier.focusRequester(activeItemFocusRequester)
+                                } else {
+                                    Modifier
+                                }
+                            ),
+                        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
+                        shape = ButtonDefaults.shape(shape = RoundedCornerShape(12.dp)),
+                        scale = ButtonDefaults.scale(focusedScale = 1.03f),
+                        colors = ButtonDefaults.colors(
+                            containerColor = if (isActive) catAccent.copy(alpha = 0.20f) else Color(0x66161C2B),
+                            contentColor = AmbienceColors.OnSurface,
+                            focusedContainerColor = catAccent,
+                            focusedContentColor = focusedInk
+                        ),
+                        border = ButtonDefaults.border(
+                            border = Border(
+                                border = BorderStroke(
+                                    width = 1.dp,
+                                    color = if (isActive) catAccent.copy(alpha = 0.70f) else AmbienceColors.GlassBorderSubtle
+                                ),
+                                shape = RoundedCornerShape(12.dp)
+                            ),
+                            focusedBorder = Border(
+                                border = BorderStroke(2.dp, Color.White.copy(alpha = 0.85f)),
+                                shape = RoundedCornerShape(12.dp)
+                            )
+                        )
+                    ) {
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(10.dp),
+                            modifier = Modifier.fillMaxWidth()
+                        ) {
+                            Icon(
+                                imageVector = categoryIcon(category.iconKey),
+                                contentDescription = null,
+                                modifier = Modifier.size(18.dp)
+                            )
+                            Text(
+                                text = category.title,
+                                fontSize = 14.sp,
+                                fontWeight = if (isActive) FontWeight.Bold else FontWeight.Medium,
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis,
+                                modifier = Modifier.weight(1f)
+                            )
+                            Text(
+                                text = "${category.scenes.size}",
+                                fontSize = 12.sp,
+                                fontWeight = FontWeight.SemiBold,
+                                modifier = Modifier.graphicsLayer { alpha = 0.78f }
+                            )
+                        }
+                    }
+                }
+            }
+        }
+    }
 }

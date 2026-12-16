@@ -19,6 +19,7 @@ import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -42,6 +43,7 @@ import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.Favorite
 import androidx.compose.material.icons.rounded.FavoriteBorder
 import androidx.compose.material.icons.rounded.GraphicEq
+import androidx.compose.material.icons.rounded.Language
 import androidx.compose.material.icons.rounded.LibraryMusic
 import androidx.compose.material.icons.rounded.MusicNote
 import androidx.compose.material.icons.rounded.Pause
@@ -71,10 +73,12 @@ import androidx.compose.ui.input.key.KeyEventType
 import androidx.compose.ui.input.key.onPreviewKeyEvent
 import androidx.compose.ui.input.key.type
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.tv.material3.Border
@@ -94,6 +98,7 @@ import com.faysoft.tvambience.data.model.AudioMode
 import com.faysoft.tvambience.data.model.MusicTrack
 import com.faysoft.tvambience.data.model.SceneItem
 import com.faysoft.tvambience.data.model.VisualType
+import com.faysoft.tvambience.data.preferences.AppLanguage
 import com.faysoft.tvambience.data.preferences.ClockStyle
 import com.faysoft.tvambience.player.PlayerUiState
 import com.faysoft.tvambience.ui.components.TvPivotBringIntoViewSpec
@@ -409,9 +414,8 @@ fun PlayerAudioMixerDrawer(
 
     Column(
         modifier = modifier
-            .width(396.dp)
-            .fillMaxHeight()
-            .padding(top = 24.dp, bottom = 24.dp, end = 28.dp)
+            .width(540.dp)
+            .heightIn(max = 476.dp)
             .clip(drawerShape)
             .background(AmbienceColors.GlassDrawer)
             .border(
@@ -429,21 +433,42 @@ fun PlayerAudioMixerDrawer(
             }
             .verticalScroll(scrollState)
             .padding(22.dp),
-        verticalArrangement = Arrangement.spacedBy(18.dp)
+        verticalArrangement = Arrangement.spacedBy(16.dp)
     ) {
-        Column(verticalArrangement = Arrangement.spacedBy(3.dp)) {
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.SpaceBetween,
+            verticalAlignment = Alignment.Top
+        ) {
+            Column(
+                modifier = Modifier.weight(1f),
+                verticalArrangement = Arrangement.spacedBy(3.dp)
+            ) {
+                Text(
+                    text = stringResource(R.string.drawer_audio_title),
+                    color = AmbienceColors.OnSurface,
+                    fontSize = 20.sp,
+                    fontWeight = FontWeight.Bold
+                )
+                Text(
+                    text = scene.title,
+                    color = AmbienceColors.SecondaryText,
+                    fontSize = 13.sp,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis
+                )
+            }
+            Spacer(modifier = Modifier.width(12.dp))
             Text(
-                text = stringResource(R.string.drawer_audio_title),
-                color = AmbienceColors.OnSurface,
-                fontSize = 20.sp,
-                fontWeight = FontWeight.Bold
-            )
-            Text(
-                text = scene.title,
+                text = stringResource(R.string.modal_back_close_hint),
                 color = AmbienceColors.SecondaryText,
-                fontSize = 13.sp,
-                maxLines = 1,
-                overflow = TextOverflow.Ellipsis
+                fontSize = 11.sp,
+                fontWeight = FontWeight.Medium,
+                modifier = Modifier
+                    .clip(RoundedCornerShape(8.dp))
+                    .background(AmbienceColors.GlassChip)
+                    .border(1.dp, AmbienceColors.GlassBorderSubtle, RoundedCornerShape(8.dp))
+                    .padding(horizontal = 10.dp, vertical = 5.dp)
             )
         }
 
@@ -568,6 +593,7 @@ fun PlayerAudioMixerDrawer(
 fun PlayerSettingsDrawer(
     uiState: PlayerUiState,
     scene: SceneItem,
+    selectedLanguageTag: String,
     accent: Color,
     initialFocusRequester: FocusRequester,
     onInteraction: () -> Unit,
@@ -575,6 +601,7 @@ fun PlayerSettingsDrawer(
     onCycleSleepTimer: () -> Unit,
     onCycleClockMode: () -> Unit,
     onCycleDimmerLevel: () -> Unit,
+    onStepLanguage: (Int) -> Unit,
     modifier: Modifier = Modifier
 ) {
     val drawerShape = RoundedCornerShape(24.dp)
@@ -583,9 +610,8 @@ fun PlayerSettingsDrawer(
 
     Column(
         modifier = modifier
-            .width(380.dp)
-            .fillMaxHeight()
-            .padding(top = 24.dp, bottom = 24.dp, end = 28.dp)
+            .width(520.dp)
+            .heightIn(max = 460.dp)
             .clip(drawerShape)
             .background(AmbienceColors.GlassDrawer)
             .border(
@@ -605,19 +631,40 @@ fun PlayerSettingsDrawer(
             .padding(22.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
-        Column(verticalArrangement = Arrangement.spacedBy(3.dp)) {
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.SpaceBetween,
+            verticalAlignment = Alignment.Top
+        ) {
+            Column(
+                modifier = Modifier.weight(1f),
+                verticalArrangement = Arrangement.spacedBy(3.dp)
+            ) {
+                Text(
+                    text = stringResource(R.string.drawer_settings_title),
+                    color = AmbienceColors.OnSurface,
+                    fontSize = 20.sp,
+                    fontWeight = FontWeight.Bold
+                )
+                Text(
+                    text = scene.title,
+                    color = AmbienceColors.SecondaryText,
+                    fontSize = 13.sp,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis
+                )
+            }
+            Spacer(modifier = Modifier.width(12.dp))
             Text(
-                text = stringResource(R.string.drawer_settings_title),
-                color = AmbienceColors.OnSurface,
-                fontSize = 20.sp,
-                fontWeight = FontWeight.Bold
-            )
-            Text(
-                text = scene.title,
+                text = stringResource(R.string.modal_back_close_hint),
                 color = AmbienceColors.SecondaryText,
-                fontSize = 13.sp,
-                maxLines = 1,
-                overflow = TextOverflow.Ellipsis
+                fontSize = 11.sp,
+                fontWeight = FontWeight.Medium,
+                modifier = Modifier
+                    .clip(RoundedCornerShape(8.dp))
+                    .background(AmbienceColors.GlassChip)
+                    .border(1.dp, AmbienceColors.GlassBorderSubtle, RoundedCornerShape(8.dp))
+                    .padding(horizontal = 10.dp, vertical = 5.dp)
             )
         }
 
@@ -682,6 +729,12 @@ fun PlayerSettingsDrawer(
             active = dimmerPercent > 0,
             accent = accent,
             onClick = onCycleDimmerLevel
+        )
+
+        TvLanguageSettingRow(
+            selectedLanguageTag = selectedLanguageTag,
+            accent = accent,
+            onStepLanguage = onStepLanguage
         )
     }
 }
@@ -1028,7 +1081,7 @@ private fun StatusChip(
 
 @OptIn(ExperimentalTvMaterial3Api::class)
 @Composable
-private fun MixerModeButton(
+internal fun MixerModeButton(
     icon: ImageVector,
     label: String,
     selected: Boolean,
@@ -1081,7 +1134,7 @@ private fun MixerModeButton(
 
 @OptIn(ExperimentalTvMaterial3Api::class)
 @Composable
-private fun TvDrawerVolumeSlider(
+internal fun TvDrawerVolumeSlider(
     icon: ImageVector,
     label: String,
     volume: Float,
@@ -1158,7 +1211,11 @@ private fun TvDrawerVolumeSlider(
             }
             Spacer(modifier = Modifier.width(8.dp))
             Text(
-                text = if (active) "◀ %$percent ▶" else stringResource(R.string.drawer_volume_off),
+                text = if (active) {
+                    stringResource(R.string.drawer_volume_percent_fmt, percent)
+                } else {
+                    stringResource(R.string.drawer_volume_off)
+                },
                 color = if (isFocused) accent else AmbienceColors.SecondaryText,
                 fontSize = 13.sp,
                 fontWeight = FontWeight.SemiBold
@@ -1250,7 +1307,7 @@ private fun TrackSelectRow(
 
 @OptIn(ExperimentalTvMaterial3Api::class)
 @Composable
-private fun TvSettingRow(
+internal fun TvSettingRow(
     icon: ImageVector,
     title: String,
     value: String,
@@ -1323,7 +1380,103 @@ private fun TvSettingRow(
 
 @OptIn(ExperimentalTvMaterial3Api::class)
 @Composable
-private fun DrawerSectionHeader(title: String) {
+internal fun TvLanguageSettingRow(
+    selectedLanguageTag: String,
+    accent: Color,
+    onStepLanguage: (Int) -> Unit,
+    modifier: Modifier = Modifier
+) {
+    val selectedLang = AppLanguage.fromTag(selectedLanguageTag)
+    val displayValue = if (selectedLang == AppLanguage.SYSTEM) {
+        stringResource(R.string.language_system_auto)
+    } else {
+        selectedLang.nativeName
+    }
+    val isRtl = LocalLayoutDirection.current == LayoutDirection.Rtl
+    val focusedInk = contrastingOnAccent(accent)
+    var isFocused by remember { mutableStateOf(false) }
+
+    Button(
+        onClick = { onStepLanguage(1) },
+        modifier = modifier
+            .fillMaxWidth()
+            .onFocusChanged { isFocused = it.isFocused }
+            .onPreviewKeyEvent { event ->
+                if (event.type == KeyEventType.KeyDown) {
+                    when (event.nativeKeyEvent.keyCode) {
+                        AndroidKeyEvent.KEYCODE_DPAD_LEFT -> {
+                            onStepLanguage(if (isRtl) 1 else -1)
+                            true
+                        }
+
+                        AndroidKeyEvent.KEYCODE_DPAD_RIGHT -> {
+                            onStepLanguage(if (isRtl) -1 else 1)
+                            true
+                        }
+
+                        else -> false
+                    }
+                } else {
+                    false
+                }
+            },
+        contentPadding = PaddingValues(horizontal = 16.dp, vertical = 13.dp),
+        shape = ButtonDefaults.shape(shape = RoundedCornerShape(14.dp)),
+        scale = ButtonDefaults.scale(focusedScale = 1.03f),
+        colors = ButtonDefaults.colors(
+            containerColor = if (selectedLang != AppLanguage.SYSTEM) accent.copy(alpha = 0.16f) else AmbienceColors.GlassChip,
+            contentColor = AmbienceColors.OnSurface,
+            focusedContainerColor = accent,
+            focusedContentColor = focusedInk
+        ),
+        border = ButtonDefaults.border(
+            border = Border(
+                border = BorderStroke(
+                    width = 1.dp,
+                    color = if (selectedLang != AppLanguage.SYSTEM) accent.copy(alpha = 0.55f) else AmbienceColors.GlassBorderSubtle
+                ),
+                shape = RoundedCornerShape(14.dp)
+            )
+        )
+    ) {
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.SpaceBetween,
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(10.dp),
+                modifier = Modifier.weight(1f)
+            ) {
+                Icon(
+                    imageVector = Icons.Rounded.Language,
+                    contentDescription = null,
+                    tint = if (isFocused) focusedInk else accent,
+                    modifier = Modifier.size(19.dp)
+                )
+                Text(
+                    text = stringResource(R.string.setting_language),
+                    fontSize = 15.sp,
+                    fontWeight = FontWeight.SemiBold,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis
+                )
+            }
+            Spacer(modifier = Modifier.width(8.dp))
+            Text(
+                text = "◀ $displayValue ▶",
+                color = if (isFocused) focusedInk else accent,
+                fontSize = 13.sp,
+                fontWeight = FontWeight.Bold
+            )
+        }
+    }
+}
+
+@OptIn(ExperimentalTvMaterial3Api::class)
+@Composable
+internal fun DrawerSectionHeader(title: String) {
     Text(
         text = title.uppercase(),
         color = AmbienceColors.SecondaryText,

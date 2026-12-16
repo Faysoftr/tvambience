@@ -112,4 +112,21 @@ class HomeFocusResolverTest {
         assertEquals("t1", target.scene?.id)
         assertTrue(target.isSlideshowCard)
     }
+
+    @Test
+    fun resolve_jumpsToCategoryFirstCardWhenSceneIdIsNull() {
+        val target = HomeFocusResolver.resolve(
+            catalog = sampleCatalog,
+            selection = HomeSelectionState(
+                categoryId = "bottom_theme",
+                sceneId = null,
+                isSlideshowCard = false
+            )
+        )
+
+        assertEquals(1, target.categoryIndex)
+        assertEquals(0, target.rowItemIndex)
+        assertEquals("b_vid", target.scene?.id)
+        assertFalse(target.isSlideshowCard)
+    }
 }

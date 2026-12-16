@@ -14,9 +14,7 @@ import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.animation.scaleIn
 import androidx.compose.animation.scaleOut
-import androidx.compose.animation.slideInHorizontally
 import androidx.compose.animation.slideInVertically
-import androidx.compose.animation.slideOutHorizontally
 import androidx.compose.animation.slideOutVertically
 import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.background
@@ -52,6 +50,7 @@ import androidx.compose.ui.input.key.KeyEventType
 import androidx.compose.ui.input.key.onKeyEvent
 import androidx.compose.ui.input.key.type
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.TextStyle
@@ -87,6 +86,7 @@ import java.util.Locale
 fun PlayerScreen(
     uiState: PlayerUiState,
     videoPlayer: ExoPlayer,
+    selectedLanguageTag: String,
     onClose: () -> Unit,
     onPreviousScene: () -> Unit,
     onNextScene: () -> Unit,
@@ -101,6 +101,7 @@ fun PlayerScreen(
     onCycleSleepTimer: () -> Unit,
     onCycleClockMode: () -> Unit,
     onCycleDimmerLevel: () -> Unit,
+    onStepLanguage: (Int) -> Unit,
     onToggleFavorite: (String) -> Unit
 ) {
     val scene = uiState.currentScene ?: return
@@ -247,7 +248,7 @@ fun PlayerScreen(
             )
         }
 
-        // 3. Subtle Vignette when a side drawer is open for contrast
+        // 3. Dim scrim when a centered modal overlay is open for contrast
         AnimatedVisibility(
             visible = isDrawerOpen,
             enter = fadeIn(tween(240)),
@@ -256,13 +257,7 @@ fun PlayerScreen(
             Box(
                 modifier = Modifier
                     .fillMaxSize()
-                    .background(
-                        Brush.horizontalGradient(
-                            0.0f to Color.Transparent,
-                            0.55f to Color(0x5507090E),
-                            1.0f to Color(0xBB07090E)
-                        )
-                    )
+                    .background(Color(0x9905070C))
             )
         }
 
@@ -417,12 +412,12 @@ fun PlayerScreen(
             )
         }
 
-        // 7B. Layer 2 — Right-Side Glass Audio & Music Mixer Drawer
+        // 7B. Layer 2 — Centered Glass Audio & Music Mixer Modal
         AnimatedVisibility(
             visible = overlayMode == PlayerOverlayMode.AUDIO_MIXER,
-            enter = fadeIn(tween(220)) + slideInHorizontally(tween(260)) { it / 2 },
-            exit = fadeOut(tween(180)) + slideOutHorizontally(tween(220)) { it / 2 },
-            modifier = Modifier.align(Alignment.CenterEnd)
+            enter = fadeIn(tween(220)) + scaleIn(tween(240), initialScale = 0.94f),
+            exit = fadeOut(tween(180)) + scaleOut(tween(180), targetScale = 0.96f),
+            modifier = Modifier.align(Alignment.Center)
         ) {
             PlayerAudioMixerDrawer(
                 uiState = uiState,
@@ -449,16 +444,17 @@ fun PlayerScreen(
             )
         }
 
-        // 7C. Layer 2 — Right-Side Glass Settings Drawer
+        // 7C. Layer 2 — Centered Glass Settings Modal
         AnimatedVisibility(
             visible = overlayMode == PlayerOverlayMode.SETTINGS,
-            enter = fadeIn(tween(220)) + slideInHorizontally(tween(260)) { it / 2 },
-            exit = fadeOut(tween(180)) + slideOutHorizontally(tween(220)) { it / 2 },
-            modifier = Modifier.align(Alignment.CenterEnd)
+            enter = fadeIn(tween(220)) + scaleIn(tween(240), initialScale = 0.94f),
+            exit = fadeOut(tween(180)) + scaleOut(tween(180), targetScale = 0.96f),
+            modifier = Modifier.align(Alignment.Center)
         ) {
             PlayerSettingsDrawer(
                 uiState = uiState,
                 scene = scene,
+                selectedLanguageTag = selectedLanguageTag,
                 accent = accent,
                 initialFocusRequester = settingsDrawerInitialFocus,
                 onInteraction = { touchInteraction() },
@@ -477,6 +473,10 @@ fun PlayerScreen(
                 onCycleDimmerLevel = {
                     touchInteraction()
                     onCycleDimmerLevel()
+                },
+                onStepLanguage = { delta ->
+                    touchInteraction()
+                    onStepLanguage(delta)
                 }
             )
         }
@@ -592,13 +592,14 @@ private fun OledSafeClockOverlay(
     accent: Color,
     modifier: Modifier = Modifier
 ) {
+    val activeLocale = LocalConfiguration.current.locales[0] ?: Locale.getDefault()
     var timeText by remember { mutableStateOf("") }
     var dateText by remember { mutableStateOf("") }
     var minuteTick by remember { mutableLongStateOf(System.currentTimeMillis() / 60_000L) }
 
-    LaunchedEffect(Unit) {
-        val timeFormatter = SimpleDateFormat("HH:mm", Locale.getDefault())
-        val dateFormatter = SimpleDateFormat("d MMMM, EEE", Locale.forLanguageTag("tr-TR"))
+    LaunchedEffect(activeLocale) {
+        val timeFormatter = SimpleDateFormat("HH:mm", activeLocale)
+        val dateFormatter = SimpleDateFormat("d MMMM, EEE", activeLocale)
         while (true) {
             val now = System.currentTimeMillis()
             val date = Date(now)

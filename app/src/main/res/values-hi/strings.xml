@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TV Ambience</string>
+    <string name="brand_tagline">4K एम्बिएंस और साउंड अनुभव</string>
+    <string name="home_play_hint">चलाने के लिए OK दबाएं</string>
+    <string name="home_browse_hint">थीम देखने के लिए रिमोट की दिशा कुंजियां दबाएं</string>
+
+    <string name="mood_all">सभी</string>
+    <string name="mood_cozy_lounge">आरामदेह और लाउंज</string>
+    <string name="mood_nature_seasons">प्रकृति और मौसम</string>
+    <string name="mood_animals">जानवर</string>
+    <string name="mood_cosmos_epic">ब्रह्मांड और महाकाव्य</string>
+
+    <string name="shelf_favorites">पसंदीदा</string>
+    <string name="shelf_recents">हाल ही में देखे गए</string>
+    <string name="home_surprise_action">सरप्राइज़</string>
+    <string name="home_slideshow_subtitle_fmt">इस थीम के %d दृश्य आपके चुने समय पर सिनेमैटिक बदलाव के साथ चलते हैं।</string>
+    <string name="home_slideshow_badge_fmt">%d दृश्य स्लाइडशो</string>
+    <string name="home_music_count_fmt">%d संगीत</string>
+    <string name="home_slideshow_play_hint">स्लाइडशो शुरू करने के लिए OK दबाएं</string>
+    <string name="home_count_scenes_fmt">•  %d दृश्य</string>
+    <string name="home_count_video_image_fmt">•  %1$d वीडियो • %2$d चित्र</string>
+    <string name="slideshow_auto_count_fmt">ऑटो परिवर्तन • %d दृश्य</string>
+    <string name="home_drawer_title">थीम</string>
+    <string name="home_drawer_hint">चुनें: OK  •  बंद करें: ▶ / वापस</string>
+    <string name="home_drawer_edge_hint">◀ मेनू</string>
+    <string name="home_drawer_settings">सेटिंग्स</string>
+    <string name="home_drawer_settings_subtitle">ध्वनि, स्लाइडशो और डिस्प्ले</string>
+    <string name="home_settings_title">स्लाइडशो और एम्बिएंस सेटिंग्स</string>
+    <string name="home_settings_subtitle">सभी दृश्यों और स्लाइडशो के लिए डिफ़ॉल्ट सेटिंग्स</string>
+    <string name="home_settings_display_section">स्लाइडशो और स्क्रीन</string>
+    <string name="modal_back_close_hint">बंद करें: वापस</string>
+
+    <string name="badge_video">वीडियो</string>
+    <string name="badge_image">चित्र</string>
+    <string name="badge_silent">मूक</string>
+
+    <string name="audio_mode_silent">मूक</string>
+    <string name="audio_mode_ambience">केवल वातावरण</string>
+    <string name="audio_mode_music">केवल संगीत</string>
+    <string name="audio_mode_both">वातावरण + संगीत</string>
+
+    <string name="volume_ambience_default">वातावरण ध्वनि</string>
+    <string name="volume_music_prefix">संगीत</string>
+    <string name="change_music">संगीत बदलें</string>
+
+    <string name="slideshow_single">एकल चित्र</string>
+    <string name="slideshow_playing">स्लाइडशो चालू</string>
+    <string name="slideshow_start_card">स्लाइडशो</string>
+    <string name="slideshow_interval_fmt">%d से</string>
+    <string name="slideshow_play_action">स्लाइडशो चलाएं</string>
+    <string name="slideshow_pause_action">चित्र पर रुकें</string>
+
+    <string name="sleep_timer_off">बंद</string>
+    <string name="sleep_timer_minutes">%d मि</string>
+    <string name="clock_toggle">घड़ी</string>
+    <string name="back_to_home">मुख्य मेनू</string>
+
+    <string name="player_audio_mixer">ध्वनि और संगीत</string>
+    <string name="player_scenes">दृश्य</string>
+    <string name="player_settings">सेटिंग्स</string>
+    <string name="player_favorite_add">पसंदीदा में जोड़ें</string>
+    <string name="player_favorite_remove">पसंदीदा से हटाएं</string>
+    <string name="player_favorite_added_toast">पसंदीदा में जोड़ा गया</string>
+    <string name="player_favorite_removed_toast">पसंदीदा से हटाया गया</string>
+    <string name="player_now_playing">अभी चल रहा है</string>
+    <string name="player_prev_scene">पिछला दृश्य</string>
+    <string name="player_next_scene">अगला दृश्य</string>
+    <string name="player_play_pause">चलाएं / रोकें</string>
+    <string name="player_image_counter_fmt">दृश्य %1$d / %2$d</string>
+    <string name="player_osd_compact_hint">◀ ▶ दृश्य  •  ▲ दृश्य सूची  •  वापस छिपाएं</string>
+
+    <string name="drawer_audio_title">ध्वनि और संगीत मिक्सर</string>
+    <string name="drawer_audio_mode_section">ऑडियो मोड</string>
+    <string name="drawer_volume_section">वॉल्यूम स्तर</string>
+    <string name="drawer_volume_hint">◀ / ▶ से बदलें</string>
+    <string name="drawer_volume_percent_fmt">◀ %d%% ▶</string>
+    <string name="drawer_tracks_section">संगीत ट्रैक</string>
+    <string name="drawer_volume_off">बंद</string>
+
+    <string name="drawer_settings_title">वातावरण सेटिंग्स</string>
+    <string name="setting_slideshow_interval">स्लाइड समय</string>
+    <string name="setting_sleep_timer">स्लीप टाइमर</string>
+    <string name="setting_clock_style">घड़ी शैली</string>
+    <string name="setting_night_dimmer">नाइट डिमर</string>
+    <string name="setting_language">भाषा</string>
+    <string name="language_system_auto">स्वतः (TV)</string>
+
+    <string name="clock_style_off">बंद</string>
+    <string name="clock_style_minimal">कोना मिनिमल</string>
+    <string name="clock_style_date">कोना + दिनांक</string>
+    <string name="clock_style_large">बड़ी घड़ी</string>
+
+    <string name="dimmer_off">बंद</string>
+    <string name="dimmer_percent_fmt">%d%% कम रोशनी</string>
+    <string name="sleep_remaining_min_fmt">स्लीप: %d मि</string>
+
+    <string name="filmstrip_title_fmt">%s • दृश्य</string>
+    <string name="filmstrip_hint">चुनने के लिए OK • बंद करने के लिए वापस</string>
+
+    <!-- Categories -->
+    <string name="cat_christmas_title">क्रिसमस और छुट्टियां</string>
+    <string name="cat_christmas_subtitle">गर्म रोशनी, चिमनी और सर्दियों का जादू</string>
+    <string name="cat_warm_fire_title">गर्माहट और अलाव</string>
+    <string name="cat_warm_fire_subtitle">चटकती लकड़ी और शाम की सुनहरी आंच</string>
+    <string name="cat_winter_snow_title">सर्दियां और बर्फ</string>
+    <string name="cat_winter_snow_subtitle">शांत बर्फबारी और पहाड़ी केबिन की गर्माहट</string>
+    <string name="cat_sea_summer_title">समुद्र और गर्मी</string>
+    <string name="cat_sea_summer_subtitle">सूर्यास्त की लहरें और सुहानी हवा</string>
+    <string name="cat_spring_nature_title">वसंत और प्रकृति</string>
+    <string name="cat_spring_nature_subtitle">बारिश के बाद जंगल की ताजगी और शांति</string>
+    <string name="cat_wine_lounge_title">वाइन और लाउंज</string>
+    <string name="cat_wine_lounge_subtitle">मद्धम शाम का माहौल और जैज़ धुनें</string>
+    <string name="cat_romantic_title">रोमांटिक</string>
+    <string name="cat_romantic_subtitle">तारों भरी रात और मधुर सुकूनभरी धुनें</string>
+    <string name="cat_dance_party_title">डांस और पार्टी</string>
+    <string name="cat_dance_party_subtitle">नियॉन बीट्स और ऊर्जावान रात्रि माहौल</string>
+    <string name="cat_fantasy_realms_title">काल्पनिक लोक</string>
+    <string name="cat_fantasy_realms_subtitle">अद्भुत जादुई और ब्रह्मांडीय दुनिया</string>
+    <string name="cat_cute_animals_title">प्यारे जानवर</string>
+    <string name="cat_cute_animals_subtitle">बिल्ली, पिल्ले, खरगोश और प्यारे साथी</string>
+    <string name="cat_wild_predators_title">जंगली शिकारी</string>
+    <string name="cat_wild_predators_subtitle">शेर, बाघ, हिम तेंदुआ और वन्यजीव</string>
+    <string name="cat_birds_of_prey_title">शिकारी पक्षी</string>
+    <string name="cat_birds_of_prey_subtitle">बाज़, उल्लू, चील और आकाश के सम्राट</string>
+    <string name="cat_cute_birds_title">रंगीन व गीत पक्षी</string>
+    <string name="cat_cute_birds_subtitle">पक्षियों की चहचहाहट और सुंदर वसंत पक्षी</string>
+    <string name="cat_landscapes_title">प्राकृतिक दृश्य</string>
+    <string name="cat_landscapes_subtitle">असली 2K पहाड़, झीलें, झरने और वादियां</string>
+    <string name="cat_space_title">अंतरिक्ष और ब्रह्मांड</string>
+    <string name="cat_space_subtitle">आकाशगंगाएं, नीहारिकाएं, मिल्की वे और गहरा अंतरिक्ष</string>
+    <string name="cat_volcano_title">ज्वालामुखी और लावा</string>
+    <string name="cat_volcano_subtitle">दहकता लावा, क्रेटर और अग्नि की शक्ति</string>
+
+    <!-- Ambience Sound Labels -->
+    <string name="amb_fire_crackle">आग की चटक</string>
+    <string name="amb_rain_window">खिड़की पर बारिश</string>
+    <string name="amb_ocean_waves">समुद्री लहरें</string>
+    <string name="amb_deep_ocean">गहरा महासागर</string>
+    <string name="amb_nature_wind">प्रकृति और हवा</string>
+    <string name="amb_calm_water">शांत जल</string>
+    <string name="amb_night_waves">रात्रि लहरें</string>
+    <string name="amb_sky_breeze">आकाश की हवा</string>
+    <string name="amb_campfire">कैंपफायर</string>
+    <string name="amb_cosmic_depth">ब्रह्मांडीय गहराई</string>
+    <string name="amb_cosmic_wind">अंतरिक्ष पवन</string>
+    <string name="amb_beach_waves">तट की लहरें</string>
+    <string name="amb_birdsong">पक्षियों का गीत</string>
+    <string name="amb_winter_wind">सर्द हवा</string>
+    <string name="amb_lava_fire">लावा और आग</string>
+    <string name="amb_forest_birds">वन और पक्षी</string>
+    <string name="amb_calm_night">शांत रात</string>
+    <string name="amb_warm_ambience">सुखद वातावरण</string>
+    <string name="amb_wild_wind">तेज़ हवा</string>
+    <string name="amb_summit_wind">शिखर की हवा</string>
+    <string name="amb_fireplace_winter">चिमनी और सर्दी</string>
+
+    <!-- Music Track Titles -->
+    <string name="track_spring_chill">वसंत चिल</string>
+    <string name="track_beach_chill">तटीय चिल</string>
+    <string name="track_calm_acoustic">शांत एकॉस्टिक</string>
+    <string name="track_soft_acoustic">मृदु एकॉस्टिक</string>
+    <string name="track_deep_house">डीप हाउस बीट</string>
+    <string name="track_epic_melody">महाकाव्य धुन</string>
+    <string name="track_cosmic_melody">ब्रह्मांडीय धुन</string>
+    <string name="track_romantic_melody">रोमांटिक धुन</string>
+    <string name="track_calm_melody">सुकूनभरी धुन</string>
+    <string name="track_deep_piano">गहरा पियानो</string>
+    <string name="track_morning_piano">प्रातः पियानो</string>
+    <string name="track_warm_piano">मधुर पियानो</string>
+    <string name="track_uplifting_piano">उमंग पियानो</string>
+    <string name="track_starlight_piano">तारों भरा पियानो</string>
+    <string name="track_evening_jazz">संध्या जैज़</string>
+</resources>

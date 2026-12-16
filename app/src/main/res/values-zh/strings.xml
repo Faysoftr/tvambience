@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TV Ambience</string>
+    <string name="brand_tagline">4K 氛围视觉与音效体验</string>
+    <string name="home_play_hint">按确认键播放</string>
+    <string name="home_browse_hint">使用遥控器方向键探索主题</string>
+
+    <string name="mood_all">全部</string>
+    <string name="mood_cozy_lounge">温馨休憩</string>
+    <string name="mood_nature_seasons">自然四季</string>
+    <string name="mood_animals">动物世界</string>
+    <string name="mood_cosmos_epic">宇宙史诗</string>
+
+    <string name="shelf_favorites">我的收藏</string>
+    <string name="shelf_recents">最近观看</string>
+    <string name="home_surprise_action">随机惊喜</string>
+    <string name="home_slideshow_subtitle_fmt">此主题包含 %d 个场景，将按设定时间以电影级转场循环播放。</string>
+    <string name="home_slideshow_badge_fmt">%d 场景幻灯片</string>
+    <string name="home_music_count_fmt">%d 首音乐</string>
+    <string name="home_slideshow_play_hint">按确认键开始幻灯片</string>
+    <string name="home_count_scenes_fmt">•  %d 个场景</string>
+    <string name="home_count_video_image_fmt">•  %1$d 视频 • %2$d 图片</string>
+    <string name="slideshow_auto_count_fmt">自动切换 • %d 场景</string>
+    <string name="home_drawer_title">主题分类</string>
+    <string name="home_drawer_hint">选择：确认  •  关闭：▶ / 返回</string>
+    <string name="home_drawer_edge_hint">◀ 菜单</string>
+    <string name="home_drawer_settings">设置</string>
+    <string name="home_drawer_settings_subtitle">声音、幻灯片与显示</string>
+    <string name="home_settings_title">幻灯片与氛围设置</string>
+    <string name="home_settings_subtitle">所有场景与幻灯片的默认设置</string>
+    <string name="home_settings_display_section">幻灯片与显示</string>
+    <string name="modal_back_close_hint">关闭：返回</string>
+
+    <string name="badge_video">视频</string>
+    <string name="badge_image">图片</string>
+    <string name="badge_silent">静音</string>
+
+    <string name="audio_mode_silent">静音</string>
+    <string name="audio_mode_ambience">仅环境音</string>
+    <string name="audio_mode_music">仅音乐</string>
+    <string name="audio_mode_both">环境音 + 音乐</string>
+
+    <string name="volume_ambience_default">环境音</string>
+    <string name="volume_music_prefix">音乐</string>
+    <string name="change_music">切换音乐</string>
+
+    <string name="slideshow_single">单张画面</string>
+    <string name="slideshow_playing">幻灯片开启</string>
+    <string name="slideshow_start_card">幻灯片展示</string>
+    <string name="slideshow_interval_fmt">%d 秒</string>
+    <string name="slideshow_play_action">启动幻灯片</string>
+    <string name="slideshow_pause_action">停留当前图片</string>
+
+    <string name="sleep_timer_off">关闭</string>
+    <string name="sleep_timer_minutes">%d 分钟</string>
+    <string name="clock_toggle">时钟</string>
+    <string name="back_to_home">主菜单</string>
+
+    <string name="player_audio_mixer">音效与音乐</string>
+    <string name="player_scenes">场景列表</string>
+    <string name="player_settings">设置</string>
+    <string name="player_favorite_add">加入收藏</string>
+    <string name="player_favorite_remove">取消收藏</string>
+    <string name="player_favorite_added_toast">已加入收藏</string>
+    <string name="player_favorite_removed_toast">已移出收藏</string>
+    <string name="player_now_playing">正在播放</string>
+    <string name="player_prev_scene">上一场景</string>
+    <string name="player_next_scene">下一场景</string>
+    <string name="player_play_pause">播放 / 暂停</string>
+    <string name="player_image_counter_fmt">场景 %1$d / %2$d</string>
+    <string name="player_osd_compact_hint">◀ ▶ 场景  •  ▲ 列表  •  返回 隐藏</string>
+
+    <string name="drawer_audio_title">音效与音乐混音器</string>
+    <string name="drawer_audio_mode_section">声音模式</string>
+    <string name="drawer_volume_section">音量调节</string>
+    <string name="drawer_volume_hint">按 ◀ / ▶ 调节</string>
+    <string name="drawer_volume_percent_fmt">◀ %d%% ▶</string>
+    <string name="drawer_tracks_section">音乐曲目</string>
+    <string name="drawer_volume_off">关闭</string>
+
+    <string name="drawer_settings_title">氛围设置</string>
+    <string name="setting_slideshow_interval">幻灯片间隔</string>
+    <string name="setting_sleep_timer">睡眠定时</string>
+    <string name="setting_clock_style">时钟样式</string>
+    <string name="setting_night_dimmer">夜间调暗</string>
+    <string name="setting_language">语言</string>
+    <string name="language_system_auto">自动 (TV)</string>
+
+    <string name="clock_style_off">关闭</string>
+    <string name="clock_style_minimal">角落极简</string>
+    <string name="clock_style_date">角落 + 日期</string>
+    <string name="clock_style_large">大号时钟</string>
+
+    <string name="dimmer_off">关闭</string>
+    <string name="dimmer_percent_fmt">调暗 %d%%</string>
+    <string name="sleep_remaining_min_fmt">睡眠：%d 分钟</string>
+
+    <string name="filmstrip_title_fmt">%s • 场景</string>
+    <string name="filmstrip_hint">按确认键选择 • 返回关闭</string>
+
+    <!-- Categories -->
+    <string name="cat_christmas_title">圣诞与节日</string>
+    <string name="cat_christmas_subtitle">温暖节日灯光、壁炉与冬日魔法</string>
+    <string name="cat_warm_fire_title">温暖壁炉</string>
+    <string name="cat_warm_fire_subtitle">木柴噼啪作响与温暖夜晚火光</string>
+    <string name="cat_winter_snow_title">冬日雪景</string>
+    <string name="cat_winter_snow_subtitle">静谧飞雪与木屋暖意</string>
+    <string name="cat_sea_summer_title">海洋与盛夏</string>
+    <string name="cat_sea_summer_subtitle">日落海浪与惬意夏风</string>
+    <string name="cat_spring_nature_title">春日自然</string>
+    <string name="cat_spring_nature_subtitle">雨后森林清新与宁静自然气息</string>
+    <string name="cat_wine_lounge_title">红酒与爵士廊</string>
+    <string name="cat_wine_lounge_subtitle">柔和夜色灯光与慵懒爵士韵律</string>
+    <string name="cat_romantic_title">浪漫时光</string>
+    <string name="cat_romantic_subtitle">繁星夜光与轻柔旋律</string>
+    <string name="cat_dance_party_title">舞动派对</string>
+    <string name="cat_dance_party_subtitle">霓虹节拍与活力夜晚氛围</string>
+    <string name="cat_fantasy_realms_title">奇幻秘境</string>
+    <string name="cat_fantasy_realms_subtitle">令人惊叹的魔法与宇宙幻境</string>
+    <string name="cat_cute_animals_title">萌宠乐园</string>
+    <string name="cat_cute_animals_subtitle">猫咪、幼犬、兔子与温馨伙伴</string>
+    <string name="cat_wild_predators_title">狂野猛兽</string>
+    <string name="cat_wild_predators_subtitle">雄狮、猛虎、雪豹与壮阔野生世界</string>
+    <string name="cat_birds_of_prey_title">苍穹猛禽</string>
+    <string name="cat_birds_of_prey_subtitle">金雕、猫头鹰、猎鹰与天空霸主</string>
+    <string name="cat_cute_birds_title">灵动飞鸟</string>
+    <string name="cat_cute_birds_subtitle">清脆鸟鸣与绚丽春日羽翼</string>
+    <string name="cat_landscapes_title">自然风光</string>
+    <string name="cat_landscapes_subtitle">真实 2K 雪山、湖泊、瀑布与壮丽风光</string>
+    <string name="cat_space_title">太空与宇宙</string>
+    <string name="cat_space_subtitle">星系、星云、银河与深邃宇宙</string>
+    <string name="cat_volcano_title">火山与熔岩</string>
+    <string name="cat_volcano_subtitle">炽热岩浆河流、火山口与烈焰之力</string>
+
+    <!-- Ambience Sound Labels -->
+    <string name="amb_fire_crackle">壁炉噼啪声</string>
+    <string name="amb_rain_window">窗外细雨</string>
+    <string name="amb_ocean_waves">海浪声</string>
+    <string name="amb_deep_ocean">深海之声</string>
+    <string name="amb_nature_wind">自然微风</string>
+    <string name="amb_calm_water">宁静流水</string>
+    <string name="amb_night_waves">夜间潮汐</string>
+    <string name="amb_sky_breeze">云端清风</string>
+    <string name="amb_campfire">篝火声</string>
+    <string name="amb_cosmic_depth">宇宙深空</string>
+    <string name="amb_cosmic_wind">星际之风</string>
+    <string name="amb_beach_waves">沙滩海浪</string>
+    <string name="amb_birdsong">百鸟鸣啭</string>
+    <string name="amb_winter_wind">冬日寒风</string>
+    <string name="amb_lava_fire">熔岩烈焰</string>
+    <string name="amb_forest_birds">森林鸟语</string>
+    <string name="amb_calm_night">静谧夜色</string>
+    <string name="amb_warm_ambience">温暖氛围</string>
+    <string name="amb_wild_wind">荒野强风</string>
+    <string name="amb_summit_wind">峰顶山风</string>
+    <string name="amb_fireplace_winter">壁炉与冬雪</string>
+
+    <!-- Music Track Titles -->
+    <string name="track_spring_chill">春日轻弛</string>
+    <string name="track_beach_chill">海滨舒缓</string>
+    <string name="track_calm_acoustic">宁静木吉他</string>
+    <string name="track_soft_acoustic">柔和原声</string>
+    <string name="track_deep_house">深邃浩室节奏</string>
+    <string name="track_epic_melody">史诗旋律</string>
+    <string name="track_cosmic_melody">宇宙旋律</string>
+    <string name="track_romantic_melody">浪漫旋律</string>
+    <string name="track_calm_melody">平静旋律</string>
+    <string name="track_deep_piano">深沉钢琴</string>
+    <string name="track_morning_piano">晨光钢琴</string>
+    <string name="track_warm_piano">温暖钢琴</string>
+    <string name="track_uplifting_piano">明朗钢琴</string>
+    <string name="track_starlight_piano">星光钢琴</string>
+    <string name="track_evening_jazz">夜晚爵士</string>
+</resources>

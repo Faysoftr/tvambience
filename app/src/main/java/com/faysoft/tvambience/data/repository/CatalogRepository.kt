@@ -10,14 +10,29 @@ class CatalogRepository(private val context: Context) {
     @Volatile
     private var cachedRawCatalog: AmbienceCatalog? = null
 
+    @Volatile
+    private var cachedLocalizedCatalog: AmbienceCatalog? = null
+
+    @Volatile
+    private var currentLangCode: String = "tr"
+
     fun getRawCatalog(): AmbienceCatalog {
         cachedRawCatalog?.let { return it }
         val json = context.assets.open("catalog.json").bufferedReader().use { it.readText() }
         return CatalogParser.parse(json).also { cachedRawCatalog = it }
     }
 
+    fun updateLocalization(langCode: String, localizedContext: Context) {
+        currentLangCode = langCode
+        cachedLocalizedCatalog = CatalogLocalizer.localize(
+            catalog = getRawCatalog(),
+            langCode = langCode,
+            localizedContext = localizedContext
+        )
+    }
+
     fun getCatalog(): AmbienceCatalog =
-        SeasonalVisibilityFilter.filterVisibleToday(getRawCatalog())
+        SeasonalVisibilityFilter.filterVisibleToday(cachedLocalizedCatalog ?: getRawCatalog())
 
     fun getCategoryById(categoryId: String): AmbienceCategory? =
         getCatalog().categories.firstOrNull { it.id == categoryId }

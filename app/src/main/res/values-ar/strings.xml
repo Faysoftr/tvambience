@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TV Ambience</string>
+    <string name="brand_tagline">تجربة 4K للأجواء والصوتيات</string>
+    <string name="home_play_hint">اضغط OK للتشغيل</string>
+    <string name="home_browse_hint">استخدم أزرار الاتجاه لاستكشاف الثيمات</string>
+
+    <string name="mood_all">الكل</string>
+    <string name="mood_cozy_lounge">دفء واسترخاء</string>
+    <string name="mood_nature_seasons">الطبيعة والفصول</string>
+    <string name="mood_animals">الحيوانات</string>
+    <string name="mood_cosmos_epic">الفضاء والملحمية</string>
+
+    <string name="shelf_favorites">المفضلة</string>
+    <string name="shelf_recents">شوهد مؤخراً</string>
+    <string name="home_surprise_action">مفاجأة</string>
+    <string name="home_slideshow_subtitle_fmt">تتنقل %d مشاهد من هذا القسم بسلاسة سينمائية حسب المدة المحددة.</string>
+    <string name="home_slideshow_badge_fmt">عرض شرائح (%d مشاهد)</string>
+    <string name="home_music_count_fmt">%d مقطوعات</string>
+    <string name="home_slideshow_play_hint">اضغط OK لبدء عرض الشرائح</string>
+    <string name="home_count_scenes_fmt">•  %d مشاهد</string>
+    <string name="home_count_video_image_fmt">•  %1$d فيديو • %2$d صورة</string>
+    <string name="slideshow_auto_count_fmt">انتقال تلقائي • %d مشاهد</string>
+    <string name="home_drawer_title">الأقسام</string>
+    <string name="home_drawer_hint">اختيار: OK  •  إغلاق: ◀ / رجوع</string>
+    <string name="home_drawer_edge_hint">القائمة ▶</string>
+    <string name="home_drawer_settings">الإعدادات</string>
+    <string name="home_drawer_settings_subtitle">الصوت، الشرائح والشاشة</string>
+    <string name="home_settings_title">إعدادات العرض والأجواء</string>
+    <string name="home_settings_subtitle">الإعدادات الافتراضية لجميع المشاهد</string>
+    <string name="home_settings_display_section">الشرائح والشاشة</string>
+    <string name="modal_back_close_hint">إغلاق: رجوع</string>
+
+    <string name="badge_video">فيديو</string>
+    <string name="badge_image">صورة</string>
+    <string name="badge_silent">صامت</string>
+
+    <string name="audio_mode_silent">صامت</string>
+    <string name="audio_mode_ambience">صوت الطبيعة فقط</string>
+    <string name="audio_mode_music">الموسيقى فقط</string>
+    <string name="audio_mode_both">الطبيعة + الموسيقى</string>
+
+    <string name="volume_ambience_default">صوت المحيط</string>
+    <string name="volume_music_prefix">الموسيقى</string>
+    <string name="change_music">تغيير الموسيقى</string>
+
+    <string name="slideshow_single">صورة ثابتة</string>
+    <string name="slideshow_playing">العرض يعمل</string>
+    <string name="slideshow_start_card">عرض الشرائح</string>
+    <string name="slideshow_interval_fmt">%d ث</string>
+    <string name="slideshow_play_action">تشغيل الشرائح</string>
+    <string name="slideshow_pause_action">إيقاف على الصورة</string>
+
+    <string name="sleep_timer_off">مغلق</string>
+    <string name="sleep_timer_minutes">%d د</string>
+    <string name="clock_toggle">الساعة</string>
+    <string name="back_to_home">القائمة الرئيسية</string>
+
+    <string name="player_audio_mixer">الصوت والموسيقى</string>
+    <string name="player_scenes">المشاهد</string>
+    <string name="player_settings">الإعدادات</string>
+    <string name="player_favorite_add">إضافة للمفضلة</string>
+    <string name="player_favorite_remove">إزالة من المفضلة</string>
+    <string name="player_favorite_added_toast">تمت الإضافة إلى المفضلة</string>
+    <string name="player_favorite_removed_toast">تمت الإزالة من المفضلة</string>
+    <string name="player_now_playing">يعمل الآن</string>
+    <string name="player_prev_scene">المشهد السابق</string>
+    <string name="player_next_scene">المشهد التالي</string>
+    <string name="player_play_pause">تشغيل / إيقاف مؤقت</string>
+    <string name="player_image_counter_fmt">المشهد %1$d / %2$d</string>
+    <string name="player_osd_compact_hint">◀ ▶ المشهد  •  ▲ المشاهد  •  رجوع للإخفاء</string>
+
+    <string name="drawer_audio_title">مازج الصوت والموسيقى</string>
+    <string name="drawer_audio_mode_section">وضع الصوت</string>
+    <string name="drawer_volume_section">مستويات الصوت</string>
+    <string name="drawer_volume_hint">اضبط بواسطة ◀ / ▶</string>
+    <string name="drawer_volume_percent_fmt">◀ %d%% ▶</string>
+    <string name="drawer_tracks_section">المقطوعات الموسيقية</string>
+    <string name="drawer_volume_off">مغلق</string>
+
+    <string name="drawer_settings_title">إعدادات الأجواء</string>
+    <string name="setting_slideshow_interval">مدة الشريحة</string>
+    <string name="setting_sleep_timer">مؤقت النوم</string>
+    <string name="setting_clock_style">مظهر الساعة</string>
+    <string name="setting_night_dimmer">التعتيم الليلي</string>
+    <string name="setting_language">اللغة</string>
+    <string name="language_system_auto">تلقائي (TV)</string>
+
+    <string name="clock_style_off">مغلق</string>
+    <string name="clock_style_minimal">زاوية بسيطة</string>
+    <string name="clock_style_date">زاوية + التاريخ</string>
+    <string name="clock_style_large">ساعة كبيرة</string>
+
+    <string name="dimmer_off">مغلق</string>
+    <string name="dimmer_percent_fmt">تعتيم %d%%</string>
+    <string name="sleep_remaining_min_fmt">النوم: %d د</string>
+
+    <string name="filmstrip_title_fmt">%s • المشاهد</string>
+    <string name="filmstrip_hint">اضغط OK للاختيار • رجوع للإغلاق</string>
+
+    <!-- Categories -->
+    <string name="cat_christmas_title">الأعياد والشتاء</string>
+    <string name="cat_christmas_subtitle">أضواء احتفالية دافئة ومدفأة وسحر الشتاء</string>
+    <string name="cat_warm_fire_title">الدفء والمدفأة</string>
+    <string name="cat_warm_fire_subtitle">طقطقة الحطب وإشراقة المساء الدافئة</string>
+    <string name="cat_winter_snow_title">الشتاء والثلوج</string>
+    <string name="cat_winter_snow_subtitle">تساقط الثلج الهادئ ودفء الأكواخ الجبلية</string>
+    <string name="cat_sea_summer_title">البحر والصيف</string>
+    <string name="cat_sea_summer_subtitle">أمواج الغروب ونسيم الصيف اللطيف</string>
+    <string name="cat_spring_nature_title">الربيع والطبيعة</string>
+    <string name="cat_spring_nature_subtitle">انتعاش الغابة بعد المطر وسكون الطبيعة</string>
+    <string name="cat_wine_lounge_title">أمسيات ولاونج</string>
+    <string name="cat_wine_lounge_subtitle">إضاءة مسائية خافتة وإيقاعات الجاز</string>
+    <string name="cat_romantic_title">أجواء رومانسية</string>
+    <string name="cat_romantic_subtitle">أضواء السماء المرصعة بالنجوم وألحان هادئة</string>
+    <string name="cat_dance_party_title">الرقص والحفلات</string>
+    <string name="cat_dance_party_subtitle">إيقاعات النيون وأجواء السهر النابضة</string>
+    <string name="cat_fantasy_realms_title">عوالم خيالية</string>
+    <string name="cat_fantasy_realms_subtitle">عوالم ساحرة وكونية مدهشة</string>
+    <string name="cat_cute_animals_title">حيوانات لطيفة</string>
+    <string name="cat_cute_animals_subtitle">قطط وجراء وأرانب ورفاق دافئون</string>
+    <string name="cat_wild_predators_title">مفترسات البرية</string>
+    <string name="cat_wild_predators_subtitle">أسود ونمور ونمور الثلج والحياة البرية</string>
+    <string name="cat_birds_of_prey_title">الطيور الجارحة</string>
+    <string name="cat_birds_of_prey_subtitle">النسور والبوم والصقور وأسياد السماء</string>
+    <string name="cat_cute_birds_title">الطيور المغردة</string>
+    <string name="cat_cute_birds_subtitle">تغريد العصافير وطيور الربيع الملونة</string>
+    <string name="cat_landscapes_title">مناظر طبيعية</string>
+    <string name="cat_landscapes_subtitle">جبال وبحيرات وشلالات حقيقية بدقة 2K</string>
+    <string name="cat_space_title">الفضاء والكون</string>
+    <string name="cat_space_subtitle">مجرات وسدم ودرب التبانة وأعماق الفضاء</string>
+    <string name="cat_volcano_title">البراكين والحمم</string>
+    <string name="cat_volcano_subtitle">أنهار الحمم المتوهجة والفوهات وقوة النار</string>
+
+    <!-- Ambience Sound Labels -->
+    <string name="amb_fire_crackle">طقطقة النار</string>
+    <string name="amb_rain_window">مطر على الزجاج</string>
+    <string name="amb_ocean_waves">أمواج البحر</string>
+    <string name="amb_deep_ocean">أعماق المحيط</string>
+    <string name="amb_nature_wind">الطبيعة والرياح</string>
+    <string name="amb_calm_water">مياه هادئة</string>
+    <string name="amb_night_waves">أمواج الليل</string>
+    <string name="amb_sky_breeze">نسيم السماء</string>
+    <string name="amb_campfire">نار المخيم</string>
+    <string name="amb_cosmic_depth">أعماق الكون</string>
+    <string name="amb_cosmic_wind">رياح كونية</string>
+    <string name="amb_beach_waves">أمواج الشاطئ</string>
+    <string name="amb_birdsong">زقزقة العصافير</string>
+    <string name="amb_winter_wind">رياح الشتاء</string>
+    <string name="amb_lava_fire">الحمم والنار</string>
+    <string name="amb_forest_birds">الغابة والطيور</string>
+    <string name="amb_calm_night">ليل هادئ</string>
+    <string name="amb_warm_ambience">أجواء دافئة</string>
+    <string name="amb_wild_wind">رياح برية</string>
+    <string name="amb_summit_wind">رياح القمم</string>
+    <string name="amb_fireplace_winter">المدفأة والشتاء</string>
+
+    <!-- Music Track Titles -->
+    <string name="track_spring_chill">هدوء الربيع</string>
+    <string name="track_beach_chill">هدوء الساحل</string>
+    <string name="track_calm_acoustic">أكوستيك هادئ</string>
+    <string name="track_soft_acoustic">أكوستيك ناعم</string>
+    <string name="track_deep_house">إيقاع ديب هاوس</string>
+    <string name="track_epic_melody">لحن ملحمي</string>
+    <string name="track_cosmic_melody">لحن كوني</string>
+    <string name="track_romantic_melody">لحن رومانسي</string>
+    <string name="track_calm_melody">لحن هادئ</string>
+    <string name="track_deep_piano">بيانو عميق</string>
+    <string name="track_morning_piano">بيانو الصباح</string>
+    <string name="track_warm_piano">بيانو دافئ</string>
+    <string name="track_uplifting_piano">بيانو مشرق</string>
+    <string name="track_starlight_piano">بيانو النجوم</string>
+    <string name="track_evening_jazz">جاز المساء</string>
+</resources>

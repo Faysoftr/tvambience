@@ -1,7 +1,9 @@
 package com.faysoft.tvambience
 
+import com.faysoft.tvambience.data.model.AudioMode
 import com.faysoft.tvambience.data.preferences.ClockStyle
 import com.faysoft.tvambience.data.preferences.PreferenceListHelper
+import com.faysoft.tvambience.data.preferences.UserPreferencesState
 import com.faysoft.tvambience.data.repository.CatalogParser
 import com.faysoft.tvambience.ui.home.HomeCatalogOrganizer
 import com.faysoft.tvambience.ui.home.HomeFocusResolver
@@ -218,5 +220,48 @@ class ModernUiLogicTest {
                 contrastingOnAccent(parseHexColor(brightAccent))
             )
         }
+    }
+
+    @Test
+    fun audioPreferences_updateModeAndVolumesCleanly() {
+        assertEquals(15, PreferenceListHelper.nextSlideshowInterval(10))
+        assertEquals(30, PreferenceListHelper.nextSlideshowInterval(15))
+        assertEquals(60, PreferenceListHelper.nextSlideshowInterval(30))
+        assertEquals(10, PreferenceListHelper.nextSlideshowInterval(60))
+        assertEquals(10, PreferenceListHelper.nextSlideshowInterval(99))
+
+        val initial = UserPreferencesState(
+            preferredAudioMode = AudioMode.SILENT,
+            preferredAmbienceVolume = 0f,
+            preferredMusicVolume = 0.05f,
+            hasCustomAudioPrefs = false
+        )
+        val bothEnabled = PreferenceListHelper.applyDefaultAudioMode(initial, AudioMode.BOTH)
+        assertTrue(bothEnabled.hasCustomAudioPrefs)
+        assertEquals(AudioMode.BOTH, bothEnabled.preferredAudioMode)
+        assertEquals(0.2f, bothEnabled.preferredAmbienceVolume, 0.001f)
+        assertEquals(0.2f, bothEnabled.preferredMusicVolume, 0.001f)
+
+        val ambienceReducedToZero = PreferenceListHelper.adjustDefaultAmbienceVolume(
+            PreferenceListHelper.adjustDefaultAmbienceVolume(bothEnabled, -0.10f),
+            -0.10f
+        )
+        assertEquals(0f, ambienceReducedToZero.preferredAmbienceVolume, 0.001f)
+        assertEquals(AudioMode.MUSIC_ONLY, ambienceReducedToZero.preferredAudioMode)
+
+        val musicReducedToZero = PreferenceListHelper.adjustDefaultMusicVolume(
+            PreferenceListHelper.adjustDefaultMusicVolume(ambienceReducedToZero, -0.10f),
+            -0.10f
+        )
+        assertEquals(0f, musicReducedToZero.preferredMusicVolume, 0.001f)
+        assertEquals(AudioMode.SILENT, musicReducedToZero.preferredAudioMode)
+
+        val ambienceRaisedFromSilent = PreferenceListHelper.adjustDefaultAmbienceVolume(musicReducedToZero, 0.15f)
+        assertEquals(0.15f, ambienceRaisedFromSilent.preferredAmbienceVolume, 0.001f)
+        assertEquals(AudioMode.AMBIENCE_ONLY, ambienceRaisedFromSilent.preferredAudioMode)
+
+        val bothRestored = PreferenceListHelper.adjustDefaultMusicVolume(ambienceRaisedFromSilent, 0.25f)
+        assertEquals(0.25f, bothRestored.preferredMusicVolume, 0.001f)
+        assertEquals(AudioMode.BOTH, bothRestored.preferredAudioMode)
     }
 }

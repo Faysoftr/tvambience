@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TV Ambience</string>
+    <string name="brand_tagline">4K Ortam &amp; Ses Deneyimi</string>
+    <string name="home_play_hint">Oynatmak için OK tuşuna basın</string>
+    <string name="home_browse_hint">Kumanda yön tuşlarıyla temaları keşfedin</string>
+
+    <string name="mood_all">Tümü</string>
+    <string name="mood_cozy_lounge">Sıcak &amp; Lounge</string>
+    <string name="mood_nature_seasons">Doğa &amp; Mevsim</string>
+    <string name="mood_animals">Hayvanlar</string>
+    <string name="mood_cosmos_epic">Kozmos &amp; Epik</string>
+
+    <string name="shelf_favorites">Favorilerim</string>
+    <string name="shelf_recents">Son İzlenenler</string>
+    <string name="home_surprise_action">Sürpriz</string>
+    <string name="home_slideshow_subtitle_fmt">Bu temaya ait %d sahne seçtiğin sürede sinematik geçişle döner.</string>
+    <string name="home_slideshow_badge_fmt">%d Sahne Slayt</string>
+    <string name="home_music_count_fmt">%d Müzik</string>
+    <string name="home_slideshow_play_hint">Slaytı başlatmak için OK tuşuna basın</string>
+    <string name="home_count_scenes_fmt">•  %d Sahne</string>
+    <string name="home_count_video_image_fmt">•  %1$d Video • %2$d Resim</string>
+    <string name="slideshow_auto_count_fmt">Otomatik Geçiş • %d Sahne</string>
+    <string name="home_drawer_title">Temalar</string>
+    <string name="home_drawer_hint">Seç: OK  •  Kapat: ▶ / Geri</string>
+    <string name="home_drawer_edge_hint">◀ Menü</string>
+    <string name="home_drawer_settings">Ayarlar</string>
+    <string name="home_drawer_settings_subtitle">Ses, slayt ve ekran</string>
+    <string name="home_settings_title">Slayt &amp; Ortam Ayarları</string>
+    <string name="home_settings_subtitle">Tüm sahne ve slaytlar için varsayılan ayarlar</string>
+    <string name="home_settings_display_section">Slayt &amp; Ekran</string>
+    <string name="modal_back_close_hint">Kapat: Geri</string>
+
+    <string name="badge_video">VİDEO</string>
+    <string name="badge_image">GÖRSEL</string>
+    <string name="badge_silent">Sessiz</string>
+
+    <string name="audio_mode_silent">Sessiz</string>
+    <string name="audio_mode_ambience">Sadece Ortam</string>
+    <string name="audio_mode_music">Sadece Müzik</string>
+    <string name="audio_mode_both">Ortam + Müzik</string>
+
+    <string name="volume_ambience_default">Ortam Sesi</string>
+    <string name="volume_music_prefix">Müzik</string>
+    <string name="change_music">Müzik Değiştir</string>
+
+    <string name="slideshow_single">Tek Resim</string>
+    <string name="slideshow_playing">Slayt Açık</string>
+    <string name="slideshow_start_card">Slayt Gösterisi</string>
+    <string name="slideshow_interval_fmt">%d sn</string>
+    <string name="slideshow_play_action">Slayt Başlat</string>
+    <string name="slideshow_pause_action">Tek Resimde Kal</string>
+
+    <string name="sleep_timer_off">Kapalı</string>
+    <string name="sleep_timer_minutes">%d dk</string>
+    <string name="clock_toggle">Saat</string>
+    <string name="back_to_home">Ana Menü</string>
+
+    <string name="player_audio_mixer">Ses &amp; Müzik</string>
+    <string name="player_scenes">Sahneler</string>
+    <string name="player_settings">Ayarlar</string>
+    <string name="player_favorite_add">Favoriye Ekle</string>
+    <string name="player_favorite_remove">Favoriden Çıkar</string>
+    <string name="player_favorite_added_toast">Favorilere eklendi</string>
+    <string name="player_favorite_removed_toast">Favorilerden çıkarıldı</string>
+    <string name="player_now_playing">Şimdi Oynuyor</string>
+    <string name="player_prev_scene">Önceki Sahne</string>
+    <string name="player_next_scene">Sonraki Sahne</string>
+    <string name="player_play_pause">Oynat / Duraklat</string>
+    <string name="player_image_counter_fmt">SAHNE %1$d / %2$d</string>
+    <string name="player_osd_compact_hint">◀ ▶ Sahne  •  ▲ Sahneler  •  Geri Gizle</string>
+
+    <string name="drawer_audio_title">Ses &amp; Müzik Mikseri</string>
+    <string name="drawer_audio_mode_section">Ses Modu</string>
+    <string name="drawer_volume_section">Ses Seviyeleri</string>
+    <string name="drawer_volume_hint">◀ / ▶ ile ayarla</string>
+    <string name="drawer_volume_percent_fmt">◀ %%%d ▶</string>
+    <string name="drawer_tracks_section">Müzik Parçaları</string>
+    <string name="drawer_volume_off">Kapalı</string>
+
+    <string name="drawer_settings_title">Ortam Ayarları</string>
+    <string name="setting_slideshow_interval">Slayt Süresi</string>
+    <string name="setting_sleep_timer">Uyku Zamanlayıcı</string>
+    <string name="setting_clock_style">Saat Görünümü</string>
+    <string name="setting_night_dimmer">Gece Karartma</string>
+    <string name="setting_language">Dil</string>
+    <string name="language_system_auto">Otomatik (TV)</string>
+
+    <string name="clock_style_off">Kapalı</string>
+    <string name="clock_style_minimal">Köşe Minimal</string>
+    <string name="clock_style_date">Köşe + Tarih</string>
+    <string name="clock_style_large">Büyük Saat</string>
+
+    <string name="dimmer_off">Kapalı</string>
+    <string name="dimmer_percent_fmt">%%%d Karartma</string>
+    <string name="sleep_remaining_min_fmt">Uyku: %d dk</string>
+
+    <string name="filmstrip_title_fmt">%s • Sahneler</string>
+    <string name="filmstrip_hint">Seçmek için OK • Kapatmak için Geri</string>
+
+    <!-- Categories -->
+    <string name="cat_christmas_title">Yılbaşı &amp; Noel</string>
+    <string name="cat_christmas_subtitle">Sıcak yılbaşı ışıkları, şömine ve kar büyüsü</string>
+    <string name="cat_warm_fire_title">Sıcak &amp; Şömine</string>
+    <string name="cat_warm_fire_subtitle">Odun çıtırtısı ve sıcak akşam ışığı</string>
+    <string name="cat_winter_snow_title">Kış &amp; Kar</string>
+    <string name="cat_winter_snow_subtitle">Sessiz kar yağışı ve dağ evi sıcaklığı</string>
+    <string name="cat_sea_summer_title">Deniz &amp; Yaz</string>
+    <string name="cat_sea_summer_subtitle">Gün batımı dalgaları ve yaz esintisi</string>
+    <string name="cat_spring_nature_title">Bahar &amp; Doğa</string>
+    <string name="cat_spring_nature_subtitle">Yağmur sonrası orman ve doğa ferahlığı</string>
+    <string name="cat_wine_lounge_title">Şarap &amp; Lounge</string>
+    <string name="cat_wine_lounge_subtitle">Loş akşam atmosferi ve caz ritimleri</string>
+    <string name="cat_romantic_title">Romantik</string>
+    <string name="cat_romantic_subtitle">Yıldızlı gece ışıkları ve dingin melodiler</string>
+    <string name="cat_dance_party_title">Dans &amp; Parti</string>
+    <string name="cat_dance_party_subtitle">Neon ritimler ve enerjik gece ambiyansı</string>
+    <string name="cat_fantasy_realms_title">Fantastik Alemler</string>
+    <string name="cat_fantasy_realms_subtitle">Hayret verici büyülü ve kozmik dünyalar</string>
+    <string name="cat_cute_animals_title">Sevimli Hayvanlar</string>
+    <string name="cat_cute_animals_subtitle">Kedi, köpek, tavşan ve sıcacık dostlar</string>
+    <string name="cat_wild_predators_title">Yırtıcı Hayvanlar</string>
+    <string name="cat_wild_predators_subtitle">Aslan, kaplan, kar leoparı ve vahşi doğa</string>
+    <string name="cat_birds_of_prey_title">Yırtıcı Kuşlar</string>
+    <string name="cat_birds_of_prey_subtitle">Kartal, baykuş, doğan ve gökyüzü hakimleri</string>
+    <string name="cat_cute_birds_title">Sevimli Kuşlar</string>
+    <string name="cat_cute_birds_subtitle">Kuş cıvıltıları ve renkli bahar kuşları</string>
+    <string name="cat_landscapes_title">Manzara</string>
+    <string name="cat_landscapes_subtitle">Gerçek 2K dağ, göl, şelale ve doğa manzaraları</string>
+    <string name="cat_space_title">Uzay &amp; Kozmos</string>
+    <string name="cat_space_subtitle">Galaksiler, bulutsular, Samanyolu ve derin uzay</string>
+    <string name="cat_volcano_title">Yanardağ &amp; Lav</string>
+    <string name="cat_volcano_subtitle">Kızgın lav akıntıları, kraterler ve ateşin gücü</string>
+
+    <!-- Ambience Sound Labels -->
+    <string name="amb_fire_crackle">Ateş Çıtırtısı</string>
+    <string name="amb_rain_window">Camda Yağmur</string>
+    <string name="amb_ocean_waves">Dalga Sesi</string>
+    <string name="amb_deep_ocean">Derin Okyanus</string>
+    <string name="amb_nature_wind">Doğa &amp; Rüzgar</string>
+    <string name="amb_calm_water">Durgun Su</string>
+    <string name="amb_night_waves">Gece Dalgaları</string>
+    <string name="amb_sky_breeze">Gökyüzü Esintisi</string>
+    <string name="amb_campfire">Kamp Ateşi</string>
+    <string name="amb_cosmic_depth">Kozmik Derinlik</string>
+    <string name="amb_cosmic_wind">Kozmik Rüzgar</string>
+    <string name="amb_beach_waves">Kumsal Dalgaları</string>
+    <string name="amb_birdsong">Kuş Sesleri</string>
+    <string name="amb_winter_wind">Kış Rüzgarı</string>
+    <string name="amb_lava_fire">Lav &amp; Ateş</string>
+    <string name="amb_forest_birds">Orman &amp; Kuşlar</string>
+    <string name="amb_calm_night">Sakin Gece</string>
+    <string name="amb_warm_ambience">Sıcak Ortam</string>
+    <string name="amb_wild_wind">Vahşi Rüzgar</string>
+    <string name="amb_summit_wind">Zirve Rüzgarı</string>
+    <string name="amb_fireplace_winter">Şömine &amp; Kış</string>
+
+    <!-- Music Track Titles -->
+    <string name="track_spring_chill">Bahar Chill</string>
+    <string name="track_beach_chill">Sahil Chill</string>
+    <string name="track_calm_acoustic">Sakin Akustik</string>
+    <string name="track_soft_acoustic">Yumuşak Akustik</string>
+    <string name="track_deep_house">Deep House Ritim</string>
+    <string name="track_epic_melody">Epik Melodi</string>
+    <string name="track_cosmic_melody">Kozmik Melodi</string>
+    <string name="track_romantic_melody">Romantik Melodi</string>
+    <string name="track_calm_melody">Sakin Melodi</string>
+    <string name="track_deep_piano">Derin Piyano</string>
+    <string name="track_morning_piano">Sabah Piyanosu</string>
+    <string name="track_warm_piano">Sıcak Piyano</string>
+    <string name="track_uplifting_piano">Yüksek Piyano</string>
+    <string name="track_starlight_piano">Yıldız Piyanosu</string>
+    <string name="track_evening_jazz">Akşam Cazı</string>
+</resources>
