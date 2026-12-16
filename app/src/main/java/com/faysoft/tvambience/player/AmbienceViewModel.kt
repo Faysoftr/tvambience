@@ -14,10 +14,12 @@ import com.faysoft.tvambience.data.preferences.SharedPreferencesUserStore
 import com.faysoft.tvambience.data.preferences.UserPreferencesState
 import com.faysoft.tvambience.data.preferences.UserPreferencesStore
 import com.faysoft.tvambience.data.repository.CatalogRepository
+import com.faysoft.tvambience.data.repository.RemoteCatalogFetcher
 import com.faysoft.tvambience.ui.home.HomeCatalogOrganizer
 import com.faysoft.tvambience.ui.home.HomeMood
 import com.faysoft.tvambience.ui.home.HomeSelectionState
 import com.faysoft.tvambience.ui.locale.LocaleHelper
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -25,6 +27,7 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 import java.util.Calendar
 import kotlin.random.Random
 
@@ -69,6 +72,51 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
             LocaleHelper.resolveEffectiveLocale(initialPrefs.languageTag)
         )
         applyLocalization(initLangCode, initLocalizedCtx)
+        refreshRemoteCatalog()
+    }
+
+    fun refreshRemoteCatalog() {
+        val appCtx = getApplication<Application>().applicationContext
+        viewModelScope.launch(Dispatchers.IO) {
+            val online = RemoteCatalogFetcher.isOnline(appCtx)
+            if (!online) {
+                withContext(Dispatchers.Main) {
+                    repository.updateRemoteCatalog(null, isOnline = false)
+                    publishUpdatedCatalogIfChanged()
+                }
+                return@launch
+            }
+
+            val cached = RemoteCatalogFetcher.loadCachedPayload(appCtx)
+            if (cached != null) {
+                withContext(Dispatchers.Main) {
+                    repository.updateRemoteCatalog(cached, isOnline = true)
+                    publishUpdatedCatalogIfChanged()
+                }
+            }
+
+            val latest = RemoteCatalogFetcher.fetchLatest(appCtx)
+            withContext(Dispatchers.Main) {
+                repository.updateRemoteCatalog(latest ?: cached, isOnline = true)
+                publishUpdatedCatalogIfChanged()
+            }
+        }
+    }
+
+    private fun publishUpdatedCatalogIfChanged() {
+        val nextCatalog = repository.getCatalog()
+        if (_catalog.value == nextCatalog) return
+        _catalog.value = nextCatalog
+        val currentScene = _uiState.value.currentScene ?: return
+        val updatedScene = repository.getSceneById(currentScene.id) ?: currentScene
+        val updatedCategory = repository.getCategoryById(updatedScene.categoryId)
+        _uiState.update { state ->
+            state.copy(
+                currentScene = updatedScene,
+                currentCategoryTitle = updatedCategory?.title ?: state.currentCategoryTitle,
+                currentCategoryScenes = updatedCategory?.scenes ?: state.currentCategoryScenes
+            )
+        }
     }
 
     fun stepLanguage(delta: Int) {
@@ -675,6 +723,7 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
     fun onAppResume() {
         playerEngine.onResume(_uiState.value)
         restartSlideshowLoopIfActive()
+        refreshRemoteCatalog()
     }
 
     private fun stepImageKeepingAudio(target: SceneItem, showToast: Boolean) {

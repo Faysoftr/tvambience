@@ -11,7 +11,16 @@ class CatalogRepository(private val context: Context) {
     private var cachedRawCatalog: AmbienceCatalog? = null
 
     @Volatile
+    private var cachedRemotePayload: RemoteCatalogPayload? = null
+
+    @Volatile
+    private var remoteMediaEnabled: Boolean = false
+
+    @Volatile
     private var cachedLocalizedCatalog: AmbienceCatalog? = null
+
+    @Volatile
+    private var cachedLocalizedContext: Context = context
 
     @Volatile
     private var currentLangCode: String = "tr"
@@ -24,10 +33,32 @@ class CatalogRepository(private val context: Context) {
 
     fun updateLocalization(langCode: String, localizedContext: Context) {
         currentLangCode = langCode
-        cachedLocalizedCatalog = CatalogLocalizer.localize(
+        cachedLocalizedContext = localizedContext
+        rebuildEffectiveCatalog()
+    }
+
+    fun updateRemoteCatalog(payload: RemoteCatalogPayload?, isOnline: Boolean) {
+        cachedRemotePayload = payload
+        remoteMediaEnabled = isOnline
+        rebuildEffectiveCatalog()
+    }
+
+    private fun rebuildEffectiveCatalog() {
+        val localizedLocal = CatalogLocalizer.localize(
             catalog = getRawCatalog(),
-            langCode = langCode,
-            localizedContext = localizedContext
+            langCode = currentLangCode,
+            localizedContext = cachedLocalizedContext
+        )
+        val merged = RemoteCatalogMerger.merge(
+            localCatalog = localizedLocal,
+            remote = cachedRemotePayload,
+            langCode = currentLangCode,
+            includeRemoteMedia = remoteMediaEnabled
+        )
+        cachedLocalizedCatalog = CatalogLocalizer.localizeAudioLabelsAndTracks(
+            catalog = merged,
+            langCode = currentLangCode,
+            localizedContext = cachedLocalizedContext
         )
     }
 

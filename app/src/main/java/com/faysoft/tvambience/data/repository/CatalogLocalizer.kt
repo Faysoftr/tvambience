@@ -122,6 +122,35 @@ object CatalogLocalizer {
         return catalog.copy(categories = localizedCategories)
     }
 
+    fun localizeAudioLabelsAndTracks(
+        catalog: AmbienceCatalog,
+        langCode: String,
+        localizedContext: Context
+    ): AmbienceCatalog {
+        if (langCode.equals("tr", ignoreCase = true)) {
+            return catalog
+        }
+        val localizedCategories = catalog.categories.map { category ->
+            val localizedScenes = category.scenes.map { scene ->
+                val localizedAmbience = ambienceLabelMap[scene.ambienceLabel]
+                    ?.let { localizedContext.getString(it) }
+                    ?: scene.ambienceLabel
+                val localizedTracks = scene.musicTracks.map { track ->
+                    val translatedTitle = trackTitleMap[track.title]
+                        ?.let { localizedContext.getString(it) }
+                        ?: track.title
+                    track.copy(title = translatedTitle)
+                }
+                scene.copy(
+                    ambienceLabel = localizedAmbience,
+                    musicTracks = localizedTracks
+                )
+            }
+            category.copy(scenes = localizedScenes)
+        }
+        return catalog.copy(categories = localizedCategories)
+    }
+
     private fun loadSceneStrings(context: Context, langCode: String): Map<String, Pair<String, String>> {
         val key = langCode.lowercase()
         sceneTranslationsCache[key]?.let { return it }
