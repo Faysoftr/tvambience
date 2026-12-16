@@ -7,7 +7,13 @@ import com.faysoft.tvambience.data.model.AmbienceCatalog
 import com.faysoft.tvambience.data.model.AudioMode
 import com.faysoft.tvambience.data.model.SceneItem
 import com.faysoft.tvambience.data.model.VisualType
+import com.faysoft.tvambience.data.preferences.PreferenceListHelper
+import com.faysoft.tvambience.data.preferences.SharedPreferencesUserStore
+import com.faysoft.tvambience.data.preferences.UserPreferencesState
+import com.faysoft.tvambience.data.preferences.UserPreferencesStore
 import com.faysoft.tvambience.data.repository.CatalogRepository
+import com.faysoft.tvambience.ui.home.HomeCatalogOrganizer
+import com.faysoft.tvambience.ui.home.HomeMood
 import com.faysoft.tvambience.ui.home.HomeSelectionState
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
@@ -16,16 +22,33 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
+import java.util.Calendar
+import kotlin.random.Random
 
 class AmbienceViewModel(application: Application) : AndroidViewModel(application) {
 
     private val repository = CatalogRepository(application.applicationContext)
+    private val prefsStore: UserPreferencesStore = SharedPreferencesUserStore(application.applicationContext)
     val playerEngine = AmbiencePlayerEngine(application.applicationContext)
 
     private val _catalog = MutableStateFlow(repository.getCatalog())
     val catalog: StateFlow<AmbienceCatalog> = _catalog.asStateFlow()
 
-    private val _uiState = MutableStateFlow(PlayerUiState())
+    private val _userPrefs = MutableStateFlow(prefsStore.load())
+    val userPrefs: StateFlow<UserPreferencesState> = _userPrefs.asStateFlow()
+
+    private val _selectedMood = MutableStateFlow(HomeMood.ALL)
+    val selectedMood: StateFlow<HomeMood> = _selectedMood.asStateFlow()
+
+    private val initialPrefs = _userPrefs.value
+    private val _uiState = MutableStateFlow(
+        PlayerUiState(
+            showClock = initialPrefs.showClock,
+            clockStyle = initialPrefs.clockStyle,
+            slideshowIntervalSeconds = initialPrefs.slideshowIntervalSeconds,
+            dimmerLevel = initialPrefs.dimmerLevel
+        )
+    )
     val uiState: StateFlow<PlayerUiState> = _uiState.asStateFlow()
 
     private val _lastHomeSelection = MutableStateFlow(HomeSelectionState())
@@ -35,12 +58,19 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
     private var sleepJob: Job? = null
     private var slideshowJob: Job? = null
 
+    fun setSelectedMood(mood: HomeMood) {
+        _selectedMood.value = mood
+    }
+
     fun openScene(
         scene: SceneItem,
         showSwitchToast: Boolean = false,
-        startSlideshow: Boolean = false
+        startSlideshow: Boolean = false,
+        sourceCategoryId: String = scene.categoryId
     ) {
-        val categoryTitle = repository.getCategoryById(scene.categoryId)?.title.orEmpty()
+        val category = repository.getCategoryById(scene.categoryId)
+        val categoryTitle = category?.title.orEmpty()
+        val categoryScenes = category?.scenes.orEmpty()
         val resolvedMode = AudioMixCalculator.resolveModeForScene(
             requested = scene.defaultAudioMode,
             hasAmbience = scene.hasAmbienceAudio,
@@ -48,12 +78,19 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
         )
         val (imgIdx, imgCount) = repository.getImagePositionInCategory(scene)
         val shouldPlaySlideshow = startSlideshow && scene.visualType == VisualType.IMAGE && imgCount > 1
+        val nextPreloadUri = computeNextPreloadUri(scene, imgCount)
+
+        recordRecentScene(scene.id)
 
         val current = _uiState.value
+        val prefs = _userPrefs.value
         val nextState = PlayerUiState(
             currentScene = scene,
             currentCategoryTitle = categoryTitle,
+            currentCategoryScenes = categoryScenes,
+            nextPreloadImageUri = nextPreloadUri,
             isPlaying = true,
+            isFavorite = scene.id in prefs.favoriteSceneIds,
             audioMode = resolvedMode,
             ambienceVolume = if (scene.hasAmbienceAudio) scene.defaultAmbienceVolume.coerceAtLeast(0.15f) else 0f,
             musicVolume = if (scene.hasMusic) scene.defaultMusicVolume.coerceAtLeast(0.15f) else 0f,
@@ -61,6 +98,8 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
             sleepTimerMinutes = current.sleepTimerMinutes,
             sleepRemainingSeconds = current.sleepRemainingSeconds,
             showClock = current.showClock,
+            clockStyle = current.clockStyle,
+            dimmerLevel = current.dimmerLevel,
             sceneToastText = if (showSwitchToast) "$categoryTitle • ${scene.title}" else null,
             slideshowPlaying = shouldPlaySlideshow,
             slideshowIntervalSeconds = current.slideshowIntervalSeconds,
@@ -69,7 +108,7 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
         )
 
         _lastHomeSelection.value = HomeSelectionState(
-            categoryId = scene.categoryId,
+            categoryId = sourceCategoryId,
             sceneId = scene.id,
             isSlideshowCard = startSlideshow
         )
@@ -84,7 +123,51 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
 
     fun openCategorySlideshow(categoryId: String) {
         val firstImage = repository.getFirstImageInCategory(categoryId) ?: return
-        openScene(firstImage, showSwitchToast = false, startSlideshow = true)
+        openScene(
+            scene = firstImage,
+            showSwitchToast = false,
+            startSlideshow = true,
+            sourceCategoryId = categoryId
+        )
+    }
+
+    fun openRandomAmbience() {
+        val hour = Calendar.getInstance().get(Calendar.HOUR_OF_DAY)
+        val excludeId = _uiState.value.currentScene?.id ?: _lastHomeSelection.value.sceneId
+        val picked = HomeCatalogOrganizer.pickSurpriseScene(
+            catalog = _catalog.value,
+            excludeSceneId = excludeId,
+            hourOfDay = hour,
+            randomIndex = { bound -> if (bound <= 1) 0 else Random.nextInt(bound) }
+        ) ?: return
+
+        val categoryImageCount = repository.getCategoryById(picked.categoryId)
+            ?.scenes
+            ?.count { it.visualType == VisualType.IMAGE }
+            ?: 0
+
+        openScene(
+            scene = picked,
+            showSwitchToast = true,
+            startSlideshow = picked.visualType == VisualType.IMAGE && categoryImageCount > 1,
+            sourceCategoryId = picked.categoryId
+        )
+    }
+
+    fun selectSceneInPlayer(scene: SceneItem) {
+        val current = _uiState.value.currentScene
+        if (current != null && current.id == scene.id) return
+
+        if (current != null &&
+            current.visualType == VisualType.IMAGE &&
+            scene.visualType == VisualType.IMAGE &&
+            current.categoryId == scene.categoryId
+        ) {
+            stepImageKeepingAudio(scene, showToast = true)
+            restartSlideshowLoopIfActive()
+        } else {
+            openScene(scene, showSwitchToast = true, startSlideshow = false)
+        }
     }
 
     fun closePlayer() {
@@ -95,7 +178,9 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
         _uiState.update {
             PlayerUiState(
                 showClock = it.showClock,
-                slideshowIntervalSeconds = it.slideshowIntervalSeconds
+                clockStyle = it.clockStyle,
+                slideshowIntervalSeconds = it.slideshowIntervalSeconds,
+                dimmerLevel = it.dimmerLevel
             )
         }
     }
@@ -148,14 +233,19 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
 
         if (current.visualType == VisualType.VIDEO) {
             val firstImage = repository.getFirstImageInCategory(current.categoryId) ?: return
+            val category = repository.getCategoryById(firstImage.categoryId)
             val (imgIdx, imgCount) = repository.getImagePositionInCategory(firstImage)
             val updated = state.copy(
                 currentScene = firstImage,
+                currentCategoryScenes = category?.scenes.orEmpty(),
+                nextPreloadImageUri = computeNextPreloadUri(firstImage, imgCount),
+                isFavorite = firstImage.id in _userPrefs.value.favoriteSceneIds,
                 slideshowPlaying = imgCount > 1,
                 categoryImageIndex = imgIdx,
                 categoryImageCount = imgCount,
                 isPlaying = true
             )
+            recordRecentScene(firstImage.id)
             _lastHomeSelection.value = HomeSelectionState(
                 categoryId = firstImage.categoryId,
                 sceneId = firstImage.id,
@@ -181,6 +271,7 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
             else -> 10
         }
         _uiState.update { it.copy(slideshowIntervalSeconds = nextInterval) }
+        updateAndSavePrefs { it.copy(slideshowIntervalSeconds = nextInterval) }
         restartSlideshowLoopIfActive()
     }
 
@@ -283,6 +374,31 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
         stepMusicTrack(-1)
     }
 
+    fun selectMusicTrack(index: Int) {
+        _uiState.update { state ->
+            val scene = state.currentScene ?: return@update state
+            if (index !in scene.musicTracks.indices) return@update state
+            val nextMode = if (state.audioMode == AudioMode.SILENT || state.audioMode == AudioMode.AMBIENCE_ONLY) {
+                AudioMixCalculator.resolveModeForScene(
+                    if (state.audioMode == AudioMode.AMBIENCE_ONLY) AudioMode.BOTH else AudioMode.MUSIC_ONLY,
+                    scene.hasAmbienceAudio,
+                    scene.hasMusic
+                )
+            } else {
+                state.audioMode
+            }
+            val updated = state.copy(
+                selectedMusicIndex = index,
+                audioMode = nextMode,
+                isPlaying = true,
+                musicVolume = state.musicVolume.coerceAtLeast(0.25f)
+            )
+            updated.activeMusicTrack?.let { playerEngine.switchMusicTrack(it, updated) }
+            updated
+        }
+        restartSlideshowLoopIfActive()
+    }
+
     private fun stepMusicTrack(delta: Int) {
         _uiState.update { state ->
             val scene = state.currentScene ?: return@update state
@@ -348,6 +464,31 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
         restartSlideshowLoopIfActive()
     }
 
+    fun toggleFavorite(
+        sceneId: String,
+        addedToast: String? = null,
+        removedToast: String? = null
+    ) {
+        var nowFavorite = false
+        updateAndSavePrefs { prefs ->
+            val nextFavs = PreferenceListHelper.toggleFavorite(prefs.favoriteSceneIds, sceneId)
+            nowFavorite = sceneId in nextFavs
+            prefs.copy(favoriteSceneIds = nextFavs)
+        }
+        if (_uiState.value.currentScene?.id == sceneId) {
+            val toast = if (nowFavorite) addedToast else removedToast
+            _uiState.update {
+                it.copy(
+                    isFavorite = nowFavorite,
+                    sceneToastText = toast ?: it.sceneToastText
+                )
+            }
+            if (!toast.isNullOrBlank()) {
+                scheduleToastClear()
+            }
+        }
+    }
+
     fun cycleSleepTimer() {
         val nextMinutes = when (_uiState.value.sleepTimerMinutes) {
             null -> 30
@@ -381,7 +522,25 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
     }
 
     fun toggleClock() {
-        _uiState.update { it.copy(showClock = !it.showClock) }
+        val nextShow = !_uiState.value.showClock
+        _uiState.update { it.copy(showClock = nextShow) }
+        updateAndSavePrefs { it.copy(showClock = nextShow) }
+    }
+
+    fun cycleClockMode() {
+        val current = _uiState.value
+        val (nextShow, nextStyle) = PreferenceListHelper.nextClockMode(
+            showClock = current.showClock,
+            currentStyle = current.clockStyle
+        )
+        _uiState.update { it.copy(showClock = nextShow, clockStyle = nextStyle) }
+        updateAndSavePrefs { it.copy(showClock = nextShow, clockStyle = nextStyle) }
+    }
+
+    fun cycleDimmerLevel() {
+        val nextDimmer = PreferenceListHelper.nextDimmerLevel(_uiState.value.dimmerLevel)
+        _uiState.update { it.copy(dimmerLevel = nextDimmer) }
+        updateAndSavePrefs { it.copy(dimmerLevel = nextDimmer) }
     }
 
     fun onAppPause() {
@@ -396,14 +555,26 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
 
     private fun stepImageKeepingAudio(target: SceneItem, showToast: Boolean) {
         val (imgIdx, imgCount) = repository.getImagePositionInCategory(target)
+        val category = repository.getCategoryById(target.categoryId)
+        val nextPreload = computeNextPreloadUri(target, imgCount)
+
+        recordRecentScene(target.id)
+        val favIds = _userPrefs.value.favoriteSceneIds
+
         val updated = _uiState.value.copy(
             currentScene = target,
+            currentCategoryTitle = category?.title ?: _uiState.value.currentCategoryTitle,
+            currentCategoryScenes = category?.scenes ?: _uiState.value.currentCategoryScenes,
+            nextPreloadImageUri = nextPreload,
+            isFavorite = target.id in favIds,
             categoryImageIndex = imgIdx,
             categoryImageCount = imgCount,
             sceneToastText = if (showToast) "${_uiState.value.currentCategoryTitle} • ${target.title}" else null
         )
         _lastHomeSelection.update { prev ->
             if (prev.categoryId == target.categoryId && prev.isSlideshowCard) {
+                prev
+            } else if (prev.categoryId.orEmpty().startsWith("_")) {
                 prev
             } else {
                 HomeSelectionState(
@@ -418,6 +589,24 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
         if (showToast) {
             scheduleToastClear()
         }
+    }
+
+    private fun computeNextPreloadUri(scene: SceneItem, imageCount: Int): String? {
+        if (scene.visualType != VisualType.IMAGE || imageCount <= 1) return null
+        val next = repository.getNextImageSceneInCategory(scene) ?: return null
+        return if (next.id != scene.id) next.visualUri else null
+    }
+
+    private fun recordRecentScene(sceneId: String) {
+        updateAndSavePrefs { prefs ->
+            prefs.copy(recentSceneIds = PreferenceListHelper.recordRecent(prefs.recentSceneIds, sceneId))
+        }
+    }
+
+    private inline fun updateAndSavePrefs(transform: (UserPreferencesState) -> UserPreferencesState) {
+        val updated = transform(_userPrefs.value)
+        _userPrefs.value = updated
+        prefsStore.save(updated)
     }
 
     private fun restartSlideshowLoopIfActive() {

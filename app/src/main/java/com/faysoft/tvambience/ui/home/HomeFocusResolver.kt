@@ -42,7 +42,7 @@ object HomeFocusResolver {
 
         val videoScenes = category.scenes.filter { it.visualType == VisualType.VIDEO }
         val imageScenes = category.scenes.filter { it.visualType == VisualType.IMAGE }
-        val hasSlideshowCard = imageScenes.size > 1
+        val hasSlideshowCard = !category.id.startsWith("_") && imageScenes.size > 1
         val slideshowCardIndex = videoScenes.size
 
         if (selection.categoryId == category.id) {

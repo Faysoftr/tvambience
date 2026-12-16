@@ -3,11 +3,15 @@ package com.faysoft.tvambience.player
 import com.faysoft.tvambience.data.model.AudioMode
 import com.faysoft.tvambience.data.model.MusicTrack
 import com.faysoft.tvambience.data.model.SceneItem
+import com.faysoft.tvambience.data.preferences.ClockStyle
 
 data class PlayerUiState(
     val currentScene: SceneItem? = null,
     val currentCategoryTitle: String = "",
+    val currentCategoryScenes: List<SceneItem> = emptyList(),
+    val nextPreloadImageUri: String? = null,
     val isPlaying: Boolean = true,
+    val isFavorite: Boolean = false,
     val audioMode: AudioMode = AudioMode.SILENT,
     val ambienceVolume: Float = 0.75f,
     val musicVolume: Float = 0.5f,
@@ -15,6 +19,8 @@ data class PlayerUiState(
     val sleepTimerMinutes: Int? = null,
     val sleepRemainingSeconds: Int? = null,
     val showClock: Boolean = false,
+    val clockStyle: ClockStyle = ClockStyle.CORNER_MINIMAL,
+    val dimmerLevel: Float = 0f,
     val sceneToastText: String? = null,
     val slideshowPlaying: Boolean = false,
     val slideshowIntervalSeconds: Int = 15,

@@ -5,6 +5,23 @@
     <string name="home_play_hint">Oynatmak için OK tuşuna basın</string>
     <string name="home_browse_hint">Kumanda yön tuşlarıyla temaları keşfedin</string>
 
+    <string name="mood_all">Tümü</string>
+    <string name="mood_cozy_lounge">Sıcak &amp; Lounge</string>
+    <string name="mood_nature_seasons">Doğa &amp; Mevsim</string>
+    <string name="mood_animals">Hayvanlar</string>
+    <string name="mood_cosmos_epic">Kozmos &amp; Epik</string>
+
+    <string name="shelf_favorites">Favorilerim</string>
+    <string name="shelf_recents">Son İzlenenler</string>
+    <string name="home_surprise_action">Sürpriz</string>
+    <string name="home_slideshow_subtitle_fmt">Bu temaya ait %d sahne seçtiğin sürede sinematik geçişle döner.</string>
+    <string name="home_slideshow_badge_fmt">%d Sahne Slayt</string>
+    <string name="home_music_count_fmt">%d Müzik</string>
+    <string name="home_slideshow_play_hint">Slaytı başlatmak için OK tuşuna basın</string>
+    <string name="home_count_scenes_fmt">•  %d Sahne</string>
+    <string name="home_count_video_image_fmt">•  %1$d Video • %2$d Resim</string>
+    <string name="slideshow_auto_count_fmt">Otomatik Geçiş • %d Sahne</string>
+
     <string name="badge_video">VİDEO</string>
     <string name="badge_image">GÖRSEL</string>
     <string name="badge_silent">Sessiz</string>
@@ -21,14 +38,51 @@
     <string name="slideshow_single">Tek Resim</string>
     <string name="slideshow_playing">Slayt Açık</string>
     <string name="slideshow_start_card">Slayt Gösterisi</string>
-    <string name="slideshow_interval_fmt">Süre: %d sn</string>
-    <string name="slideshow_play_action">Slaytı Başlat</string>
+    <string name="slideshow_interval_fmt">%d sn</string>
+    <string name="slideshow_play_action">Slayt Başlat</string>
     <string name="slideshow_pause_action">Tek Resimde Kal</string>
 
-    <string name="sleep_timer_off">Uyku: Kapalı</string>
-    <string name="sleep_timer_minutes">Uyku: %d dk</string>
+    <string name="sleep_timer_off">Kapalı</string>
+    <string name="sleep_timer_minutes">%d dk</string>
     <string name="clock_toggle">Saat</string>
     <string name="back_to_home">Ana Menü</string>
-    <string name="osd_dpad_hint">Ses kartında ◀ / ▶ ile ayarlayın • Geri tuşu önce karttan çıkar, sonra paneli gizler</string>
-    <string name="player_hidden_hint">Ayarlar için OK veya Aşağı • Sahne değiştir: ◀ / ▶</string>
+
+    <string name="player_audio_mixer">Ses &amp; Müzik</string>
+    <string name="player_scenes">Sahneler</string>
+    <string name="player_settings">Ayarlar</string>
+    <string name="player_favorite_add">Favoriye Ekle</string>
+    <string name="player_favorite_remove">Favoriden Çıkar</string>
+    <string name="player_favorite_added_toast">Favorilere eklendi</string>
+    <string name="player_favorite_removed_toast">Favorilerden çıkarıldı</string>
+    <string name="player_now_playing">Şimdi Oynuyor</string>
+    <string name="player_prev_scene">Önceki Sahne</string>
+    <string name="player_next_scene">Sonraki Sahne</string>
+    <string name="player_play_pause">Oynat / Duraklat</string>
+    <string name="player_image_counter_fmt">SAHNE %1$d / %2$d</string>
+    <string name="player_osd_compact_hint">◀ ▶ Sahne  •  ▲ Sahneler  •  Geri Gizle</string>
+
+    <string name="drawer_audio_title">Ses &amp; Müzik Mikseri</string>
+    <string name="drawer_audio_mode_section">Ses Modu</string>
+    <string name="drawer_volume_section">Ses Seviyeleri</string>
+    <string name="drawer_volume_hint">◀ / ▶ ile ayarla</string>
+    <string name="drawer_tracks_section">Müzik Parçaları</string>
+    <string name="drawer_volume_off">Kapalı</string>
+
+    <string name="drawer_settings_title">Ortam Ayarları</string>
+    <string name="setting_slideshow_interval">Slayt Süresi</string>
+    <string name="setting_sleep_timer">Uyku Zamanlayıcı</string>
+    <string name="setting_clock_style">Saat Görünümü</string>
+    <string name="setting_night_dimmer">Gece Karartma</string>
+
+    <string name="clock_style_off">Kapalı</string>
+    <string name="clock_style_minimal">Köşe Minimal</string>
+    <string name="clock_style_date">Köşe + Tarih</string>
+    <string name="clock_style_large">Büyük Saat</string>
+
+    <string name="dimmer_off">Kapalı</string>
+    <string name="dimmer_percent_fmt">%%%d Karartma</string>
+    <string name="sleep_remaining_min_fmt">Uyku: %d dk</string>
+
+    <string name="filmstrip_title_fmt">%s • Sahneler</string>
+    <string name="filmstrip_hint">Seçmek için OK • Kapatmak için Geri</string>
 </resources>
