@@ -22,6 +22,7 @@ fun TvAmbienceApp(
 ) {
     val catalog by viewModel.catalog.collectAsStateWithLifecycle()
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
+    val lastHomeSelection by viewModel.lastHomeSelection.collectAsStateWithLifecycle()
 
     val lifecycleOwner = LocalLifecycleOwner.current
     val context = LocalContext.current
@@ -59,6 +60,7 @@ fun TvAmbienceApp(
         if (uiState.currentScene == null) {
             HomeScreen(
                 catalog = catalog,
+                lastSelection = lastHomeSelection,
                 onSceneSelected = { scene -> viewModel.openScene(scene) },
                 onStartCategorySlideshow = { categoryId -> viewModel.openCategorySlideshow(categoryId) }
             )
@@ -75,7 +77,9 @@ fun TvAmbienceApp(
                 onSelectAudioMode = viewModel::setAudioMode,
                 onAdjustAmbienceVolume = viewModel::adjustAmbienceVolume,
                 onAdjustMusicVolume = viewModel::adjustMusicVolume,
-                onCycleMusicTrack = viewModel::cycleMusicTrack,
+                onPreviousMusicTrack = viewModel::previousMusicTrack,
+                onToggleMusicPlayPause = viewModel::toggleMusicPlayPause,
+                onNextMusicTrack = viewModel::nextMusicTrack,
                 onCycleSleepTimer = viewModel::cycleSleepTimer,
                 onToggleClock = viewModel::toggleClock
             )

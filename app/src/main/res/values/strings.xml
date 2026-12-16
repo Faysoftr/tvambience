@@ -29,6 +29,6 @@
     <string name="sleep_timer_minutes">Uyku: %d dk</string>
     <string name="clock_toggle">Saat</string>
     <string name="back_to_home">Ana Menü</string>
-    <string name="osd_dpad_hint">Ses çubuğunda ◀ / ▶ ile seviye ayarlayın • Geri ile gizleyin</string>
+    <string name="osd_dpad_hint">Ses kartında ◀ / ▶ ile ayarlayın • Geri tuşu önce karttan çıkar, sonra paneli gizler</string>
     <string name="player_hidden_hint">Ayarlar için OK veya Aşağı • Sahne değiştir: ◀ / ▶</string>
 </resources>

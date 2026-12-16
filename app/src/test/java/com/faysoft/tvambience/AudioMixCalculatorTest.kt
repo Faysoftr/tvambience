@@ -58,4 +58,37 @@ class AudioMixCalculatorTest {
         assertEquals(0.0f, AudioMixCalculator.stepVolume(0.05f, -0.2f), 0.001f)
         assertEquals(0.45f, AudioMixCalculator.stepVolume(0.55f, -0.1f), 0.001f)
     }
+
+    @Test
+    fun stepMusicTrackIndex_wrapsForwardAndBackward() {
+        assertEquals(1, AudioMixCalculator.stepMusicTrackIndex(currentIndex = 0, delta = 1, trackCount = 3))
+        assertEquals(0, AudioMixCalculator.stepMusicTrackIndex(currentIndex = 2, delta = 1, trackCount = 3))
+        assertEquals(2, AudioMixCalculator.stepMusicTrackIndex(currentIndex = 0, delta = -1, trackCount = 3))
+        assertEquals(0, AudioMixCalculator.stepMusicTrackIndex(currentIndex = 0, delta = 1, trackCount = 1))
+        assertEquals(0, AudioMixCalculator.stepMusicTrackIndex(currentIndex = 1, delta = -1, trackCount = 0))
+    }
+
+    @Test
+    fun toggleMusicInMode_togglesMusicPreservingAmbience() {
+        assertEquals(
+            AudioMode.AMBIENCE_ONLY,
+            AudioMixCalculator.toggleMusicInMode(AudioMode.BOTH, hasAmbience = true, hasMusic = true)
+        )
+        assertEquals(
+            AudioMode.BOTH,
+            AudioMixCalculator.toggleMusicInMode(AudioMode.AMBIENCE_ONLY, hasAmbience = true, hasMusic = true)
+        )
+        assertEquals(
+            AudioMode.SILENT,
+            AudioMixCalculator.toggleMusicInMode(AudioMode.MUSIC_ONLY, hasAmbience = true, hasMusic = true)
+        )
+        assertEquals(
+            AudioMode.MUSIC_ONLY,
+            AudioMixCalculator.toggleMusicInMode(AudioMode.SILENT, hasAmbience = true, hasMusic = true)
+        )
+        assertEquals(
+            AudioMode.SILENT,
+            AudioMixCalculator.toggleMusicInMode(AudioMode.AMBIENCE_ONLY, hasAmbience = false, hasMusic = false)
+        )
+    }
 }

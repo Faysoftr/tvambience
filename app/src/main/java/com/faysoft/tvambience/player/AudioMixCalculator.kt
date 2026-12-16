@@ -57,4 +57,27 @@ object AudioMixCalculator {
         val clamped = (current + delta).coerceIn(0f, 1f)
         return (clamped * 20f).roundToInt() / 20f
     }
+
+    fun stepMusicTrackIndex(currentIndex: Int, delta: Int, trackCount: Int): Int {
+        if (trackCount <= 0) return 0
+        val normalizedCurrent = ((currentIndex % trackCount) + trackCount) % trackCount
+        return ((normalizedCurrent + delta) % trackCount + trackCount) % trackCount
+    }
+
+    fun toggleMusicInMode(
+        current: AudioMode,
+        hasAmbience: Boolean,
+        hasMusic: Boolean
+    ): AudioMode {
+        if (!hasMusic) {
+            return resolveModeForScene(current, hasAmbience, hasMusic = false)
+        }
+        val toggled = when (current) {
+            AudioMode.BOTH -> AudioMode.AMBIENCE_ONLY
+            AudioMode.MUSIC_ONLY -> AudioMode.SILENT
+            AudioMode.AMBIENCE_ONLY -> AudioMode.BOTH
+            AudioMode.SILENT -> AudioMode.MUSIC_ONLY
+        }
+        return resolveModeForScene(toggled, hasAmbience, hasMusic = true)
+    }
 }

@@ -31,7 +31,7 @@ class CatalogParserTest {
         assertTrue("catalog.json must exist", catalogFile.exists())
 
         val catalog = CatalogParser.parse(catalogFile.readText(Charsets.UTF_8))
-        assertEquals(13, catalog.categories.size)
+        assertEquals(16, catalog.categories.size)
 
         val christmas = catalog.categories.firstOrNull { it.id == "christmas" }
         assertNotNull("christmas category must exist", christmas)
@@ -49,12 +49,22 @@ class CatalogParserTest {
         assertNotNull("fantasy_realms category must exist", fantasy)
         assertTrue((fantasy?.scenes?.size ?: 0) >= 7)
 
+        val landscapes = catalog.categories.firstOrNull { it.id == "landscapes" }
+        assertNotNull("landscapes category must exist", landscapes)
+        assertTrue((landscapes?.scenes?.size ?: 0) >= 10)
+
+        for (newCatId in listOf("space", "volcano")) {
+            val cat = catalog.categories.firstOrNull { it.id == newCatId }
+            assertNotNull("$newCatId category must exist", cat)
+            assertTrue("$newCatId must have >= 10 scenes", (cat?.scenes?.size ?: 0) >= 10)
+        }
+
         for (category in catalog.categories) {
-            assertTrue("Category ${category.id} must have >=1 scene", category.scenes.isNotEmpty())
+            assertTrue("Category ${category.id} must have >=10 scenes", category.scenes.size >= 10)
         }
 
         val allScenes = catalog.categories.flatMap { it.scenes }
-        assertTrue("Expected at least 86 scenes", allScenes.size >= 86)
+        assertTrue("Expected at least 162 scenes", allScenes.size >= 162)
         assertTrue(allScenes.all { it.visualType == VisualType.IMAGE || it.visualType == VisualType.VIDEO })
 
         for (scene in allScenes) {

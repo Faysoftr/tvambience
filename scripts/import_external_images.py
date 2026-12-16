@@ -25,6 +25,12 @@ IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".webp"}
 PREFIX_TO_CATEGORY = [
     ("yilbasi_noel_", "christmas"),
     ("christmas_", "christmas"),
+    ("uzay_", "space"),
+    ("space_", "space"),
+    ("yanardag_", "volcano"),
+    ("volcano_", "volcano"),
+    ("manzara_", "landscapes"),
+    ("landscapes_", "landscapes"),
     ("sevimli_hayvanlar_", "cute_animals"),
     ("cute_animals_", "cute_animals"),
     ("yirtici_hayvanlar_", "wild_predators"),
@@ -492,6 +498,306 @@ CURATED_METADATA = {
         "Kış güneşinde pembe çiçek tomurcuğunda duran bembeyaz pamuk topu kuş",
         "#FDE2E4",
     ),
+    "manzara_01_pukaki_golu_zirve": (
+        "Pukaki Gölü ve Alp Zirvesi",
+        "Cam gibi turkuaz dağ gölüne yansıyan karlı yüksek Alp zirveleri",
+        "#68BBE3",
+    ),
+    "manzara_02_glacier_vadisi_gun_batimi": (
+        "Buzul Vadisi Altın Gün Batımı",
+        "Kızıl gün batımı bulutları altında uzanan derin buzul gölü ve vadi",
+        "#FF9A62",
+    ),
+    "manzara_03_atesli_bulutlar_golu": (
+        "Kızıl Bulutlar ve Çam Gölü",
+        "Turuncu alacakaranlık bulutlarını yansıtan sakin dağ gölü ve çamlar",
+        "#FF7B54",
+    ),
+    "manzara_04_yesil_kanyon_selalesi": (
+        "Zümrüt Kanyon Şelaleleri",
+        "Yeşil doğa içinde sarp kayalıklardan dökülen görkemli şelaleler",
+        "#52B788",
+    ),
+    "manzara_05_sonbahar_granit_zirveler": (
+        "Sonbahar Granit Zirveleri",
+        "Altın sonbahar ağaçları ve berrak dağ deresi ardında yükselen granit dağlar",
+        "#E9C46A",
+    ),
+    "manzara_06_buyuk_kanyon_safagi": (
+        "Büyük Kanyon Gün Doğumu",
+        "Uçsuz bucaksız kanyon vadisi üzerinde doğan sıcak sabah güneşi",
+        "#F4A261",
+    ),
+    "manzara_07_ayna_golu_gun_batimi": (
+        "Pastel Ayna Gölü Gün Batımı",
+        "Pembe, turuncu ve mavi gökyüzünü ayna gibi yansıtan uçsuz sakin göl",
+        "#FFA69E",
+    ),
+    "manzara_08_altin_kumullar_nehir": (
+        "Altın Kumullar ve Nehir",
+        "Sıcak gün batımı ışığında parlayan altın kum tepeleri ve vadi nehri",
+        "#FFB703",
+    ),
+    "manzara_09_sisli_fiyort_daglari": (
+        "Sisli Fiyort Dağları",
+        "Durgun fiyort suları üzerinde süzülen beyaz sisler ve yeşil dağlar",
+        "#68BBE3",
+    ),
+    "manzara_10_selale_ve_dag_golu": (
+        "Şelale ve Dağ Gölü",
+        "Yemyeşil dağ yamacından adacıklı sakin göle dökülen şelale",
+        "#52B788",
+    ),
+    "uzay_01_mavi_mor_galaksi": (
+        "Mavi & Mor Galaksi",
+        "Derin uzayın sonsuzluğunda parlayan mavi ve mor kozmik galaksi",
+        "#7C8BFF",
+    ),
+    "uzay_02_samanyolu_kusagi": (
+        "Samanyolu Kuşağı",
+        "Karanlık gökyüzünü boydan boya saran yoğun yıldızlı Samanyolu",
+        "#90A8FF",
+    ),
+    "uzay_03_derin_bulutsu": (
+        "Derin Uzay Bulutsusu",
+        "Renkli gaz ve yıldız tozu bulutlarından oluşan görkemli nebula",
+        "#B388FF",
+    ),
+    "uzay_04_rocky_daglari_samanyolu": (
+        "Zirveler Üstünde Samanyolu",
+        "Yüksek dağ silüetlerinin üzerinden yükselen parlak Samanyolu galaksisi",
+        "#68D8FF",
+    ),
+    "uzay_05_kizil_yildiz_bulutu": (
+        "Kızıl Yıldız Bulutu",
+        "Koyu uzay boşluğunda kızıl parıltılar saçan uzak yıldız kümesi",
+        "#FF758F",
+    ),
+    "uzay_06_parlak_yildiz_denizi": (
+        "Sonsuz Yıldız Denizi",
+        "Milyonlarca ışıl ışıl yıldızın oluşturduğu derin gökyüzü manzarası",
+        "#A2D2FF",
+    ),
+    "uzay_07_daglar_ustunde_samanyolu": (
+        "Dağ Gecesi & Samanyolu",
+        "Sessiz dağ zirvelerinin üzerinde parlayan berrak gece gökyüzü",
+        "#7C8BFF",
+    ),
+    "uzay_08_kozmik_toz_galaksi": (
+        "Kozmik Yıldız Sarmalı",
+        "Mor ve altın tonlarda uzanan derin uzay yıldız ve nebula alanı",
+        "#C77DFF",
+    ),
+    "uzay_09_gece_gogu_yildizlar": (
+        "Kristal Yıldızlı Gece",
+        "Tertemiz gece gökyüzünde parlayan binlerce yıldız ve Samanyolu",
+        "#8ECAE6",
+    ),
+    "uzay_10_renkli_kozmik_gok": (
+        "Renkli Kozmik Gök",
+        "Turkuaz, mor ve altın ışıklarla bezeli derin evren manzarası",
+        "#5CE0D2",
+    ),
+    "yanardag_01_izlanda_lav_akintisi": (
+        "İzlanda Lav Akıntısı",
+        "Karanlık volkanik kayalar arasından süzülen kızgın erimiş lav nehri",
+        "#FF5722",
+    ),
+    "yanardag_02_gece_volkan_patlamasi": (
+        "Gece Volkan Patlaması",
+        "Gece karanlığında dağ yamacından aşağı akan parlak kırmızı lavlar",
+        "#FF6D3B",
+    ),
+    "yanardag_03_okyanusa_akan_lav": (
+        "Okyanusa Dökülen Lav",
+        "Kızgın lavların okyanus suyuyla buluştuğu noktada yükselen buharlar",
+        "#FF8A47",
+    ),
+    "yanardag_04_kizgin_krater_patlamasi": (
+        "Kızgın Krater Püskürmesi",
+        "Aktif yanardağ kraterinden gökyüzüne fışkıran parlak ateş ve lav",
+        "#FF5252",
+    ),
+    "yanardag_05_gunduz_volkan_dumani": (
+        "Yanardağ Duman Bulutu",
+        "Aktif volkan zirvesinden gökyüzüne yükselen dev kül ve duman sütunu",
+        "#E07A5F",
+    ),
+    "yanardag_06_gece_lav_fiskiyesi": (
+        "Gece Lav Fıskiyesi",
+        "Yıldızlı gece göğüne doğru yükselen akkor halindeki lav püskürmesi",
+        "#FF6B35",
+    ),
+    "yanardag_07_gun_batimi_volkan": (
+        "Gün Batımında Yanardağ",
+        "Alacakaranlık gökyüzü altında parlayan sıcak lav ve volkan silüeti",
+        "#F77F00",
+    ),
+    "yanardag_08_dag_lav_nehri": (
+        "Siyah Kayalarda Lav Nehri",
+        "Siyah bazalt yamaçlardan parlayarak inen kızgın magma akıntısı",
+        "#FF5722",
+    ),
+    "yanardag_09_kor_lav_zemini": (
+        "Korlaşmış Lav Zemini",
+        "Kızgın çatlaklar arasından parlayan erimiş kor magma dokusu",
+        "#E63946",
+    ),
+    "yanardag_10_volkanik_krater_zirvesi": (
+        "Krater Zirvesi Alevleri",
+        "Karanlık krater ağzından gece göğünü aydınlatan yoğun lav ateşi",
+        "#FF7B54",
+    ),
+    "yilbasi_noel_07_isikli_dev_agac": (
+        "Işıltılı Yılbaşı Ağacı",
+        "Yüzlerce sıcak altın ışıkla parlayan görkemli yılbaşı çam ağacı",
+        "#FFB703",
+    ),
+    "yilbasi_noel_08_kardan_adam_isiklari": (
+        "Kardan Adam & Sıcak Bokeh",
+        "Yılbaşı ışıkları önünde sıcak gülümsemeli sevimli kardan adam",
+        "#A8D4FF",
+    ),
+    "yilbasi_noel_09_karli_gece_agaci": (
+        "Karlı Parkta Yılbaşı Ağacı",
+        "Karla kaplı gece parkında parlayan ışıklı yılbaşı ağacı",
+        "#E63946",
+    ),
+    "yilbasi_noel_10_suslu_yilbasi_bokeh": (
+        "Kırmızı Toplar & Çam Dalı",
+        "Yeşil çam dalları arasında parlayan klasik kırmızı yılbaşı süsleri",
+        "#E63946",
+    ),
+    "sicak_ve_somine_06_alevli_somine": (
+        "Canlı Şömine Alevleri",
+        "Koyu odunlar arasında çıtırdayarak yanan sıcak şömine alevi",
+        "#FF8A47",
+    ),
+    "sicak_ve_somine_07_orman_kamp_atesi": (
+        "Orman İçi Kamp Ateşi",
+        "Akşam karanlığında ağaçlar arasında yanan huzurlu kamp ateşi",
+        "#FF9A4A",
+    ),
+    "sicak_ve_somine_08_ahsap_kulube_soba": (
+        "Ahşap Kulübe Odun Sobası",
+        "Sıcak ahşap dağ evi içinde camından alevler görünen klasik soba",
+        "#FFB366",
+    ),
+    "kis_ve_kar_08_gece_parlayan_kulube": (
+        "Karlı Ormanda Işıklı Kulübe",
+        "Gece kar örtüsü ortasında sıcak ışıkları yanan sevimli orman kulübesi",
+        "#78B8FF",
+    ),
+    "kis_ve_kar_09_karli_vadi_koyu": (
+        "Karlı Vadi Dağ Köyü",
+        "Karlı çam ağaçları ve yüksek dağlar arasına kurulmuş kış köyü",
+        "#8ECAE6",
+    ),
+    "deniz_ve_yaz_05_altin_saat_kumsali": (
+        "Altın Saat Dalgaları",
+        "Gün batımı sıcaklığında kıyıya vuran sakin turkuaz yaz dalgaları",
+        "#4CC9F0",
+    ),
+    "deniz_ve_yaz_06_mor_gok_dalgalar": (
+        "Mor Gök & Okyanus Kıyısı",
+        "Pembe ve mor gün batımı göğü altında parlayan sakin sahil",
+        "#FF8FA3",
+    ),
+    "deniz_ve_yaz_07_palmiye_gun_batimi": (
+        "Palmiye & Tropik Gün Batımı",
+        "Tropik sahilde gün batımı renkleriyle silüetleşen palmiye ağacı",
+        "#FF9A62",
+    ),
+    "bahar_ve_doga_08_cicek_tarlasi_gun_batimi": (
+        "Çiçek Tarlası Gün Batımı",
+        "Sıcak bahar akşamında gün batımıyla parlayan renkli çiçek tarlası",
+        "#FF99C8",
+    ),
+    "bahar_ve_doga_09_lale_bahcesi_sabah": (
+        "Bahar Laleleri Sabah Işığı",
+        "Sabah güneşinin aydınlattığı pembe lale bahçesi",
+        "#F58FB0",
+    ),
+    "sarap_ve_lounge_08_mese_fici_mahzeni": (
+        "Loş Meşe Fıçı Mahzeni",
+        "Loş ışıklar altında sıralanmış geleneksel şarap fıçıları",
+        "#C8506B",
+    ),
+    "sarap_ve_lounge_09_mum_isigi_sarap_sofrasi": (
+        "Mum Işıklı Akşam Sofrası",
+        "Şık kadehler, karaf ve sıcak mum ışıklarıyla akşam lounge masası",
+        "#D9607A",
+    ),
+    "romantik_06_fenerli_iskele_gecesi": (
+        "Fenerli Gece İskelesi",
+        "Durgun gece gölüne uzanan sıcak fenerlerle aydınlatılmış ahşap iskele",
+        "#A2D2FF",
+    ),
+    "romantik_07_sehir_manzarali_mum_isigi": (
+        "Şehre Karşı Mum Işığı",
+        "Gece şehir manzarasına karşı sıcak mumlar eşliğinde romantik akşam",
+        "#FF80A8",
+    ),
+    "romantik_08_pembe_alacakaranlik_fener": (
+        "Pembe Gök & Çift Fener",
+        "Pembe mavi alacakaranlık gökyüzüne karşı iki sıcak sokak feneri",
+        "#F58FB0",
+    ),
+    "dans_ve_parti_07_disko_kuresi_isiklari": (
+        "Dönen Disko Küresi Işıkları",
+        "Karanlıkta altın ve kırmızı ışık izleri saçan parlak disko küresi",
+        "#FFD166",
+    ),
+    "dans_ve_parti_08_mavi_lazer_show": (
+        "Mavi Lazer Işık Şovu",
+        "Sahne merkezinden yayılan yoğun elektrik mavisi lazer ışınları",
+        "#52D1FF",
+    ),
+    "dans_ve_parti_09_neon_lazer_konser": (
+        "Mavi & Yeşil Lazer Konseri",
+        "Gece konserinde gökyüzüne uzanan parlak mavi ve yeşil lazer ışınları",
+        "#52D1FF",
+    ),
+    "sevimli_hayvanlar_09_uyuyan_yavru_kopekler": (
+        "Çimende Uyuyan Yavru Köpekler",
+        "Yeşil çimenlerin üzerinde birbirine sokulmuş uyuyan üç sevimli yavru köpek",
+        "#FFC470",
+    ),
+    "sevimli_hayvanlar_10_cayirda_minik_tavsan": (
+        "Yeşil Çayırda Minik Tavşan",
+        "Taze yeşil çimenlerin arasında oturan pofuduk kahverengi tavşan",
+        "#B5EAD7",
+    ),
+    "yirtici_hayvanlar_09_savana_aslanlari": (
+        "Savana Aslanları",
+        "Doğal ortamlarında yeşillikler arasında dinlenen heybetli aslanlar",
+        "#FF9E44",
+    ),
+    "yirtici_hayvanlar_10_karli_kurt": (
+        "Karlı Doğada Vahşi Kurt",
+        "Taze beyaz karlar üzerinde yürüyen asil ve keskin bakışlı vahşi kurt",
+        "#8ECAE6",
+    ),
+    "yirtici_kuslar_09_daglarda_suzen_kartal": (
+        "Mavi Dağlarda Süzülen Kartal",
+        "Uzak mavi dağ silsilelerinin üzerinde kanat açmış görkemli kartal",
+        "#90C2E7",
+    ),
+    "yirtici_kuslar_10_turuncu_gozlu_baykus": (
+        "Keskin Bakışlı Baykuş",
+        "Parlak turuncu gözleri ve detaylı tüyleriyle heybetli gece baykuşu",
+        "#E0B060",
+    ),
+    "sevimli_kuslar_09_tropik_papagan_ucusu": (
+        "Tropik Ormanda Papağan",
+        "Yeşil yapraklar arasında turkuaz kanatlarını açmış uçan renkli papağan",
+        "#4CC9F0",
+    ),
+    "sevimli_kuslar_10_renkli_bahar_kusu": (
+        "Dalda Renkli Sinek Kuşu",
+        "Pembe ve yeşil pastel bokeh önünde ince dalda duran parlak sinek kuşu",
+        "#6EE7B7",
+    ),
 }
 
 
@@ -512,6 +818,57 @@ CATEGORY_DEFAULTS = {
                 {"id": "romantic_soft", "title": "Romantik Melodi", "assetUri": "asset:///media/audio/music_romantic.m4a"},
             ],
             "defaultMusicVolume": 0.55,
+            "defaultAudioMode": "BOTH",
+        },
+    },
+    "landscapes": {
+        "title": "Manzara",
+        "subtitle": "Gerçek 2K dağ, göl, şelale ve doğa manzaraları",
+        "iconKey": "LANDSCAPE",
+        "accentHex": "#52B788",
+        "template": {
+            "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+            "ambienceLabel": "Doğa & Rüzgar",
+            "defaultAmbienceVolume": 0.7,
+            "musicTracks": [
+                {"id": "warm_piano", "title": "Sıcak Piyano", "assetUri": "asset:///media/audio/music_warm_piano.m4a"},
+                {"id": "chill_summer", "title": "Sakin Akustik", "assetUri": "asset:///media/audio/music_chill_summer.m4a"},
+            ],
+            "defaultMusicVolume": 0.5,
+            "defaultAudioMode": "BOTH",
+        },
+    },
+    "space": {
+        "title": "Uzay & Kozmos",
+        "subtitle": "Galaksiler, bulutsular, Samanyolu ve derin uzay",
+        "iconKey": "SPACE",
+        "accentHex": "#7C8BFF",
+        "template": {
+            "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+            "ambienceLabel": "Kozmik Derinlik",
+            "defaultAmbienceVolume": 0.45,
+            "musicTracks": [
+                {"id": "romantic_soft", "title": "Kozmik Melodi", "assetUri": "asset:///media/audio/music_romantic.m4a"},
+                {"id": "warm_piano", "title": "Yıldız Piyanosu", "assetUri": "asset:///media/audio/music_warm_piano.m4a"},
+            ],
+            "defaultMusicVolume": 0.65,
+            "defaultAudioMode": "BOTH",
+        },
+    },
+    "volcano": {
+        "title": "Yanardağ & Lav",
+        "subtitle": "Kızgın lav akıntıları, kraterler ve ateşin gücü",
+        "iconKey": "VOLCANO",
+        "accentHex": "#FF5722",
+        "template": {
+            "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+            "ambienceLabel": "Lav & Ateş",
+            "defaultAmbienceVolume": 0.8,
+            "musicTracks": [
+                {"id": "romantic_soft", "title": "Epik Melodi", "assetUri": "asset:///media/audio/music_romantic.m4a"},
+                {"id": "warm_piano", "title": "Derin Piyano", "assetUri": "asset:///media/audio/music_warm_piano.m4a"},
+            ],
+            "defaultMusicVolume": 0.5,
             "defaultAudioMode": "BOTH",
         },
     },

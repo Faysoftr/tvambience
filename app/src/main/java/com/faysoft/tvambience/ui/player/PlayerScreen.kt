@@ -35,6 +35,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
@@ -75,6 +76,7 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.viewinterop.AndroidView
@@ -118,7 +120,9 @@ fun PlayerScreen(
     onSelectAudioMode: (AudioMode) -> Unit,
     onAdjustAmbienceVolume: (Float) -> Unit,
     onAdjustMusicVolume: (Float) -> Unit,
-    onCycleMusicTrack: () -> Unit,
+    onPreviousMusicTrack: () -> Unit,
+    onToggleMusicPlayPause: () -> Unit,
+    onNextMusicTrack: () -> Unit,
     onCycleSleepTimer: () -> Unit,
     onToggleClock: () -> Unit
 ) {
@@ -127,6 +131,8 @@ fun PlayerScreen(
 
     var osdVisible by remember { mutableStateOf(true) }
     var lastInteractionTick by remember { mutableLongStateOf(System.currentTimeMillis()) }
+    var isAmbienceVolumeFocused by remember { mutableStateOf(false) }
+    var isMusicVolumeFocused by remember { mutableStateOf(false) }
 
     val hiddenCatcherFocus = remember { FocusRequester() }
     val osdVideoFocus = remember { FocusRequester() }
@@ -155,12 +161,22 @@ fun PlayerScreen(
             }
             runCatching { target.requestFocus() }
         } else {
+            isAmbienceVolumeFocused = false
+            isMusicVolumeFocused = false
             runCatching { hiddenCatcherFocus.requestFocus() }
         }
     }
 
     BackHandler {
-        if (osdVisible) {
+        if (osdVisible && (isAmbienceVolumeFocused || isMusicVolumeFocused)) {
+            touchOsd()
+            val target = if (scene.visualType == VisualType.IMAGE && uiState.categoryImageCount > 1) {
+                osdSlideshowFocus
+            } else {
+                osdVideoFocus
+            }
+            runCatching { target.requestFocus() }
+        } else if (osdVisible) {
             osdVisible = false
         } else {
             onClose()
@@ -312,9 +328,23 @@ fun PlayerScreen(
                     touchOsd()
                     onAdjustMusicVolume(delta)
                 },
-                onCycleMusicTrack = {
+                onAmbienceVolumeFocusChanged = { focused ->
+                    isAmbienceVolumeFocused = focused
+                },
+                onMusicVolumeFocusChanged = { focused ->
+                    isMusicVolumeFocused = focused
+                },
+                onPreviousMusicTrack = {
                     touchOsd()
-                    onCycleMusicTrack()
+                    onPreviousMusicTrack()
+                },
+                onToggleMusicPlayPause = {
+                    touchOsd()
+                    onToggleMusicPlayPause()
+                },
+                onNextMusicTrack = {
+                    touchOsd()
+                    onNextMusicTrack()
                 },
                 onCycleSleepTimer = {
                     touchOsd()
@@ -464,7 +494,11 @@ private fun PlayerOsdPanel(
     onSelectAudioMode: (AudioMode) -> Unit,
     onAdjustAmbienceVolume: (Float) -> Unit,
     onAdjustMusicVolume: (Float) -> Unit,
-    onCycleMusicTrack: () -> Unit,
+    onAmbienceVolumeFocusChanged: (Boolean) -> Unit,
+    onMusicVolumeFocusChanged: (Boolean) -> Unit,
+    onPreviousMusicTrack: () -> Unit,
+    onToggleMusicPlayPause: () -> Unit,
+    onNextMusicTrack: () -> Unit,
     onCycleSleepTimer: () -> Unit,
     onToggleClock: () -> Unit
 ) {
@@ -644,12 +678,26 @@ private fun PlayerOsdPanel(
                 )
             }
 
-            // Row 3: Independent Volume Sliders & Music Switcher
+            // Row 3: Left-aligned Music Switcher (Prev / Play-Pause / Next) + Compact Volume Cards
             Row(
                 modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(14.dp),
+                horizontalArrangement = Arrangement.spacedBy(12.dp),
                 verticalAlignment = Alignment.CenterVertically
             ) {
+                if (scene.hasMusic) {
+                    MusicControlGroup(
+                        trackTitle = uiState.activeMusicTrack?.title.orEmpty(),
+                        isMusicPlaying = uiState.musicActive && uiState.isPlaying,
+                        canSwitchTrack = scene.musicTracks.size > 1,
+                        accent = accent,
+                        onPreviousTrack = onPreviousMusicTrack,
+                        onTogglePlayPause = onToggleMusicPlayPause,
+                        onNextTrack = onNextMusicTrack
+                    )
+                }
+
+                Spacer(modifier = Modifier.weight(1f))
+
                 if (scene.hasAmbienceAudio) {
                     DpadVolumeBar(
                         icon = Icons.Rounded.GraphicEq,
@@ -657,7 +705,8 @@ private fun PlayerOsdPanel(
                         volume = uiState.ambienceVolume,
                         active = uiState.ambienceActive,
                         accent = accent,
-                        modifier = Modifier.weight(1f),
+                        modifier = Modifier.width(210.dp),
+                        onFocusChanged = onAmbienceVolumeFocusChanged,
                         onStep = onAdjustAmbienceVolume
                     )
                 }
@@ -671,19 +720,10 @@ private fun PlayerOsdPanel(
                         volume = uiState.musicVolume,
                         active = uiState.musicActive,
                         accent = accent,
-                        modifier = Modifier.weight(1f),
+                        modifier = Modifier.width(210.dp),
+                        onFocusChanged = onMusicVolumeFocusChanged,
                         onStep = onAdjustMusicVolume
                     )
-
-                    if (scene.musicTracks.size > 1) {
-                        OsdActionChip(
-                            icon = Icons.Rounded.SkipNext,
-                            label = stringResource(R.string.change_music),
-                            selected = false,
-                            accent = accent,
-                            onClick = onCycleMusicTrack
-                        )
-                    }
                 }
             }
 
@@ -703,23 +743,107 @@ private fun OsdIconButton(
     contentDescription: String,
     accent: Color,
     modifier: Modifier = Modifier,
+    enabled: Boolean = true,
+    buttonSize: Dp = 40.dp,
+    iconSize: Dp = 20.dp,
     onClick: () -> Unit
 ) {
     IconButton(
         onClick = onClick,
-        modifier = modifier.size(40.dp),
+        enabled = enabled,
+        modifier = modifier.size(buttonSize),
         colors = IconButtonDefaults.colors(
             containerColor = AmbienceColors.GlassChip,
             contentColor = AmbienceColors.OnSurface,
             focusedContainerColor = accent,
-            focusedContentColor = Color(0xFF140B04)
+            focusedContentColor = Color(0xFF140B04),
+            disabledContainerColor = Color(0x551E2534),
+            disabledContentColor = Color(0x66A3ACBD)
         )
     ) {
         Icon(
             imageVector = icon,
             contentDescription = contentDescription,
-            modifier = Modifier.size(20.dp)
+            modifier = Modifier.size(iconSize)
         )
+    }
+}
+
+@OptIn(ExperimentalTvMaterial3Api::class)
+@Composable
+private fun MusicControlGroup(
+    trackTitle: String,
+    isMusicPlaying: Boolean,
+    canSwitchTrack: Boolean,
+    accent: Color,
+    onPreviousTrack: () -> Unit,
+    onTogglePlayPause: () -> Unit,
+    onNextTrack: () -> Unit
+) {
+    Row(
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+        modifier = Modifier
+            .clip(RoundedCornerShape(10.dp))
+            .background(AmbienceColors.GlassChip)
+            .border(1.dp, Color(0x22FFFFFF), RoundedCornerShape(10.dp))
+            .padding(horizontal = 10.dp, vertical = 5.dp)
+    ) {
+        Column(
+            modifier = Modifier.widthIn(max = 128.dp),
+            verticalArrangement = Arrangement.spacedBy(1.dp)
+        ) {
+            Text(
+                text = stringResource(R.string.change_music),
+                color = accent,
+                fontSize = 11.sp,
+                fontWeight = FontWeight.SemiBold,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis
+            )
+            if (trackTitle.isNotBlank()) {
+                Text(
+                    text = trackTitle,
+                    color = AmbienceColors.SecondaryText,
+                    fontSize = 10.sp,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis
+                )
+            }
+        }
+
+        Row(
+            horizontalArrangement = Arrangement.spacedBy(6.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            OsdIconButton(
+                icon = Icons.Rounded.SkipPrevious,
+                contentDescription = "Önceki Müzik",
+                accent = accent,
+                enabled = canSwitchTrack,
+                buttonSize = 34.dp,
+                iconSize = 18.dp,
+                onClick = onPreviousTrack
+            )
+            OsdIconButton(
+                icon = if (isMusicPlaying) Icons.Rounded.Pause else Icons.Rounded.PlayArrow,
+                contentDescription = "Müzik Oynat / Duraklat",
+                accent = accent,
+                enabled = true,
+                buttonSize = 34.dp,
+                iconSize = 18.dp,
+                onClick = onTogglePlayPause
+            )
+            OsdIconButton(
+                icon = Icons.Rounded.SkipNext,
+                contentDescription = "Sonraki Müzik",
+                accent = accent,
+                enabled = canSwitchTrack,
+                buttonSize = 34.dp,
+                iconSize = 18.dp,
+                onClick = onNextTrack
+            )
+        }
     }
 }
 
@@ -813,6 +937,7 @@ private fun DpadVolumeBar(
     active: Boolean,
     accent: Color,
     modifier: Modifier = Modifier,
+    onFocusChanged: (Boolean) -> Unit = {},
     onStep: (Float) -> Unit
 ) {
     var isFocused by remember { mutableStateOf(false) }
@@ -821,14 +946,17 @@ private fun DpadVolumeBar(
 
     Column(
         modifier = modifier
-            .clip(RoundedCornerShape(12.dp))
+            .clip(RoundedCornerShape(10.dp))
             .background(if (isFocused) Color(0xFF263044) else AmbienceColors.GlassChip)
             .border(
                 width = if (isFocused) 2.dp else 1.dp,
                 color = if (isFocused) accent else Color(0x22FFFFFF),
-                shape = RoundedCornerShape(12.dp)
+                shape = RoundedCornerShape(10.dp)
             )
-            .onFocusChanged { isFocused = it.isFocused }
+            .onFocusChanged {
+                isFocused = it.isFocused
+                onFocusChanged(it.isFocused)
+            }
             .onPreviewKeyEvent { event ->
                 if (event.type == KeyEventType.KeyDown) {
                     when (event.nativeKeyEvent.keyCode) {
@@ -849,8 +977,8 @@ private fun DpadVolumeBar(
                 }
             }
             .focusable()
-            .padding(horizontal = 14.dp, vertical = 10.dp),
-        verticalArrangement = Arrangement.spacedBy(8.dp)
+            .padding(horizontal = 10.dp, vertical = 6.dp),
+        verticalArrangement = Arrangement.spacedBy(5.dp)
     ) {
         Row(
             modifier = Modifier.fillMaxWidth(),
@@ -859,28 +987,29 @@ private fun DpadVolumeBar(
         ) {
             Row(
                 verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(6.dp),
+                horizontalArrangement = Arrangement.spacedBy(5.dp),
                 modifier = Modifier.weight(1f)
             ) {
                 Icon(
                     imageVector = icon,
                     contentDescription = null,
                     tint = if (active) accent else AmbienceColors.SecondaryText,
-                    modifier = Modifier.size(16.dp)
+                    modifier = Modifier.size(14.dp)
                 )
                 Text(
                     text = label,
                     color = AmbienceColors.OnSurface,
-                    fontSize = 13.sp,
+                    fontSize = 11.sp,
                     fontWeight = FontWeight.Medium,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis
                 )
             }
+            Spacer(modifier = Modifier.width(6.dp))
             Text(
-                text = if (active) "◀  %$percent  ▶" else "Kapalı",
+                text = if (active) "◀ %$percent ▶" else "Kapalı",
                 color = if (isFocused) accent else AmbienceColors.SecondaryText,
-                fontSize = 12.sp,
+                fontSize = 11.sp,
                 fontWeight = FontWeight.SemiBold
             )
         }
@@ -888,7 +1017,7 @@ private fun DpadVolumeBar(
         Box(
             modifier = Modifier
                 .fillMaxWidth()
-                .height(7.dp)
+                .height(5.dp)
                 .clip(RoundedCornerShape(4.dp))
                 .background(Color(0x44FFFFFF))
         ) {

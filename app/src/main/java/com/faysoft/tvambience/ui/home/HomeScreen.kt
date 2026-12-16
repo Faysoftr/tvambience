@@ -17,6 +17,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
@@ -32,19 +33,23 @@ import androidx.compose.material.icons.rounded.FilterHdr
 import androidx.compose.material.icons.rounded.Fireplace
 import androidx.compose.material.icons.rounded.GraphicEq
 import androidx.compose.material.icons.rounded.Image
+import androidx.compose.material.icons.rounded.Landscape
 import androidx.compose.material.icons.rounded.LocalBar
 import androidx.compose.material.icons.rounded.MusicNote
 import androidx.compose.material.icons.rounded.Park
 import androidx.compose.material.icons.rounded.Pets
 import androidx.compose.material.icons.rounded.PlayArrow
+import androidx.compose.material.icons.rounded.Public
 import androidx.compose.material.icons.rounded.Videocam
 import androidx.compose.material.icons.rounded.Waves
+import androidx.compose.material.icons.rounded.Whatshot
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -79,20 +84,31 @@ import com.faysoft.tvambience.ui.theme.parseHexColor
 @Composable
 fun HomeScreen(
     catalog: AmbienceCatalog,
+    lastSelection: HomeSelectionState,
     onSceneSelected: (SceneItem) -> Unit,
     onStartCategorySlideshow: (String) -> Unit
 ) {
-    val firstCategory = catalog.categories.firstOrNull()
-    val firstScene = firstCategory?.scenes?.firstOrNull()
+    val focusTarget = remember(catalog, lastSelection) {
+        HomeFocusResolver.resolve(catalog, lastSelection)
+    }
+    val initialCategory = catalog.categories.getOrNull(focusTarget.categoryIndex)
 
-    var focusedScene by remember(catalog) { mutableStateOf(firstScene) }
-    var focusedCategory by remember(catalog) { mutableStateOf(firstCategory) }
-    var focusedIsSlideshowCard by remember { mutableStateOf(false) }
-    val firstCardFocusRequester = remember { FocusRequester() }
+    var focusedScene by remember(focusTarget) { mutableStateOf(focusTarget.scene) }
+    var focusedCategory by remember(focusTarget) { mutableStateOf(initialCategory) }
+    var focusedIsSlideshowCard by remember(focusTarget) { mutableStateOf(focusTarget.isSlideshowCard) }
 
-    LaunchedEffect(firstScene?.id) {
-        if (firstScene != null) {
-            firstCardFocusRequester.requestFocus()
+    val columnState = rememberLazyListState(initialFirstVisibleItemIndex = focusTarget.categoryIndex)
+    val targetCardFocusRequester = remember { FocusRequester() }
+
+    LaunchedEffect(focusTarget) {
+        if (focusTarget.scene != null) {
+            columnState.scrollToItem(focusTarget.categoryIndex)
+            for (attempt in 0 until 6) {
+                withFrameNanos { }
+                if (runCatching { targetCardFocusRequester.requestFocus() }.isSuccess) {
+                    break
+                }
+            }
         }
     }
 
@@ -114,6 +130,7 @@ fun HomeScreen(
 
             // Bottom ~58% Category Rows
             LazyColumn(
+                state = columnState,
                 modifier = Modifier
                     .fillMaxWidth()
                     .weight(0.58f),
@@ -124,9 +141,13 @@ fun HomeScreen(
                     items = catalog.categories,
                     key = { _, cat -> cat.id }
                 ) { catIndex, category ->
+                    val isTargetCategory = catIndex == focusTarget.categoryIndex
                     CategoryRow(
                         category = category,
-                        firstItemRequester = if (catIndex == 0) firstCardFocusRequester else null,
+                        initialRowIndex = if (isTargetCategory) focusTarget.rowItemIndex else 0,
+                        targetSceneId = if (isTargetCategory) focusTarget.scene?.id else null,
+                        targetSlideshowCard = isTargetCategory && focusTarget.isSlideshowCard,
+                        targetItemRequester = if (isTargetCategory) targetCardFocusRequester else null,
                         onSceneFocused = { scene, isSlideshow ->
                             focusedScene = scene
                             focusedCategory = category
@@ -365,7 +386,10 @@ private fun HeroBadge(icon: ImageVector, text: String) {
 @Composable
 private fun CategoryRow(
     category: AmbienceCategory,
-    firstItemRequester: FocusRequester?,
+    initialRowIndex: Int,
+    targetSceneId: String?,
+    targetSlideshowCard: Boolean,
+    targetItemRequester: FocusRequester?,
     onSceneFocused: (SceneItem, Boolean) -> Unit,
     onSceneClick: (SceneItem) -> Unit,
     onSlideshowClick: () -> Unit
@@ -374,6 +398,13 @@ private fun CategoryRow(
     val videoScenes = remember(category) { category.scenes.filter { it.visualType == VisualType.VIDEO } }
     val imageScenes = remember(category) { category.scenes.filter { it.visualType == VisualType.IMAGE } }
     val firstImage = imageScenes.firstOrNull()
+    val rowState = rememberLazyListState(initialFirstVisibleItemIndex = initialRowIndex)
+
+    LaunchedEffect(targetItemRequester, initialRowIndex) {
+        if (targetItemRequester != null) {
+            rowState.scrollToItem(initialRowIndex)
+        }
+    }
 
     Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
         Row(
@@ -406,6 +437,7 @@ private fun CategoryRow(
         }
 
         LazyRow(
+            state = rowState,
             contentPadding = PaddingValues(horizontal = 48.dp),
             horizontalArrangement = Arrangement.spacedBy(18.dp)
         ) {
@@ -413,12 +445,13 @@ private fun CategoryRow(
             itemsIndexed(
                 items = videoScenes,
                 key = { _, scene -> scene.id }
-            ) { index, scene ->
+            ) { _, scene ->
+                val isTarget = targetItemRequester != null && !targetSlideshowCard && scene.id == targetSceneId
                 SceneCard(
                     scene = scene,
                     accent = parseHexColor(scene.accentHex, accent),
-                    modifier = if (index == 0 && firstItemRequester != null) {
-                        Modifier.focusRequester(firstItemRequester)
+                    modifier = if (isTarget) {
+                        Modifier.focusRequester(targetItemRequester!!)
                     } else {
                         Modifier
                     },
@@ -430,12 +463,13 @@ private fun CategoryRow(
             // Dedicated Category Slideshow Play Card
             if (firstImage != null && imageScenes.size > 1) {
                 item(key = "${category.id}_slideshow_launch") {
+                    val isTarget = targetItemRequester != null && targetSlideshowCard
                     SlideshowLaunchCard(
                         previewScene = firstImage,
                         imageCount = imageScenes.size,
                         accent = accent,
-                        modifier = if (videoScenes.isEmpty() && firstItemRequester != null) {
-                            Modifier.focusRequester(firstItemRequester)
+                        modifier = if (isTarget) {
+                            Modifier.focusRequester(targetItemRequester!!)
                         } else {
                             Modifier
                         },
@@ -450,9 +484,15 @@ private fun CategoryRow(
                 items = imageScenes,
                 key = { _, scene -> scene.id }
             ) { _, scene ->
+                val isTarget = targetItemRequester != null && !targetSlideshowCard && scene.id == targetSceneId
                 SceneCard(
                     scene = scene,
                     accent = parseHexColor(scene.accentHex, accent),
+                    modifier = if (isTarget) {
+                        Modifier.focusRequester(targetItemRequester!!)
+                    } else {
+                        Modifier
+                    },
                     onFocused = { onSceneFocused(scene, false) },
                     onClick = { onSceneClick(scene) }
                 )
@@ -720,6 +760,9 @@ private fun categoryIcon(key: String): ImageVector = when (key.uppercase()) {
     "ROMANTIC" -> Icons.Rounded.Favorite
     "DANCE" -> Icons.Rounded.MusicNote
     "FANTASY" -> Icons.Rounded.AutoAwesome
+    "LANDSCAPE" -> Icons.Rounded.Landscape
+    "SPACE" -> Icons.Rounded.Public
+    "VOLCANO" -> Icons.Rounded.Whatshot
     "CHRISTMAS" -> Icons.Rounded.Celebration
     "PETS" -> Icons.Rounded.Pets
     "PREDATOR" -> Icons.Rounded.FilterHdr

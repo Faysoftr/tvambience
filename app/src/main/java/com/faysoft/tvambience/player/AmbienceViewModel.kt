@@ -8,6 +8,7 @@ import com.faysoft.tvambience.data.model.AudioMode
 import com.faysoft.tvambience.data.model.SceneItem
 import com.faysoft.tvambience.data.model.VisualType
 import com.faysoft.tvambience.data.repository.CatalogRepository
+import com.faysoft.tvambience.ui.home.HomeSelectionState
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -26,6 +27,9 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
 
     private val _uiState = MutableStateFlow(PlayerUiState())
     val uiState: StateFlow<PlayerUiState> = _uiState.asStateFlow()
+
+    private val _lastHomeSelection = MutableStateFlow(HomeSelectionState())
+    val lastHomeSelection: StateFlow<HomeSelectionState> = _lastHomeSelection.asStateFlow()
 
     private var toastJob: Job? = null
     private var sleepJob: Job? = null
@@ -64,6 +68,11 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
             categoryImageCount = imgCount
         )
 
+        _lastHomeSelection.value = HomeSelectionState(
+            categoryId = scene.categoryId,
+            sceneId = scene.id,
+            isSlideshowCard = startSlideshow
+        )
         _uiState.value = nextState
         playerEngine.loadScene(scene, nextState)
         restartSlideshowLoopIfActive()
@@ -146,6 +155,11 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
                 categoryImageIndex = imgIdx,
                 categoryImageCount = imgCount,
                 isPlaying = true
+            )
+            _lastHomeSelection.value = HomeSelectionState(
+                categoryId = firstImage.categoryId,
+                sceneId = firstImage.id,
+                isSlideshowCard = imgCount > 1
             )
             _uiState.value = updated
             playerEngine.transitionToImagePreservingAudio(firstImage, updated)
@@ -258,10 +272,26 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
     }
 
     fun cycleMusicTrack() {
+        nextMusicTrack()
+    }
+
+    fun nextMusicTrack() {
+        stepMusicTrack(1)
+    }
+
+    fun previousMusicTrack() {
+        stepMusicTrack(-1)
+    }
+
+    private fun stepMusicTrack(delta: Int) {
         _uiState.update { state ->
             val scene = state.currentScene ?: return@update state
             if (scene.musicTracks.size <= 1) return@update state
-            val nextIdx = (state.selectedMusicIndex + 1) % scene.musicTracks.size
+            val nextIdx = AudioMixCalculator.stepMusicTrackIndex(
+                currentIndex = state.selectedMusicIndex,
+                delta = delta,
+                trackCount = scene.musicTracks.size
+            )
             val nextMode = if (state.audioMode == AudioMode.SILENT || state.audioMode == AudioMode.AMBIENCE_ONLY) {
                 AudioMixCalculator.resolveModeForScene(
                     if (state.audioMode == AudioMode.AMBIENCE_ONLY) AudioMode.BOTH else AudioMode.MUSIC_ONLY,
@@ -274,11 +304,48 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
             val updated = state.copy(
                 selectedMusicIndex = nextIdx,
                 audioMode = nextMode,
+                isPlaying = true,
                 musicVolume = state.musicVolume.coerceAtLeast(0.25f)
             )
             updated.activeMusicTrack?.let { playerEngine.switchMusicTrack(it, updated) }
             updated
         }
+        restartSlideshowLoopIfActive()
+    }
+
+    fun toggleMusicPlayPause() {
+        _uiState.update { state ->
+            val scene = state.currentScene ?: return@update state
+            if (!scene.hasMusic) return@update state
+
+            val nextMode = if (!state.isPlaying) {
+                if (state.musicActive) {
+                    state.audioMode
+                } else {
+                    AudioMixCalculator.toggleMusicInMode(
+                        current = state.audioMode,
+                        hasAmbience = scene.hasAmbienceAudio,
+                        hasMusic = scene.hasMusic
+                    )
+                }
+            } else {
+                AudioMixCalculator.toggleMusicInMode(
+                    current = state.audioMode,
+                    hasAmbience = scene.hasAmbienceAudio,
+                    hasMusic = scene.hasMusic
+                )
+            }
+
+            val musicWillBeActive = nextMode == AudioMode.MUSIC_ONLY || nextMode == AudioMode.BOTH
+            val updated = state.copy(
+                isPlaying = if (!state.isPlaying) true else state.isPlaying,
+                audioMode = nextMode,
+                musicVolume = if (musicWillBeActive) state.musicVolume.coerceAtLeast(0.25f) else state.musicVolume
+            )
+            playerEngine.applyPlaybackAndVolumes(updated)
+            updated
+        }
+        restartSlideshowLoopIfActive()
     }
 
     fun cycleSleepTimer() {
@@ -335,6 +402,17 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
             categoryImageCount = imgCount,
             sceneToastText = if (showToast) "${_uiState.value.currentCategoryTitle} • ${target.title}" else null
         )
+        _lastHomeSelection.update { prev ->
+            if (prev.categoryId == target.categoryId && prev.isSlideshowCard) {
+                prev
+            } else {
+                HomeSelectionState(
+                    categoryId = target.categoryId,
+                    sceneId = target.id,
+                    isSlideshowCard = false
+                )
+            }
+        }
         _uiState.value = updated
         playerEngine.transitionToImagePreservingAudio(target, updated)
         if (showToast) {
