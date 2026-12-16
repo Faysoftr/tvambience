@@ -1,0 +1,60 @@
+package com.faysoft.tvambience.player
+
+import com.faysoft.tvambience.data.model.AudioMode
+import kotlin.math.roundToInt
+
+object AudioMixCalculator {
+
+    fun resolveModeForScene(
+        requested: AudioMode,
+        hasAmbience: Boolean,
+        hasMusic: Boolean
+    ): AudioMode = when (requested) {
+        AudioMode.SILENT -> AudioMode.SILENT
+        AudioMode.AMBIENCE_ONLY -> when {
+            hasAmbience -> AudioMode.AMBIENCE_ONLY
+            hasMusic -> AudioMode.MUSIC_ONLY
+            else -> AudioMode.SILENT
+        }
+        AudioMode.MUSIC_ONLY -> when {
+            hasMusic -> AudioMode.MUSIC_ONLY
+            hasAmbience -> AudioMode.AMBIENCE_ONLY
+            else -> AudioMode.SILENT
+        }
+        AudioMode.BOTH -> when {
+            hasAmbience && hasMusic -> AudioMode.BOTH
+            hasAmbience -> AudioMode.AMBIENCE_ONLY
+            hasMusic -> AudioMode.MUSIC_ONLY
+            else -> AudioMode.SILENT
+        }
+    }
+
+    fun effectiveAmbienceVolume(
+        mode: AudioMode,
+        volume: Float,
+        hasAmbience: Boolean
+    ): Float {
+        if (!hasAmbience) return 0f
+        return when (mode) {
+            AudioMode.AMBIENCE_ONLY, AudioMode.BOTH -> volume.coerceIn(0f, 1f)
+            AudioMode.SILENT, AudioMode.MUSIC_ONLY -> 0f
+        }
+    }
+
+    fun effectiveMusicVolume(
+        mode: AudioMode,
+        volume: Float,
+        hasMusic: Boolean
+    ): Float {
+        if (!hasMusic) return 0f
+        return when (mode) {
+            AudioMode.MUSIC_ONLY, AudioMode.BOTH -> volume.coerceIn(0f, 1f)
+            AudioMode.SILENT, AudioMode.AMBIENCE_ONLY -> 0f
+        }
+    }
+
+    fun stepVolume(current: Float, delta: Float): Float {
+        val clamped = (current + delta).coerceIn(0f, 1f)
+        return (clamped * 20f).roundToInt() / 20f
+    }
+}

@@ -1,0 +1,2280 @@
+{
+  "version": 3,
+  "categories": [
+    {
+      "id": "christmas",
+      "title": "Yılbaşı & Noel",
+      "subtitle": "Sıcak yılbaşı ışıkları, şömine ve kar büyüsü",
+      "iconKey": "CHRISTMAS",
+      "accentHex": "#E63946",
+      "visibleFromMonthDay": "11-15",
+      "visibleUntilMonthDay": "01-02",
+      "scenes": [
+        {
+          "id": "yilbasi_noel_01_somine_ve_agac",
+          "title": "Yılbaşı Ağacı & Şömine",
+          "subtitle": "Işıklı çam ağacı, taş şömine ve dışarıda yağan kar eşliğinde sıcak yılbaşı gecesi",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/yilbasi_noel_01_somine_ve_agac.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/yilbasi_noel_01_somine_ve_agac.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceLabel": "Şömine & Kış",
+          "defaultAmbienceVolume": 0.75,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.55,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#E63946"
+        },
+        {
+          "id": "yilbasi_noel_02_karli_yilbasi_koyu",
+          "title": "Karlı Yılbaşı Köyü",
+          "subtitle": "Mavi alacakaranlıkta dev yılbaşı ağacı ve ışıl ışıl ahşap pazar kulübeleri",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/yilbasi_noel_02_karli_yilbasi_koyu.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/yilbasi_noel_02_karli_yilbasi_koyu.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceLabel": "Şömine & Kış",
+          "defaultAmbienceVolume": 0.75,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.55,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#FFB703"
+        },
+        {
+          "id": "yilbasi_noel_03_pencereden_kar_ve_isik",
+          "title": "Yılbaşı Penceresi & Kar",
+          "subtitle": "Çam çelenkleri ve altın ışıklar arasından karlı kış ormanına sıcak bakış",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/yilbasi_noel_03_pencereden_kar_ve_isik.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/yilbasi_noel_03_pencereden_kar_ve_isik.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceLabel": "Şömine & Kış",
+          "defaultAmbienceVolume": 0.75,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.55,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#E63946"
+        },
+        {
+          "id": "yilbasi_noel_04_kuzey_kutbu_kulubesi",
+          "title": "Kuzey Kutbu Kulübesi",
+          "subtitle": "Çam ormanı içinde altın yılbaşı ışıklarıyla süslü karlı kütük evi",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/yilbasi_noel_04_kuzey_kutbu_kulubesi.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/yilbasi_noel_04_kuzey_kutbu_kulubesi.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceLabel": "Şömine & Kış",
+          "defaultAmbienceVolume": 0.75,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.55,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#F4A261"
+        },
+        {
+          "id": "yilbasi_noel_05_altin_yilbasi_sofrasi",
+          "title": "Altın Yılbaşı Işıkları",
+          "subtitle": "Kırmızı-altın mumlar, çam dalları ve yumuşak yılbaşı ağacı bokeh ışıkları",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/yilbasi_noel_05_altin_yilbasi_sofrasi.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/yilbasi_noel_05_altin_yilbasi_sofrasi.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceLabel": "Şömine & Kış",
+          "defaultAmbienceVolume": 0.75,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.55,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#FFD166"
+        },
+        {
+          "id": "yilbasi_noel_06_yilbasi_havai_fisek",
+          "title": "Yılbaşı Gecesi Havai Fişek",
+          "subtitle": "Karlı göl kasabası üzerinde gece yarısı altın yılbaşı havai fişek gösterisi",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/yilbasi_noel_06_yilbasi_havai_fisek.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/yilbasi_noel_06_yilbasi_havai_fisek.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceLabel": "Şömine & Kış",
+          "defaultAmbienceVolume": 0.75,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.55,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#FFB703"
+        }
+      ]
+    },
+    {
+      "id": "warm_fire",
+      "title": "Sıcak & Şömine",
+      "subtitle": "Odun çıtırtısı ve sıcak akşam ışığı",
+      "iconKey": "FIREPLACE",
+      "accentHex": "#FF9A4A",
+      "scenes": [
+        {
+          "id": "warm_fire_01",
+          "title": "Taş Şömine Ateşi",
+          "subtitle": "Ahşap dağ evinde korlaşan meşe kütükleri ve sıcak alevler",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/warm_fire_01.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/warm_fire_01.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceLabel": "Ateş Çıtırtısı",
+          "defaultAmbienceVolume": 0.8,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "wine_lounge_m",
+              "title": "Akşam Cazı",
+              "assetUri": "asset:///media/audio/music_wine_lounge.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.45,
+          "defaultAudioMode": "AMBIENCE_ONLY",
+          "accentHex": "#FF9A4A"
+        },
+        {
+          "id": "warm_fire_02",
+          "title": "Yıldızlı Gece Kamp Ateşi",
+          "subtitle": "Çam ormanı açıklığında yıldızların altında çıtırdayan kamp ateşi",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/warm_fire_02.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/warm_fire_02.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceLabel": "Kamp Ateşi",
+          "defaultAmbienceVolume": 0.85,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.4,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#FF7F3F"
+        },
+        {
+          "id": "sicak_ve_somine_01_iskandinav_evi",
+          "title": "İskandinav Şömine Evi",
+          "subtitle": "Kış gecesinde taş şömine ve mum ışığıyla aydınlanan sıcak ahşap salon",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/sicak_ve_somine_01_iskandinav_evi.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/sicak_ve_somine_01_iskandinav_evi.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceLabel": "Ateş Çıtırtısı",
+          "defaultAmbienceVolume": 0.8,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "wine_lounge_m",
+              "title": "Akşam Cazı",
+              "assetUri": "asset:///media/audio/music_wine_lounge.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.45,
+          "defaultAudioMode": "AMBIENCE_ONLY",
+          "accentHex": "#FF9A4A"
+        },
+        {
+          "id": "sicak_ve_somine_02_mum_kosesi",
+          "title": "Sıcak Mum Köşesi",
+          "subtitle": "Ahşap şömine köşesinde altın bokeh ve sıcak mum ışıkları",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/sicak_ve_somine_02_mum_kosesi.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/sicak_ve_somine_02_mum_kosesi.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceLabel": "Ateş Çıtırtısı",
+          "defaultAmbienceVolume": 0.8,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "wine_lounge_m",
+              "title": "Akşam Cazı",
+              "assetUri": "asset:///media/audio/music_wine_lounge.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.45,
+          "defaultAudioMode": "AMBIENCE_ONLY",
+          "accentHex": "#FFB366"
+        },
+        {
+          "id": "sicak_ve_somine_03_col_kamp_atesi",
+          "title": "Çöl Kanyonu Kamp Ateşi",
+          "subtitle": "Samanyolu altında kızıl kumtaşı kanyonunu aydınlatan sıcak kamp ateşi",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/sicak_ve_somine_03_col_kamp_atesi.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/sicak_ve_somine_03_col_kamp_atesi.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceLabel": "Ateş Çıtırtısı",
+          "defaultAmbienceVolume": 0.8,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "wine_lounge_m",
+              "title": "Akşam Cazı",
+              "assetUri": "asset:///media/audio/music_wine_lounge.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.45,
+          "defaultAudioMode": "AMBIENCE_ONLY",
+          "accentHex": "#FF8A47"
+        },
+        {
+          "id": "sicak_ve_somine_04_kutuphane_sominesi",
+          "title": "Kütüphane Şöminesi",
+          "subtitle": "Ahşap kitaplıklar, deri koltuk ve mermer şömine başında gece sıcaklığı",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/sicak_ve_somine_04_kutuphane_sominesi.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/sicak_ve_somine_04_kutuphane_sominesi.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceLabel": "Ateş Çıtırtısı",
+          "defaultAmbienceVolume": 0.8,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "wine_lounge_m",
+              "title": "Akşam Cazı",
+              "assetUri": "asset:///media/audio/music_wine_lounge.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.45,
+          "defaultAudioMode": "AMBIENCE_ONLY",
+          "accentHex": "#FF9A4A"
+        },
+        {
+          "id": "sicak_ve_somine_05_modern_cam_somine",
+          "title": "Modern Cam Şömine",
+          "subtitle": "Yağmurlu şehir manzarasına karşı geniş camlı çağdaş şömine alevleri",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/sicak_ve_somine_05_modern_cam_somine.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/sicak_ve_somine_05_modern_cam_somine.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceLabel": "Ateş Çıtırtısı",
+          "defaultAmbienceVolume": 0.8,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "wine_lounge_m",
+              "title": "Akşam Cazı",
+              "assetUri": "asset:///media/audio/music_wine_lounge.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.45,
+          "defaultAudioMode": "AMBIENCE_ONLY",
+          "accentHex": "#FFB366"
+        }
+      ]
+    },
+    {
+      "id": "winter_snow",
+      "title": "Kış & Kar",
+      "subtitle": "Sessiz kar yağışı ve dağ evi sıcaklığı",
+      "iconKey": "WINTER",
+      "accentHex": "#78B8FF",
+      "scenes": [
+        {
+          "id": "winter_snow_01",
+          "title": "Karlı Dağ Kulübesi",
+          "subtitle": "Mavi alacakaranlıkta yağan kar ve pencerelerden süzülen altın ışık",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/winter_snow_01.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/winter_snow_01.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Kış Rüzgarı",
+          "defaultAmbienceVolume": 0.7,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.55,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#78B8FF"
+        },
+        {
+          "id": "kis_ve_kar_01_kuzey_isiklari",
+          "title": "Kuzey Işıkları ve Buzlu Göl",
+          "subtitle": "Karlı zirveler arasında donmuş göle yansıyan zümrüt ve mor aurora",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/kis_ve_kar_01_kuzey_isiklari.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/kis_ve_kar_01_kuzey_isiklari.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Kış Rüzgarı",
+          "defaultAmbienceVolume": 0.7,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.55,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#68F0C4"
+        },
+        {
+          "id": "kis_ve_kar_02_pencereden_kar",
+          "title": "Pencereden Kar Yağışı",
+          "subtitle": "Sıcak ahşap kulübeden mavi alacakaranlıktaki karlı ormana bakış",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/kis_ve_kar_02_pencereden_kar.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/kis_ve_kar_02_pencereden_kar.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Kış Rüzgarı",
+          "defaultAmbienceVolume": 0.7,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.55,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#78B8FF"
+        },
+        {
+          "id": "kis_ve_kar_03_karli_koy_fenerleri",
+          "title": "Karlı Orman Fenerleri",
+          "subtitle": "Sessiz karlı sedir ormanı patikasında parlayan sıcak taş fenerler",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/kis_ve_kar_03_karli_koy_fenerleri.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/kis_ve_kar_03_karli_koy_fenerleri.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Kış Rüzgarı",
+          "defaultAmbienceVolume": 0.7,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.55,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#89C4FF"
+        },
+        {
+          "id": "kis_ve_kar_04_buzlu_alp_golu",
+          "title": "Alp Gölü Kış Şafağı",
+          "subtitle": "Gün doğumunda pastel pembe zirveleri yansıtan cam gibi donmuş göl",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/kis_ve_kar_04_buzlu_alp_golu.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/kis_ve_kar_04_buzlu_alp_golu.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Kış Rüzgarı",
+          "defaultAmbienceVolume": 0.7,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.55,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#A8D4FF"
+        },
+        {
+          "id": "kis_ve_kar_05_buz_magarasi",
+          "title": "Mavi Buz Mağarası",
+          "subtitle": "İzlanda buzul mağarasında yarı saydam turkuaz ışık ve kristal kemerler",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/kis_ve_kar_05_buz_magarasi.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/kis_ve_kar_05_buz_magarasi.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Kış Rüzgarı",
+          "defaultAmbienceVolume": 0.7,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.55,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#66D9FF"
+        },
+        {
+          "id": "kis_ve_kar_06_karli_dag_koyu",
+          "title": "Karlı Alp Köyü Akşamı",
+          "subtitle": "Alacakaranlıkta karlı dağ eteğinde ışıkları yanan sıcak dağ evleri",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/kis_ve_kar_06_karli_dag_koyu.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/kis_ve_kar_06_karli_dag_koyu.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Kış Rüzgarı",
+          "defaultAmbienceVolume": 0.7,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.55,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#78B8FF"
+        },
+        {
+          "id": "kis_ve_kar_07_fiyort_alacakaranlik",
+          "title": "Norveç Fiyordu Kış Gecesi",
+          "subtitle": "Karlı sarp kayalıklar arasında ayna gibi suya yansıyan fiyort ışıkları",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/kis_ve_kar_07_fiyort_alacakaranlik.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/kis_ve_kar_07_fiyort_alacakaranlik.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Kış Rüzgarı",
+          "defaultAmbienceVolume": 0.7,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.55,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#89C4FF"
+        }
+      ]
+    },
+    {
+      "id": "sea_summer",
+      "title": "Deniz & Yaz",
+      "subtitle": "Gün batımı dalgaları ve yaz esintisi",
+      "iconKey": "SEA",
+      "accentHex": "#4CD4C0",
+      "scenes": [
+        {
+          "id": "sea_summer_01",
+          "title": "Akdeniz Altın Gün Batımı",
+          "subtitle": "Sakin kayalık koyda ufka vuran sıcak altın güneş ışığı",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/sea_summer_01.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/sea_summer_01.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceLabel": "Dalga Sesi",
+          "defaultAmbienceVolume": 0.85,
+          "musicTracks": [
+            {
+              "id": "chill_summer",
+              "title": "Sahil Chill",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.45,
+          "defaultAudioMode": "AMBIENCE_ONLY",
+          "accentHex": "#FFAA5C"
+        },
+        {
+          "id": "sea_summer_02",
+          "title": "Turkuaz Tropik Lagün",
+          "subtitle": "Beyaz kumsal, palmiye gölgeleri ve berrak turkuaz sular",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/sea_summer_02.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/sea_summer_02.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceLabel": "Kumsal Dalgaları",
+          "defaultAmbienceVolume": 0.75,
+          "musicTracks": [
+            {
+              "id": "chill_summer",
+              "title": "Sahil Chill",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.55,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#4CD4C0"
+        },
+        {
+          "id": "sea_summer_03",
+          "title": "Ay Işığında Gece Denizi",
+          "subtitle": "Yıldızlı yaz gecesinde sakin dalgalar üzerinde gümüş yakamoz",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/sea_summer_03.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/sea_summer_03.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceLabel": "Gece Dalgaları",
+          "defaultAmbienceVolume": 0.75,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "chill_summer",
+              "title": "Sahil Chill",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.5,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#68B0FF"
+        },
+        {
+          "id": "deniz_ve_yaz_01_biyoluminesans_kumsal",
+          "title": "Biyolüminesan Gece Kumsalı",
+          "subtitle": "Yıldızlı yaz gecesinde mavi ışıkla parlayan sakin tropik dalgalar",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/deniz_ve_yaz_01_biyoluminesans_kumsal.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/deniz_ve_yaz_01_biyoluminesans_kumsal.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceLabel": "Dalga Sesi",
+          "defaultAmbienceVolume": 0.85,
+          "musicTracks": [
+            {
+              "id": "chill_summer",
+              "title": "Sahil Chill",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.45,
+          "defaultAudioMode": "AMBIENCE_ONLY",
+          "accentHex": "#4CC9F0"
+        },
+        {
+          "id": "deniz_ve_yaz_02_ege_koyu_terasi",
+          "title": "Ege Koyu ve Begonviller",
+          "subtitle": "Pembe begonvillerle çevrili taş terastan turkuaz Ege koyuna bakış",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/deniz_ve_yaz_02_ege_koyu_terasi.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/deniz_ve_yaz_02_ege_koyu_terasi.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceLabel": "Dalga Sesi",
+          "defaultAmbienceVolume": 0.85,
+          "musicTracks": [
+            {
+              "id": "chill_summer",
+              "title": "Sahil Chill",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.45,
+          "defaultAudioMode": "AMBIENCE_ONLY",
+          "accentHex": "#4CD4C0"
+        },
+        {
+          "id": "deniz_ve_yaz_03_deniz_feneri_gun_batimi",
+          "title": "Deniz Feneri Gün Batımı",
+          "subtitle": "Kızıl gün batımında kayalık burundan okyanusa ışık saçan beyaz fener",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/deniz_ve_yaz_03_deniz_feneri_gun_batimi.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/deniz_ve_yaz_03_deniz_feneri_gun_batimi.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceLabel": "Dalga Sesi",
+          "defaultAmbienceVolume": 0.85,
+          "musicTracks": [
+            {
+              "id": "chill_summer",
+              "title": "Sahil Chill",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.45,
+          "defaultAudioMode": "AMBIENCE_ONLY",
+          "accentHex": "#FF9A62"
+        },
+        {
+          "id": "deniz_ve_yaz_04_maldivler_iskelesi",
+          "title": "Tropik Okyanus İskelesi",
+          "subtitle": "Pastel gün doğumunda cam gibi turkuaz lagüne uzanan ahşap iskele",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/deniz_ve_yaz_04_maldivler_iskelesi.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/deniz_ve_yaz_04_maldivler_iskelesi.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceLabel": "Dalga Sesi",
+          "defaultAmbienceVolume": 0.85,
+          "musicTracks": [
+            {
+              "id": "chill_summer",
+              "title": "Sahil Chill",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.45,
+          "defaultAudioMode": "AMBIENCE_ONLY",
+          "accentHex": "#5CE0D2"
+        }
+      ]
+    },
+    {
+      "id": "spring_nature",
+      "title": "Bahar & Doğa",
+      "subtitle": "Yağmur sonrası orman ve doğa ferahlığı",
+      "iconKey": "NATURE",
+      "accentHex": "#78D88A",
+      "scenes": [
+        {
+          "id": "spring_nature_01",
+          "title": "Yağmur Sonrası Zümrüt Orman",
+          "subtitle": "Yosunlu ağaçlar arasından süzülen sabah ışığı ve dere sisi",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/spring_nature_01.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/spring_nature_01.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceLabel": "Orman & Kuşlar",
+          "defaultAmbienceVolume": 0.8,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "chill_summer",
+              "title": "Sahil Chill",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.45,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#78D88A"
+        },
+        {
+          "id": "bahar_ve_doga_01_kiraz_cicekleri",
+          "title": "Kiraz Çiçekleri Göleti",
+          "subtitle": "Sakin ayna gölet kıyısında altın bahar ışığında açan sakura ağaçları",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/bahar_ve_doga_01_kiraz_cicekleri.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/bahar_ve_doga_01_kiraz_cicekleri.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceLabel": "Orman & Kuşlar",
+          "defaultAmbienceVolume": 0.8,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "chill_summer",
+              "title": "Sahil Chill",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.45,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#FF99C8"
+        },
+        {
+          "id": "bahar_ve_doga_02_lavanta_tarlasi",
+          "title": "Lavanta Tarlaları Gün Batımı",
+          "subtitle": "Provence tepelerinde sıcak gün batımına uzanan mor lavanta sıraları",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/bahar_ve_doga_02_lavanta_tarlasi.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/bahar_ve_doga_02_lavanta_tarlasi.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceLabel": "Orman & Kuşlar",
+          "defaultAmbienceVolume": 0.8,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "chill_summer",
+              "title": "Sahil Chill",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.45,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#C38FFF"
+        },
+        {
+          "id": "bahar_ve_doga_03_bambu_ormani",
+          "title": "Sisli Bambu Ormanı",
+          "subtitle": "Yüksek yeşil bambular arasından süzülen altın sabah ışığı ve yosunlu patika",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/bahar_ve_doga_03_bambu_ormani.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/bahar_ve_doga_03_bambu_ormani.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceLabel": "Orman & Kuşlar",
+          "defaultAmbienceVolume": 0.8,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "chill_summer",
+              "title": "Sahil Chill",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.45,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#78D88A"
+        },
+        {
+          "id": "bahar_ve_doga_04_zumrut_selale",
+          "title": "Zümrüt Şelale Lagünü",
+          "subtitle": "Bahar çiçekleri ve eğrelti otları arasında berrak lagüne dökülen şelale",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/bahar_ve_doga_04_zumrut_selale.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/bahar_ve_doga_04_zumrut_selale.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceLabel": "Orman & Kuşlar",
+          "defaultAmbienceVolume": 0.8,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "chill_summer",
+              "title": "Sahil Chill",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.45,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#5CE09C"
+        },
+        {
+          "id": "bahar_ve_doga_05_nilufer_goleti",
+          "title": "Nilüfer Göleti Sabahı",
+          "subtitle": "Söğüt dalları altında pembe nilüfer çiçekleriyle kaplı durgun gölet",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/bahar_ve_doga_05_nilufer_goleti.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/bahar_ve_doga_05_nilufer_goleti.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceLabel": "Orman & Kuşlar",
+          "defaultAmbienceVolume": 0.8,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "chill_summer",
+              "title": "Sahil Chill",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.45,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#8FE09C"
+        },
+        {
+          "id": "bahar_ve_doga_06_cicekli_yayla",
+          "title": "Çiçekli Dağ Yaylası",
+          "subtitle": "Sisli yeşil tepeler altında rengarenk kır çiçekleriyle bezeli bahar yaylası",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/bahar_ve_doga_06_cicekli_yayla.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/bahar_ve_doga_06_cicekli_yayla.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceLabel": "Orman & Kuşlar",
+          "defaultAmbienceVolume": 0.8,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "chill_summer",
+              "title": "Sahil Chill",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.45,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#78D88A"
+        },
+        {
+          "id": "bahar_ve_doga_07_yosunlu_dere",
+          "title": "Yosunlu Orman Deresi",
+          "subtitle": "Zümrüt orman içinde yosunlu taşlar üzerinden akan ipeksi bahar deresi",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/bahar_ve_doga_07_yosunlu_dere.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/bahar_ve_doga_07_yosunlu_dere.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceLabel": "Orman & Kuşlar",
+          "defaultAmbienceVolume": 0.8,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "chill_summer",
+              "title": "Sahil Chill",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.45,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#5CE09C"
+        }
+      ]
+    },
+    {
+      "id": "wine_lounge",
+      "title": "Şarap & Lounge",
+      "subtitle": "Loş akşam atmosferi ve caz ritimleri",
+      "iconKey": "WINE",
+      "accentHex": "#D9607A",
+      "scenes": [
+        {
+          "id": "wine_lounge_01",
+          "title": "Şarap & Gece Şehir Manzarası",
+          "subtitle": "Mum ışığında şarap kadehleri ve yağmurlu cam ardında şehir ışıkları",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/wine_lounge_01.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/wine_lounge_01.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+          "ambienceLabel": "Camda Yağmur",
+          "defaultAmbienceVolume": 0.4,
+          "musicTracks": [
+            {
+              "id": "wine_lounge_m",
+              "title": "Akşam Cazı",
+              "assetUri": "asset:///media/audio/music_wine_lounge.m4a"
+            },
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.75,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#D9607A"
+        },
+        {
+          "id": "sarap_ve_lounge_01_toskana_mahzeni",
+          "title": "Toskana Taş Şarap Mahzeni",
+          "subtitle": "Yıllanmış meşe fıçılar ve sıcak kehribar duvar ışıklarıyla taş mahzen",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/sarap_ve_lounge_01_toskana_mahzeni.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/sarap_ve_lounge_01_toskana_mahzeni.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+          "ambienceLabel": "Camda Yağmur",
+          "defaultAmbienceVolume": 0.4,
+          "musicTracks": [
+            {
+              "id": "wine_lounge_m",
+              "title": "Akşam Cazı",
+              "assetUri": "asset:///media/audio/music_wine_lounge.m4a"
+            },
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.75,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#D9607A"
+        },
+        {
+          "id": "sarap_ve_lounge_02_caz_kulubu",
+          "title": "Loş Caz Kulübü",
+          "subtitle": "Kadife koltuklar, sıcak spot ışıkları ve kuyruklu piyano köşesi",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/sarap_ve_lounge_02_caz_kulubu.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/sarap_ve_lounge_02_caz_kulubu.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+          "ambienceLabel": "Camda Yağmur",
+          "defaultAmbienceVolume": 0.4,
+          "musicTracks": [
+            {
+              "id": "wine_lounge_m",
+              "title": "Akşam Cazı",
+              "assetUri": "asset:///media/audio/music_wine_lounge.m4a"
+            },
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.75,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#E08A5E"
+        },
+        {
+          "id": "sarap_ve_lounge_03_speakeasy_kose",
+          "title": "Amber Speakeasy Köşesi",
+          "subtitle": "Edison ampuller, deri koltuk ve ceviz masada şarap karafı",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/sarap_ve_lounge_03_speakeasy_kose.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/sarap_ve_lounge_03_speakeasy_kose.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+          "ambienceLabel": "Camda Yağmur",
+          "defaultAmbienceVolume": 0.4,
+          "musicTracks": [
+            {
+              "id": "wine_lounge_m",
+              "title": "Akşam Cazı",
+              "assetUri": "asset:///media/audio/music_wine_lounge.m4a"
+            },
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.75,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#C8506B"
+        },
+        {
+          "id": "sarap_ve_lounge_04_bag_evi_aksami",
+          "title": "Bağ Evi Akşam Şarabı",
+          "subtitle": "Toskana bağlarına bakan mum ışıklı taş terasta gün batımı ve şarap",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/sarap_ve_lounge_04_bag_evi_aksami.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/sarap_ve_lounge_04_bag_evi_aksami.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+          "ambienceLabel": "Camda Yağmur",
+          "defaultAmbienceVolume": 0.4,
+          "musicTracks": [
+            {
+              "id": "wine_lounge_m",
+              "title": "Akşam Cazı",
+              "assetUri": "asset:///media/audio/music_wine_lounge.m4a"
+            },
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.75,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#FF8C66"
+        },
+        {
+          "id": "sarap_ve_lounge_05_penthouse_yagmur",
+          "title": "Yağmurlu Penthouse Lounge",
+          "subtitle": "Yağmurlu cam ardında gece şehir ışıkları ve mum ışığında şarap kadehleri",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/sarap_ve_lounge_05_penthouse_yagmur.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/sarap_ve_lounge_05_penthouse_yagmur.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+          "ambienceLabel": "Camda Yağmur",
+          "defaultAmbienceVolume": 0.4,
+          "musicTracks": [
+            {
+              "id": "wine_lounge_m",
+              "title": "Akşam Cazı",
+              "assetUri": "asset:///media/audio/music_wine_lounge.m4a"
+            },
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.75,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#D9607A"
+        },
+        {
+          "id": "sarap_ve_lounge_06_plak_kosesi",
+          "title": "Vintage Plak & Şarap Köşesi",
+          "subtitle": "Sıcak lambalı tüplü amfi, dönen plak ve kehribar ışıklı dinlenme köşesi",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/sarap_ve_lounge_06_plak_kosesi.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/sarap_ve_lounge_06_plak_kosesi.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+          "ambienceLabel": "Camda Yağmur",
+          "defaultAmbienceVolume": 0.4,
+          "musicTracks": [
+            {
+              "id": "wine_lounge_m",
+              "title": "Akşam Cazı",
+              "assetUri": "asset:///media/audio/music_wine_lounge.m4a"
+            },
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.75,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#E08A5E"
+        },
+        {
+          "id": "sarap_ve_lounge_07_yagmurlu_kafe",
+          "title": "Yağmurlu Gece Kafesi",
+          "subtitle": "Yağmurlu sokak lambalarına bakan sıcak pirinç avizeli akşam kafesi",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/sarap_ve_lounge_07_yagmurlu_kafe.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/sarap_ve_lounge_07_yagmurlu_kafe.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+          "ambienceLabel": "Camda Yağmur",
+          "defaultAmbienceVolume": 0.4,
+          "musicTracks": [
+            {
+              "id": "wine_lounge_m",
+              "title": "Akşam Cazı",
+              "assetUri": "asset:///media/audio/music_wine_lounge.m4a"
+            },
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.75,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#C8506B"
+        }
+      ]
+    },
+    {
+      "id": "romantic",
+      "title": "Romantik",
+      "subtitle": "Yıldızlı gece ışıkları ve dingin melodiler",
+      "iconKey": "ROMANTIC",
+      "accentHex": "#FF80A8",
+      "scenes": [
+        {
+          "id": "romantic_01",
+          "title": "Dilek Fenerleri ve Göl",
+          "subtitle": "Alacakaranlık gökyüzüne yükselen yüzlerce sıcak ışık feneri",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/romantic_01.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/romantic_01.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+          "ambienceLabel": "Sakin Gece",
+          "defaultAmbienceVolume": 0.35,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.7,
+          "defaultAudioMode": "MUSIC_ONLY",
+          "accentHex": "#FFB37A"
+        },
+        {
+          "id": "romantic_02",
+          "title": "Dolunaylı Romantik İskele",
+          "subtitle": "Gül-mor bulutları yansıtan durgun dağ gölü ve ahşap iskele feneri",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/romantic_02.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/romantic_02.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceLabel": "Durgun Su",
+          "defaultAmbienceVolume": 0.45,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.7,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#FF80A8"
+        },
+        {
+          "id": "romantik_01_mum_isigi_balkon",
+          "title": "Mum Işıklı Gece Balkonu",
+          "subtitle": "Yıldızlı Akdeniz koyuna bakan ince perdeli ve mum ışıklı teras",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/romantik_01_mum_isigi_balkon.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/romantik_01_mum_isigi_balkon.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+          "ambienceLabel": "Sakin Gece",
+          "defaultAmbienceVolume": 0.35,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.7,
+          "defaultAudioMode": "MUSIC_ONLY",
+          "accentHex": "#FF99B8"
+        },
+        {
+          "id": "romantik_02_paris_terasi",
+          "title": "Alacakaranlık Çatı Terası",
+          "subtitle": "Sıcak peri ışıkları, güller ve pastel mor gün batımı altında çatı terası",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/romantik_02_paris_terasi.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/romantik_02_paris_terasi.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+          "ambienceLabel": "Sakin Gece",
+          "defaultAmbienceVolume": 0.35,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.7,
+          "defaultAudioMode": "MUSIC_ONLY",
+          "accentHex": "#F58FB0"
+        },
+        {
+          "id": "romantik_03_sahilde_gun_batimi",
+          "title": "Kumsalda Altın Gün Batımı",
+          "subtitle": "Pastel pembe gökyüzünü yansıtan sakin kumsalda iki sıcak fener",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/romantik_03_sahilde_gun_batimi.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/romantik_03_sahilde_gun_batimi.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+          "ambienceLabel": "Sakin Gece",
+          "defaultAmbienceVolume": 0.35,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.7,
+          "defaultAudioMode": "MUSIC_ONLY",
+          "accentHex": "#FF99B8"
+        },
+        {
+          "id": "romantik_04_yildizli_gol_kayigi",
+          "title": "Yıldızlı Gölde Gece Kayığı",
+          "subtitle": "Samanyolu altında ayna gibi dağ gölünde fenerli ahşap kayık",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/romantik_04_yildizli_gol_kayigi.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/romantik_04_yildizli_gol_kayigi.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+          "ambienceLabel": "Sakin Gece",
+          "defaultAmbienceVolume": 0.35,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.7,
+          "defaultAudioMode": "MUSIC_ONLY",
+          "accentHex": "#B388FF"
+        },
+        {
+          "id": "romantik_05_atesbocegi_ormani",
+          "title": "Ateşböcekleri Ormanı",
+          "subtitle": "Derin lacivert yaz alacakaranlığında yüzlerce altın ateşböceği",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/romantik_05_atesbocegi_ormani.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/romantik_05_atesbocegi_ormani.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+          "ambienceLabel": "Sakin Gece",
+          "defaultAmbienceVolume": 0.35,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.7,
+          "defaultAudioMode": "MUSIC_ONLY",
+          "accentHex": "#FFD180"
+        }
+      ]
+    },
+    {
+      "id": "dance_party",
+      "title": "Dans & Parti",
+      "subtitle": "Neon ritimler ve enerjik gece ambiyansı",
+      "iconKey": "DANCE",
+      "accentHex": "#52D1FF",
+      "scenes": [
+        {
+          "id": "dance_party_01",
+          "title": "Neon Gökdelen Terası",
+          "subtitle": "Siber şehir manzarasına bakan cyan ve magenta neon teras atmosferi",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/dance_party_01.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/dance_party_01.jpg",
+          "ambienceAudioUri": "",
+          "ambienceLabel": "",
+          "defaultAmbienceVolume": 0.0,
+          "musicTracks": [
+            {
+              "id": "dance_beat",
+              "title": "Deep House Ritim",
+              "assetUri": "asset:///media/audio/music_dance_beat.m4a"
+            },
+            {
+              "id": "chill_summer",
+              "title": "Sahil Chill",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.8,
+          "defaultAudioMode": "MUSIC_ONLY",
+          "accentHex": "#52D1FF"
+        },
+        {
+          "id": "dans_ve_parti_01_synthwave_ufuk",
+          "title": "Retro Synthwave Ufku",
+          "subtitle": "80'ler neon gün batımı ızgarası, magenta ve turkuaz lazer ışınları",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/dans_ve_parti_01_synthwave_ufuk.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/dans_ve_parti_01_synthwave_ufuk.jpg",
+          "ambienceAudioUri": "",
+          "ambienceLabel": "",
+          "defaultAmbienceVolume": 0.0,
+          "musicTracks": [
+            {
+              "id": "dance_beat",
+              "title": "Deep House Ritim",
+              "assetUri": "asset:///media/audio/music_dance_beat.m4a"
+            },
+            {
+              "id": "chill_summer",
+              "title": "Sahil Chill",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.8,
+          "defaultAudioMode": "MUSIC_ONLY",
+          "accentHex": "#FF4FD8"
+        },
+        {
+          "id": "dans_ve_parti_02_disko_kuresi",
+          "title": "Kristal Disko Işıkları",
+          "subtitle": "Gece yarısı dans salonunda altın, mor ve cyan ışık saçan disko küresi",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/dans_ve_parti_02_disko_kuresi.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/dans_ve_parti_02_disko_kuresi.jpg",
+          "ambienceAudioUri": "",
+          "ambienceLabel": "",
+          "defaultAmbienceVolume": 0.0,
+          "musicTracks": [
+            {
+              "id": "dance_beat",
+              "title": "Deep House Ritim",
+              "assetUri": "asset:///media/audio/music_dance_beat.m4a"
+            },
+            {
+              "id": "chill_summer",
+              "title": "Sahil Chill",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.8,
+          "defaultAudioMode": "MUSIC_ONLY",
+          "accentHex": "#52D1FF"
+        },
+        {
+          "id": "dans_ve_parti_03_neon_tokyo_yagmuru",
+          "title": "Yağmurlu Neon Sokak",
+          "subtitle": "Yağmur sonrası ıslak zemine yansıyan pembe ve elektrik mavisi neonlar",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/dans_ve_parti_03_neon_tokyo_yagmuru.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/dans_ve_parti_03_neon_tokyo_yagmuru.jpg",
+          "ambienceAudioUri": "",
+          "ambienceLabel": "",
+          "defaultAmbienceVolume": 0.0,
+          "musicTracks": [
+            {
+              "id": "dance_beat",
+              "title": "Deep House Ritim",
+              "assetUri": "asset:///media/audio/music_dance_beat.m4a"
+            },
+            {
+              "id": "chill_summer",
+              "title": "Sahil Chill",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.8,
+          "defaultAudioMode": "MUSIC_ONLY",
+          "accentHex": "#7C8BFF"
+        },
+        {
+          "id": "dans_ve_parti_04_lazer_kulup",
+          "title": "Lazer Işıklı Gece Kulübü",
+          "subtitle": "Sisli elektronik müzik salonunda cyan, mor ve magenta lazer şöleni",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/dans_ve_parti_04_lazer_kulup.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/dans_ve_parti_04_lazer_kulup.jpg",
+          "ambienceAudioUri": "",
+          "ambienceLabel": "",
+          "defaultAmbienceVolume": 0.0,
+          "musicTracks": [
+            {
+              "id": "dance_beat",
+              "title": "Deep House Ritim",
+              "assetUri": "asset:///media/audio/music_dance_beat.m4a"
+            },
+            {
+              "id": "chill_summer",
+              "title": "Sahil Chill",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.8,
+          "defaultAudioMode": "MUSIC_ONLY",
+          "accentHex": "#52D1FF"
+        },
+        {
+          "id": "dans_ve_parti_05_neon_tunel",
+          "title": "Sonsuz Neon Tünel",
+          "subtitle": "Islak zemine yansıyan turkuaz ve pembe geometrik neon ışık halkaları",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/dans_ve_parti_05_neon_tunel.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/dans_ve_parti_05_neon_tunel.jpg",
+          "ambienceAudioUri": "",
+          "ambienceLabel": "",
+          "defaultAmbienceVolume": 0.0,
+          "musicTracks": [
+            {
+              "id": "dance_beat",
+              "title": "Deep House Ritim",
+              "assetUri": "asset:///media/audio/music_dance_beat.m4a"
+            },
+            {
+              "id": "chill_summer",
+              "title": "Sahil Chill",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.8,
+          "defaultAudioMode": "MUSIC_ONLY",
+          "accentHex": "#FF4FD8"
+        },
+        {
+          "id": "dans_ve_parti_06_festival_gecesi",
+          "title": "Gece Festival Işıkları",
+          "subtitle": "Yıldızlı yaz gecesinde altın, magenta ve cyan festival sahne ışıkları",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/dans_ve_parti_06_festival_gecesi.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/dans_ve_parti_06_festival_gecesi.jpg",
+          "ambienceAudioUri": "",
+          "ambienceLabel": "",
+          "defaultAmbienceVolume": 0.0,
+          "musicTracks": [
+            {
+              "id": "dance_beat",
+              "title": "Deep House Ritim",
+              "assetUri": "asset:///media/audio/music_dance_beat.m4a"
+            },
+            {
+              "id": "chill_summer",
+              "title": "Sahil Chill",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.8,
+          "defaultAudioMode": "MUSIC_ONLY",
+          "accentHex": "#A970FF"
+        }
+      ]
+    },
+    {
+      "id": "fantasy_realms",
+      "title": "Fantastik Alemler",
+      "subtitle": "Hayret verici büyülü ve kozmik dünyalar",
+      "iconKey": "FANTASY",
+      "accentHex": "#B388FF",
+      "scenes": [
+        {
+          "id": "fantasy_realms_01",
+          "title": "Gökyüzü Adaları",
+          "subtitle": "Altın bulut denizi üzerinde süzülen beyaz mermer tapınaklar ve şelaleler",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/fantasy_realms_01.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/fantasy_realms_01.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceLabel": "Gökyüzü Esintisi",
+          "defaultAmbienceVolume": 0.55,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.7,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#FFD180"
+        },
+        {
+          "id": "fantasy_realms_02",
+          "title": "Kozmik Bulutsu Gözlemevi",
+          "subtitle": "Turkuaz, altın ve magenta galaksi bulutsusuna bakan yıldızlı gök hisarı",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/fantasy_realms_02.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/fantasy_realms_02.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Kozmik Rüzgar",
+          "defaultAmbienceVolume": 0.45,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.75,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#B388FF"
+        },
+        {
+          "id": "fantasy_realms_03",
+          "title": "Batık Atlantis Tapınağı",
+          "subtitle": "Işıldayan mercanlar ve manta vatozları arasında derin deniz tapınağı",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/fantasy_realms_03.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/fantasy_realms_03.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceLabel": "Derin Okyanus",
+          "defaultAmbienceVolume": 0.6,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "chill_summer",
+              "title": "Sahil Chill",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.65,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#40E0D0"
+        },
+        {
+          "id": "fantastik_alemler_01_yuzen_kutuphane",
+          "title": "Yüzen Kütüphane",
+          "subtitle": "Güneş ışığı süzülen dev mağarada mermer merdivenler, şelaleler ve uçan fenerler",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/fantastik_alemler_01_yuzen_kutuphane.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/fantastik_alemler_01_yuzen_kutuphane.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceLabel": "Gökyüzü Esintisi",
+          "defaultAmbienceVolume": 0.55,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.7,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#FFD180"
+        },
+        {
+          "id": "fantastik_alemler_02_lav_ve_yildizlar",
+          "title": "Lav ve Yıldızlar Diyarı",
+          "subtitle": "Samanyolu altında parlayan lav nehirleri ve biyolüminesan kristaller",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/fantastik_alemler_02_lav_ve_yildizlar.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/fantastik_alemler_02_lav_ve_yildizlar.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceLabel": "Gökyüzü Esintisi",
+          "defaultAmbienceVolume": 0.55,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.7,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#FF8A65"
+        },
+        {
+          "id": "fantastik_alemler_03_denizalti_sehri",
+          "title": "Cam Kubbeli Denizaltı Şehri",
+          "subtitle": "Derin okyanus tabanında altın ışıklı cam kubbeler ve deniz canlıları",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/fantastik_alemler_03_denizalti_sehri.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/fantastik_alemler_03_denizalti_sehri.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceLabel": "Gökyüzü Esintisi",
+          "defaultAmbienceVolume": 0.55,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.7,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#40E0D0"
+        },
+        {
+          "id": "fantastik_alemler_04_ruya_treni",
+          "title": "Rüya Treni ve Bulut Denizi",
+          "subtitle": "Gün batımı bulutları üzerinde kristal raylarda süzülen büyülü tren",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/fantastik_alemler_04_ruya_treni.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/fantastik_alemler_04_ruya_treni.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceLabel": "Gökyüzü Esintisi",
+          "defaultAmbienceVolume": 0.55,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.7,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#FFAB91"
+        },
+        {
+          "id": "fantastik_alemler_05_kristal_orman",
+          "title": "Biyolüminesan Kristal Orman",
+          "subtitle": "Parlayan turkuaz ve mor dev kristaller, ateşböcekleri ve büyülü sis",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/fantastik_alemler_05_kristal_orman.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/fantastik_alemler_05_kristal_orman.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceLabel": "Gökyüzü Esintisi",
+          "defaultAmbienceVolume": 0.55,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.7,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#5CE0D2"
+        },
+        {
+          "id": "fantastik_alemler_06_aurora_katedrali",
+          "title": "Kuzey Işıkları Katedrali",
+          "subtitle": "Donmuş fiyort üzerinde aurora ışıkları altında yükselen buz katedrali",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/fantastik_alemler_06_aurora_katedrali.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/fantastik_alemler_06_aurora_katedrali.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceLabel": "Gökyüzü Esintisi",
+          "defaultAmbienceVolume": 0.55,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.7,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#B388FF"
+        },
+        {
+          "id": "fantastik_alemler_07_altin_ejderha_vadisi",
+          "title": "Altın Ejderha Vadisi",
+          "subtitle": "Altın saatlerde dev ejderha heykelleri ve zümrüt bulutlara dökülen şelaleler",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/fantastik_alemler_07_altin_ejderha_vadisi.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/fantastik_alemler_07_altin_ejderha_vadisi.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceLabel": "Gökyüzü Esintisi",
+          "defaultAmbienceVolume": 0.55,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.7,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#FFD180"
+        },
+        {
+          "id": "fantastik_alemler_08_zaman_saati_kulesi",
+          "title": "Zaman Saati Kulesi",
+          "subtitle": "Yıldız tozları arasında dönen dev altın çarklar ve büyülü vitray ışığı",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/fantastik_alemler_08_zaman_saati_kulesi.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/fantastik_alemler_08_zaman_saati_kulesi.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceLabel": "Gökyüzü Esintisi",
+          "defaultAmbienceVolume": 0.55,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.7,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#FFC166"
+        },
+        {
+          "id": "fantastik_alemler_09_dev_mantar_koyu",
+          "title": "Dev Mantar Köyü",
+          "subtitle": "Parlayan dev mantarlar içine kurulmuş ışıklı masal köyü ve ateşböcekleri",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/fantastik_alemler_09_dev_mantar_koyu.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/fantastik_alemler_09_dev_mantar_koyu.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceLabel": "Gökyüzü Esintisi",
+          "defaultAmbienceVolume": 0.55,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.7,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#5CE0D2"
+        }
+      ]
+    },
+    {
+      "id": "cute_animals",
+      "title": "Sevimli Hayvanlar",
+      "subtitle": "Kedi, köpek, tavşan ve sıcacık dostlar",
+      "iconKey": "PETS",
+      "accentHex": "#FFB37A",
+      "scenes": [
+        {
+          "id": "sevimli_hayvanlar_01_somine_kedi",
+          "title": "Şömine Başında Uyuyan Kedi",
+          "subtitle": "Yumuşak battaniye üzerinde şömine ışığında uyuyan tatlı sarman kedi",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/sevimli_hayvanlar_01_somine_kedi.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/sevimli_hayvanlar_01_somine_kedi.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceLabel": "Sıcak Ortam",
+          "defaultAmbienceVolume": 0.55,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "chill_summer",
+              "title": "Yumuşak Akustik",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.55,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#FFB37A"
+        },
+        {
+          "id": "sevimli_hayvanlar_02_golden_yavrusu",
+          "title": "Çiçeklerde Golden Yavrusu",
+          "subtitle": "Gün batımı ışığında bahar çiçekleri arasında dinlenen sevimli yavru köpek",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/sevimli_hayvanlar_02_golden_yavrusu.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/sevimli_hayvanlar_02_golden_yavrusu.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceLabel": "Sıcak Ortam",
+          "defaultAmbienceVolume": 0.55,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "chill_summer",
+              "title": "Yumuşak Akustik",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.55,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#FFC470"
+        },
+        {
+          "id": "sevimli_hayvanlar_03_tavsan_bahcesi",
+          "title": "Papatyalı Bahçe Tavşanı",
+          "subtitle": "Sabah güneşinde papatyalar arasında oturan pamuk yavrusu tavşan",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/sevimli_hayvanlar_03_tavsan_bahcesi.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/sevimli_hayvanlar_03_tavsan_bahcesi.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceLabel": "Sıcak Ortam",
+          "defaultAmbienceVolume": 0.55,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "chill_summer",
+              "title": "Yumuşak Akustik",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.55,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#B5EAD7"
+        },
+        {
+          "id": "sevimli_hayvanlar_04_kizil_panda",
+          "title": "Bambu Dalında Kızıl Panda",
+          "subtitle": "Yeşil bambu yaprakları arasında huzurla dinlenen sevimli kızıl panda",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/sevimli_hayvanlar_04_kizil_panda.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/sevimli_hayvanlar_04_kizil_panda.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceLabel": "Sıcak Ortam",
+          "defaultAmbienceVolume": 0.55,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "chill_summer",
+              "title": "Yumuşak Akustik",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.55,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#FF9B71"
+        }
+      ]
+    },
+    {
+      "id": "wild_predators",
+      "title": "Yırtıcı Hayvanlar",
+      "subtitle": "Aslan, kaplan, kar leoparı ve vahşi doğa",
+      "iconKey": "PREDATOR",
+      "accentHex": "#FF9E44",
+      "scenes": [
+        {
+          "id": "yirtici_hayvanlar_01_savana_aslani",
+          "title": "Savana Kralı Aslan",
+          "subtitle": "Altın gün batımında Afrika savanasına bakan görkemli erkek aslan",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/yirtici_hayvanlar_01_savana_aslani.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/yirtici_hayvanlar_01_savana_aslani.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Vahşi Rüzgar",
+          "defaultAmbienceVolume": 0.6,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Epik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Derin Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.5,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#FF9E44"
+        },
+        {
+          "id": "yirtici_hayvanlar_02_bengal_kaplani",
+          "title": "Orman Deresinde Bengal Kaplanı",
+          "subtitle": "Zümrüt yağmur ormanı içinde dere kenarında yürüyen heybetli kaplan",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/yirtici_hayvanlar_02_bengal_kaplani.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/yirtici_hayvanlar_02_bengal_kaplani.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Vahşi Rüzgar",
+          "defaultAmbienceVolume": 0.6,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Epik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Derin Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.5,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#FF8833"
+        },
+        {
+          "id": "yirtici_hayvanlar_03_kar_leopari",
+          "title": "Himalaya Kar Leoparı",
+          "subtitle": "Mavi alacakaranlıkta karlı dağ sırtında bekleyen nadir kar leoparı",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/yirtici_hayvanlar_03_kar_leopari.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/yirtici_hayvanlar_03_kar_leopari.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Vahşi Rüzgar",
+          "defaultAmbienceVolume": 0.6,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Epik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Derin Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.5,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#8ECAE6"
+        },
+        {
+          "id": "yirtici_hayvanlar_04_gece_kurdu",
+          "title": "Ay Işığında Kutup Kurdu",
+          "subtitle": "Yıldızlı kış vadisine bakan karlı uçurumda asil beyaz kurt",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/yirtici_hayvanlar_04_gece_kurdu.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/yirtici_hayvanlar_04_gece_kurdu.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Vahşi Rüzgar",
+          "defaultAmbienceVolume": 0.6,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Epik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Derin Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.5,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#A2D2FF"
+        }
+      ]
+    },
+    {
+      "id": "birds_of_prey",
+      "title": "Yırtıcı Kuşlar",
+      "subtitle": "Kartal, baykuş, doğan ve gökyüzü hakimleri",
+      "iconKey": "EAGLE",
+      "accentHex": "#E0B060",
+      "scenes": [
+        {
+          "id": "yirtici_kuslar_01_altin_kartal",
+          "title": "Zirvede Kaya Kartalı",
+          "subtitle": "Güneşli bulut denizine bakan sarp kayalıklarda görkemli altın kartal",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/yirtici_kuslar_01_altin_kartal.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/yirtici_kuslar_01_altin_kartal.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Zirve Rüzgarı",
+          "defaultAmbienceVolume": 0.65,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Yüksek Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "romantic_soft",
+              "title": "Sakin Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.45,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#E0B060"
+        },
+        {
+          "id": "yirtici_kuslar_02_kar_baykusu",
+          "title": "Karlar İçinde Kutup Baykuşu",
+          "subtitle": "Lapa lapa kar altında altın gözleriyle bekleyen bembeyaz kar baykuşu",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/yirtici_kuslar_02_kar_baykusu.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/yirtici_kuslar_02_kar_baykusu.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Zirve Rüzgarı",
+          "defaultAmbienceVolume": 0.65,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Yüksek Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "romantic_soft",
+              "title": "Sakin Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.45,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#BDE0FE"
+        },
+        {
+          "id": "yirtici_kuslar_03_gok_dogani",
+          "title": "Kanyonda Süzülen Gökdoğan",
+          "subtitle": "Altın kanyon göğünde kanatlarını açmış süzülen hızlı gökdoğan",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/yirtici_kuslar_03_gok_dogani.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/yirtici_kuslar_03_gok_dogani.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Zirve Rüzgarı",
+          "defaultAmbienceVolume": 0.65,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Yüksek Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "romantic_soft",
+              "title": "Sakin Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.45,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#F4A261"
+        },
+        {
+          "id": "yirtici_kuslar_04_orman_puhusu",
+          "title": "Alacakaranlık Orman Puhusu",
+          "subtitle": "Sisli meşe dalında parlayan turuncu gözleriyle heybetli puhu kuşu",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/yirtici_kuslar_04_orman_puhusu.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/yirtici_kuslar_04_orman_puhusu.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Zirve Rüzgarı",
+          "defaultAmbienceVolume": 0.65,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Yüksek Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "romantic_soft",
+              "title": "Sakin Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.45,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#DDA15E"
+        }
+      ]
+    },
+    {
+      "id": "cute_birds",
+      "title": "Sevimli Kuşlar",
+      "subtitle": "Kuş cıvıltıları ve renkli bahar kuşları",
+      "iconKey": "SONGBIRD",
+      "accentHex": "#6EE7B7",
+      "scenes": [
+        {
+          "id": "sevimli_kuslar_01_sinek_kusu",
+          "title": "Zümrüt Sinek Kuşu",
+          "subtitle": "Sabah güneşinde pembe çiçeklerin yanında havada süzülen minik sinek kuşu",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/sevimli_kuslar_01_sinek_kusu.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/sevimli_kuslar_01_sinek_kusu.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceLabel": "Kuş Sesleri",
+          "defaultAmbienceVolume": 0.85,
+          "musicTracks": [
+            {
+              "id": "chill_summer",
+              "title": "Bahar Chill",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Sabah Piyanosu",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.45,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#6EE7B7"
+        },
+        {
+          "id": "sevimli_kuslar_02_yalicapkini",
+          "title": "Gölet Kenarı Yalıçapkını",
+          "subtitle": "Sakin orman göleti üzerinde turkuaz tüyleriyle duran zarif yalıçapkını",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/sevimli_kuslar_02_yalicapkini.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/sevimli_kuslar_02_yalicapkini.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceLabel": "Kuş Sesleri",
+          "defaultAmbienceVolume": 0.85,
+          "musicTracks": [
+            {
+              "id": "chill_summer",
+              "title": "Bahar Chill",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Sabah Piyanosu",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.45,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#4CC9F0"
+        },
+        {
+          "id": "sevimli_kuslar_03_cennet_papaganlari",
+          "title": "Renkli Cennet Papağanları",
+          "subtitle": "Bahar dalında yan yana sokulmuş iki sevimli renkli cennet papağanı",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/sevimli_kuslar_03_cennet_papaganlari.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/sevimli_kuslar_03_cennet_papaganlari.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceLabel": "Kuş Sesleri",
+          "defaultAmbienceVolume": 0.85,
+          "musicTracks": [
+            {
+              "id": "chill_summer",
+              "title": "Bahar Chill",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Sabah Piyanosu",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.45,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#FFAFCC"
+        },
+        {
+          "id": "sevimli_kuslar_04_kizilgerdan_bahar",
+          "title": "Kiraz Çiçeğinde Kızılgerdan",
+          "subtitle": "Gün doğumunda beyaz kiraz çiçeği dalında duran sevimli kızılgerdan",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/sevimli_kuslar_04_kizilgerdan_bahar.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/sevimli_kuslar_04_kizilgerdan_bahar.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceLabel": "Kuş Sesleri",
+          "defaultAmbienceVolume": 0.85,
+          "musicTracks": [
+            {
+              "id": "chill_summer",
+              "title": "Bahar Chill",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Sabah Piyanosu",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.45,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#FFB4A2"
+        }
+      ]
+    }
+  ]
+}

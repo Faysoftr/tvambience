@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+
+    <!-- Dark obsidian background -->
+    <path android:pathData="M0,0h320v180h-320z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="320"
+                android:endY="180"
+                android:startX="0"
+                android:startY="0"
+                android:type="linear">
+                <item android:color="#0B0D12" android:offset="0.0" />
+                <item android:color="#191622" android:offset="0.55" />
+                <item android:color="#2B1810" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Warm amber hearth glow -->
+    <path android:pathData="M245,90m-110,0a110,110 0,1 1,220 0a110,110 0,1 1,-220 0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="245"
+                android:centerY="95"
+                android:gradientRadius="110"
+                android:type="radial">
+                <item android:color="#66FF9A4A" android:offset="0.0" />
+                <item android:color="#22FF6B2B" android:offset="0.55" />
+                <item android:color="#00FF6B2B" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Subtle stylized flame emblem on the left -->
+    <path
+        android:fillColor="#FF9A4A"
+        android:pathData="M62,52 C68,66 78,74 78,90 C78,103 68,114 55,114 C42,114 33,104 33,91 C33,77 45,67 49,56 C52,65 56,68 62,52 Z" />
+    <path
+        android:fillColor="#FFD199"
+        android:pathData="M57,78 C61,85 65,89 65,96 C65,103 60,108 55,108 C49,108 45,103 45,96 C45,89 51,85 57,78 Z" />
+
+    <!-- Minimal geometric wordmark bars ("TV AMBIENCE" visual accent) -->
+    <path
+        android:fillColor="#F5F2EB"
+        android:pathData="M98,66 L122,66 L122,71 L113,71 L113,94 L107,94 L107,71 L98,71 Z" />
+    <path
+        android:fillColor="#F5F2EB"
+        android:pathData="M126,66 L133,66 L140,87 L147,66 L154,66 L143,94 L137,94 Z" />
+
+    <!-- Warm soundwave bars next to TV -->
+    <path
+        android:fillColor="#FF9A4A"
+        android:pathData="M168,78 L173,78 L173,94 L168,94 Z
+                          M178,70 L183,70 L183,94 L178,94 Z
+                          M188,62 L193,62 L193,94 L188,94 Z
+                          M198,72 L203,72 L203,94 L198,94 Z
+                          M208,80 L213,80 L213,94 L208,94 Z" />
+
+    <!-- Subtitle accent line -->
+    <path
+        android:fillColor="#A3ACBD"
+        android:pathData="M98,105 L242,105 L242,108 L98,108 Z" />
+    <path
+        android:fillColor="#FF9A4A"
+        android:pathData="M98,105 L154,105 L154,108 L98,108 Z" />
+</vector>

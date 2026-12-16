@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TV Ambience</string>
+    <string name="brand_tagline">4K Ortam &amp; Ses Deneyimi</string>
+    <string name="home_play_hint">Oynatmak için OK tuşuna basın</string>
+    <string name="home_browse_hint">Kumanda yön tuşlarıyla temaları keşfedin</string>
+
+    <string name="badge_video">VİDEO</string>
+    <string name="badge_image">GÖRSEL</string>
+    <string name="badge_silent">Sessiz</string>
+
+    <string name="audio_mode_silent">Sessiz</string>
+    <string name="audio_mode_ambience">Sadece Ortam</string>
+    <string name="audio_mode_music">Sadece Müzik</string>
+    <string name="audio_mode_both">Ortam + Müzik</string>
+
+    <string name="volume_ambience_default">Ortam Sesi</string>
+    <string name="volume_music_prefix">Müzik</string>
+    <string name="change_music">Müzik Değiştir</string>
+
+    <string name="slideshow_single">Tek Resim</string>
+    <string name="slideshow_playing">Slayt Açık</string>
+    <string name="slideshow_start_card">Slayt Gösterisi</string>
+    <string name="slideshow_interval_fmt">Süre: %d sn</string>
+    <string name="slideshow_play_action">Slaytı Başlat</string>
+    <string name="slideshow_pause_action">Tek Resimde Kal</string>
+
+    <string name="sleep_timer_off">Uyku: Kapalı</string>
+    <string name="sleep_timer_minutes">Uyku: %d dk</string>
+    <string name="clock_toggle">Saat</string>
+    <string name="back_to_home">Ana Menü</string>
+    <string name="osd_dpad_hint">Ses çubuğunda ◀ / ▶ ile seviye ayarlayın • Geri ile gizleyin</string>
+    <string name="player_hidden_hint">Ayarlar için OK veya Aşağı • Sahne değiştir: ◀ / ▶</string>
+</resources>

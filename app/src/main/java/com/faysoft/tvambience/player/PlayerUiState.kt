@@ -1,0 +1,34 @@
+package com.faysoft.tvambience.player
+
+import com.faysoft.tvambience.data.model.AudioMode
+import com.faysoft.tvambience.data.model.MusicTrack
+import com.faysoft.tvambience.data.model.SceneItem
+
+data class PlayerUiState(
+    val currentScene: SceneItem? = null,
+    val currentCategoryTitle: String = "",
+    val isPlaying: Boolean = true,
+    val audioMode: AudioMode = AudioMode.SILENT,
+    val ambienceVolume: Float = 0.75f,
+    val musicVolume: Float = 0.5f,
+    val selectedMusicIndex: Int = 0,
+    val sleepTimerMinutes: Int? = null,
+    val sleepRemainingSeconds: Int? = null,
+    val showClock: Boolean = false,
+    val sceneToastText: String? = null,
+    val slideshowPlaying: Boolean = false,
+    val slideshowIntervalSeconds: Int = 15,
+    val categoryImageIndex: Int = 0,
+    val categoryImageCount: Int = 0
+) {
+    val activeMusicTrack: MusicTrack?
+        get() = currentScene?.musicTracks?.getOrNull(selectedMusicIndex)
+
+    val ambienceActive: Boolean
+        get() = currentScene?.hasAmbienceAudio == true &&
+            (audioMode == AudioMode.AMBIENCE_ONLY || audioMode == AudioMode.BOTH)
+
+    val musicActive: Boolean
+        get() = currentScene?.hasMusic == true &&
+            (audioMode == AudioMode.MUSIC_ONLY || audioMode == AudioMode.BOTH)
+}
