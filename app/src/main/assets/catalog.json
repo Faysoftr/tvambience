@@ -1934,6 +1934,110 @@
           "defaultMusicVolume": 0.55,
           "defaultAudioMode": "BOTH",
           "accentHex": "#FF9B71"
+        },
+        {
+          "id": "sevimli_hayvanlar_05_kedi_yavrulari",
+          "title": "Sepette Uyuyan Yavru Kediler",
+          "subtitle": "Sabah güneşinde hasır sepet içinde birbirine sokulmuş iki minik yavru kedi",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/sevimli_hayvanlar_05_kedi_yavrulari.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/sevimli_hayvanlar_05_kedi_yavrulari.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceLabel": "Sıcak Ortam",
+          "defaultAmbienceVolume": 0.55,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "chill_summer",
+              "title": "Yumuşak Akustik",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.55,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#FFB37A"
+        },
+        {
+          "id": "sevimli_hayvanlar_06_corgi_sonbahar",
+          "title": "Sonbaharda Sevimli Corgi",
+          "subtitle": "Altın sonbahar yaprakları arasında gülümseyerek oturan neşeli yavru Corgi",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/sevimli_hayvanlar_06_corgi_sonbahar.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/sevimli_hayvanlar_06_corgi_sonbahar.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceLabel": "Sıcak Ortam",
+          "defaultAmbienceVolume": 0.55,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "chill_summer",
+              "title": "Yumuşak Akustik",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.55,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#FFA95E"
+        },
+        {
+          "id": "sevimli_hayvanlar_07_su_samuru",
+          "title": "Göl Kenarı Sevimli Su Samuru",
+          "subtitle": "Durgun orman gölünde patilerini birleştirmiş dinlenen tatlı su samuru",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/sevimli_hayvanlar_07_su_samuru.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/sevimli_hayvanlar_07_su_samuru.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceLabel": "Sıcak Ortam",
+          "defaultAmbienceVolume": 0.55,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "chill_summer",
+              "title": "Yumuşak Akustik",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.55,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#80D8D0"
+        },
+        {
+          "id": "sevimli_hayvanlar_08_bebek_geyik",
+          "title": "Çayırda Benekli Yavru Geyik",
+          "subtitle": "Sabah sisinde kır çiçekleri arasında duran sevimli benekli karaca yavrusu",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/sevimli_hayvanlar_08_bebek_geyik.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/sevimli_hayvanlar_08_bebek_geyik.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceLabel": "Sıcak Ortam",
+          "defaultAmbienceVolume": 0.55,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "chill_summer",
+              "title": "Yumuşak Akustik",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.55,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#B5EAD7"
         }
       ]
     },
@@ -2047,6 +2151,110 @@
           "defaultMusicVolume": 0.5,
           "defaultAudioMode": "BOTH",
           "accentHex": "#A2D2FF"
+        },
+        {
+          "id": "yirtici_hayvanlar_05_kara_panter",
+          "title": "Yağmur Ormanında Kara Panter",
+          "subtitle": "Gece yağmurunda parlak zümrüt gözleriyle ağaç dalında bekleyen kara panter",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/yirtici_hayvanlar_05_kara_panter.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/yirtici_hayvanlar_05_kara_panter.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Vahşi Rüzgar",
+          "defaultAmbienceVolume": 0.6,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Epik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Derin Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.5,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#6C8EAD"
+        },
+        {
+          "id": "yirtici_hayvanlar_06_kutup_ayisi",
+          "title": "Kuzey Işıklarında Kutup Ayısı",
+          "subtitle": "Zümrüt aurora ışıkları altında buzullarda yürüyen heybetli kutup ayısı",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/yirtici_hayvanlar_06_kutup_ayisi.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/yirtici_hayvanlar_06_kutup_ayisi.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Vahşi Rüzgar",
+          "defaultAmbienceVolume": 0.6,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Epik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Derin Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.5,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#7FD8BE"
+        },
+        {
+          "id": "yirtici_hayvanlar_07_cita_savana",
+          "title": "Gün Batımında Savana Çitası",
+          "subtitle": "Altın Afrika bozkırında rüzgarlı tepeden ufku izleyen zarif çita",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/yirtici_hayvanlar_07_cita_savana.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/yirtici_hayvanlar_07_cita_savana.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Vahşi Rüzgar",
+          "defaultAmbienceVolume": 0.6,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Epik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Derin Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.5,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#FF9E44"
+        },
+        {
+          "id": "yirtici_hayvanlar_08_boz_ayi",
+          "title": "Nehir Kenarında Boz Ayı",
+          "subtitle": "Sisli dağ nehrinde sonbahar ışığında duran güçlü Alaska boz ayısı",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/yirtici_hayvanlar_08_boz_ayi.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/yirtici_hayvanlar_08_boz_ayi.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Vahşi Rüzgar",
+          "defaultAmbienceVolume": 0.6,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Epik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Derin Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.5,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#D48C46"
         }
       ]
     },
@@ -2160,6 +2368,110 @@
           "defaultMusicVolume": 0.45,
           "defaultAudioMode": "BOTH",
           "accentHex": "#DDA15E"
+        },
+        {
+          "id": "yirtici_kuslar_05_kel_kartal",
+          "title": "Göl Üzerinde Kel Kartal",
+          "subtitle": "Sisli dağ gölü üzerinde kanatlarını açmış süzülen görkemli kel kartal",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/yirtici_kuslar_05_kel_kartal.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/yirtici_kuslar_05_kel_kartal.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Zirve Rüzgarı",
+          "defaultAmbienceVolume": 0.65,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Yüksek Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "romantic_soft",
+              "title": "Sakin Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.45,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#90C2E7"
+        },
+        {
+          "id": "yirtici_kuslar_06_pece_baykusu",
+          "title": "Ay Işığında Peçeli Baykuş",
+          "subtitle": "Gece sessizliğinde beyaz kanatlarıyla süzülen zarif peçeli baykuş",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/yirtici_kuslar_06_pece_baykusu.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/yirtici_kuslar_06_pece_baykusu.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Zirve Rüzgarı",
+          "defaultAmbienceVolume": 0.65,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Yüksek Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "romantic_soft",
+              "title": "Sakin Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.45,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#CBD5E1"
+        },
+        {
+          "id": "yirtici_kuslar_07_kizil_sahin",
+          "title": "Sonbahar Zirvesinde Kızıl Şahin",
+          "subtitle": "Kızıl sonbahar vadisine bakan yaşlı sedir dalında keskin bakışlı şahin",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/yirtici_kuslar_07_kizil_sahin.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/yirtici_kuslar_07_kizil_sahin.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Zirve Rüzgarı",
+          "defaultAmbienceVolume": 0.65,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Yüksek Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "romantic_soft",
+              "title": "Sakin Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.45,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#E09145"
+        },
+        {
+          "id": "yirtici_kuslar_08_balik_kartali",
+          "title": "Fiyort Üzerinde Balık Kartalı",
+          "subtitle": "Turkuaz fiyort sularının üzerinde süzülen keskin gözlü balık kartalı",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/yirtici_kuslar_08_balik_kartali.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/yirtici_kuslar_08_balik_kartali.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Zirve Rüzgarı",
+          "defaultAmbienceVolume": 0.65,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Yüksek Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "romantic_soft",
+              "title": "Sakin Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.45,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#68BBE3"
         }
       ]
     },
@@ -2273,6 +2585,110 @@
           "defaultMusicVolume": 0.45,
           "defaultAudioMode": "BOTH",
           "accentHex": "#FFB4A2"
+        },
+        {
+          "id": "sevimli_kuslar_05_mavi_alkus",
+          "title": "Bahar Dalında Mavi Baştankara",
+          "subtitle": "Sarı-mavi tüyleriyle taze bahar tomurcukları arasında duran sevimli baştankara",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/sevimli_kuslar_05_mavi_alkus.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/sevimli_kuslar_05_mavi_alkus.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceLabel": "Kuş Sesleri",
+          "defaultAmbienceVolume": 0.85,
+          "musicTracks": [
+            {
+              "id": "chill_summer",
+              "title": "Bahar Chill",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Sabah Piyanosu",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.45,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#72EFDD"
+        },
+        {
+          "id": "sevimli_kuslar_06_tukan_ormani",
+          "title": "Tropik Ormanda Renkli Tukan",
+          "subtitle": "Zümrüt tropik yapraklar arasında parlak gagasıyla neşeli tukan kuşu",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/sevimli_kuslar_06_tukan_ormani.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/sevimli_kuslar_06_tukan_ormani.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceLabel": "Kuş Sesleri",
+          "defaultAmbienceVolume": 0.85,
+          "musicTracks": [
+            {
+              "id": "chill_summer",
+              "title": "Bahar Chill",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Sabah Piyanosu",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.45,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#FFD166"
+        },
+        {
+          "id": "sevimli_kuslar_07_kardinal_kar",
+          "title": "Karlı Dalda Kırmızı Kardinal",
+          "subtitle": "Taze karla kaplı çam dalında parlayan parlak kırmızı sevimli kardinal kuşu",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/sevimli_kuslar_07_kardinal_kar.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/sevimli_kuslar_07_kardinal_kar.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceLabel": "Kuş Sesleri",
+          "defaultAmbienceVolume": 0.85,
+          "musicTracks": [
+            {
+              "id": "chill_summer",
+              "title": "Bahar Chill",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Sabah Piyanosu",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.45,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#FF6B6B"
+        },
+        {
+          "id": "sevimli_kuslar_08_uzun_kuyruk_bastankara",
+          "title": "Pamuk Gibi Japon Baştankarası",
+          "subtitle": "Kış güneşinde pembe çiçek tomurcuğunda duran bembeyaz pamuk topu kuş",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/sevimli_kuslar_08_uzun_kuyruk_bastankara.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/sevimli_kuslar_08_uzun_kuyruk_bastankara.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceLabel": "Kuş Sesleri",
+          "defaultAmbienceVolume": 0.85,
+          "musicTracks": [
+            {
+              "id": "chill_summer",
+              "title": "Bahar Chill",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Sabah Piyanosu",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.45,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#FDE2E4"
         }
       ]
     }

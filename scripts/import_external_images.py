@@ -412,6 +412,86 @@ CURATED_METADATA = {
         "Gün doğumunda beyaz kiraz çiçeği dalında duran sevimli kızılgerdan",
         "#FFB4A2",
     ),
+    "sevimli_hayvanlar_05_kedi_yavrulari": (
+        "Sepette Uyuyan Yavru Kediler",
+        "Sabah güneşinde hasır sepet içinde birbirine sokulmuş iki minik yavru kedi",
+        "#FFB37A",
+    ),
+    "sevimli_hayvanlar_06_corgi_sonbahar": (
+        "Sonbaharda Sevimli Corgi",
+        "Altın sonbahar yaprakları arasında gülümseyerek oturan neşeli yavru Corgi",
+        "#FFA95E",
+    ),
+    "sevimli_hayvanlar_07_su_samuru": (
+        "Göl Kenarı Sevimli Su Samuru",
+        "Durgun orman gölünde patilerini birleştirmiş dinlenen tatlı su samuru",
+        "#80D8D0",
+    ),
+    "sevimli_hayvanlar_08_bebek_geyik": (
+        "Çayırda Benekli Yavru Geyik",
+        "Sabah sisinde kır çiçekleri arasında duran sevimli benekli karaca yavrusu",
+        "#B5EAD7",
+    ),
+    "yirtici_hayvanlar_05_kara_panter": (
+        "Yağmur Ormanında Kara Panter",
+        "Gece yağmurunda parlak zümrüt gözleriyle ağaç dalında bekleyen kara panter",
+        "#6C8EAD",
+    ),
+    "yirtici_hayvanlar_06_kutup_ayisi": (
+        "Kuzey Işıklarında Kutup Ayısı",
+        "Zümrüt aurora ışıkları altında buzullarda yürüyen heybetli kutup ayısı",
+        "#7FD8BE",
+    ),
+    "yirtici_hayvanlar_07_cita_savana": (
+        "Gün Batımında Savana Çitası",
+        "Altın Afrika bozkırında rüzgarlı tepeden ufku izleyen zarif çita",
+        "#FF9E44",
+    ),
+    "yirtici_hayvanlar_08_boz_ayi": (
+        "Nehir Kenarında Boz Ayı",
+        "Sisli dağ nehrinde sonbahar ışığında duran güçlü Alaska boz ayısı",
+        "#D48C46",
+    ),
+    "yirtici_kuslar_05_kel_kartal": (
+        "Göl Üzerinde Kel Kartal",
+        "Sisli dağ gölü üzerinde kanatlarını açmış süzülen görkemli kel kartal",
+        "#90C2E7",
+    ),
+    "yirtici_kuslar_06_pece_baykusu": (
+        "Ay Işığında Peçeli Baykuş",
+        "Gece sessizliğinde beyaz kanatlarıyla süzülen zarif peçeli baykuş",
+        "#CBD5E1",
+    ),
+    "yirtici_kuslar_07_kizil_sahin": (
+        "Sonbahar Zirvesinde Kızıl Şahin",
+        "Kızıl sonbahar vadisine bakan yaşlı sedir dalında keskin bakışlı şahin",
+        "#E09145",
+    ),
+    "yirtici_kuslar_08_balik_kartali": (
+        "Fiyort Üzerinde Balık Kartalı",
+        "Turkuaz fiyort sularının üzerinde süzülen keskin gözlü balık kartalı",
+        "#68BBE3",
+    ),
+    "sevimli_kuslar_05_mavi_alkus": (
+        "Bahar Dalında Mavi Baştankara",
+        "Sarı-mavi tüyleriyle taze bahar tomurcukları arasında duran sevimli baştankara",
+        "#72EFDD",
+    ),
+    "sevimli_kuslar_06_tukan_ormani": (
+        "Tropik Ormanda Renkli Tukan",
+        "Zümrüt tropik yapraklar arasında parlak gagasıyla neşeli tukan kuşu",
+        "#FFD166",
+    ),
+    "sevimli_kuslar_07_kardinal_kar": (
+        "Karlı Dalda Kırmızı Kardinal",
+        "Taze karla kaplı çam dalında parlayan parlak kırmızı sevimli kardinal kuşu",
+        "#FF6B6B",
+    ),
+    "sevimli_kuslar_08_uzun_kuyruk_bastankara": (
+        "Pamuk Gibi Japon Baştankarası",
+        "Kış güneşinde pembe çiçek tomurcuğunda duran bembeyaz pamuk topu kuş",
+        "#FDE2E4",
+    ),
 }
 
 
