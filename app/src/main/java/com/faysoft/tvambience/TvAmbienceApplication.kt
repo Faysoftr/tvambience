@@ -33,8 +33,8 @@ class TvAmbienceApplication : Application(), ImageLoaderFactory {
             .build()
 
     companion object {
-        private const val COIL_DISK_CACHE_BYTES = 150L * 1024L * 1024L
-        private const val MEDIA3_DISK_CACHE_BYTES = 250L * 1024L * 1024L
+        private const val COIL_DISK_CACHE_BYTES = 90L * 1024L * 1024L
+        private const val MEDIA3_DISK_CACHE_BYTES = 140L * 1024L * 1024L
 
         @Volatile
         private var simpleCacheInstance: SimpleCache? = null

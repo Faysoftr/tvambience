@@ -19,6 +19,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.VolumeOff
 import androidx.compose.material.icons.rounded.AccessTime
 import androidx.compose.material.icons.rounded.Audiotrack
+import androidx.compose.material.icons.rounded.AutoAwesome
 import androidx.compose.material.icons.rounded.AvTimer
 import androidx.compose.material.icons.rounded.Bedtime
 import androidx.compose.material.icons.rounded.Brightness4
@@ -34,7 +35,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
-import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
@@ -49,11 +49,14 @@ import com.faysoft.tvambience.data.model.AudioMode
 import com.faysoft.tvambience.data.preferences.ClockStyle
 import com.faysoft.tvambience.data.preferences.UserPreferencesState
 import com.faysoft.tvambience.ui.components.requestFocusSafely
+import com.faysoft.tvambience.ui.components.themeNeonGlassSurface
+import com.faysoft.tvambience.ui.player.AtmosphericEffectMode
 import com.faysoft.tvambience.ui.player.DrawerSectionHeader
 import com.faysoft.tvambience.ui.player.MixerModeButton
 import com.faysoft.tvambience.ui.player.TvDrawerVolumeSlider
 import com.faysoft.tvambience.ui.player.TvLanguageSettingRow
 import com.faysoft.tvambience.ui.player.TvSettingRow
+import com.faysoft.tvambience.ui.player.atmosphericEffectModeLabel
 import com.faysoft.tvambience.ui.theme.AmbienceColors
 import kotlin.math.roundToInt
 
@@ -70,10 +73,10 @@ fun HomeSettingsModal(
     onCycleSleepTimer: () -> Unit,
     onCycleClockMode: () -> Unit,
     onCycleDimmerLevel: () -> Unit,
+    onCycleAtmosphericEffect: () -> Unit,
     onStepLanguage: (Int) -> Unit,
     modifier: Modifier = Modifier
 ) {
-    val modalShape = RoundedCornerShape(24.dp)
     val scrollState = rememberScrollState()
     val initialFocusRequester = remember { FocusRequester() }
 
@@ -88,16 +91,14 @@ fun HomeSettingsModal(
 
     Column(
         modifier = modifier
+            .padding(18.dp)
             .width(696.dp)
-            .heightIn(max = 500.dp)
-            .clip(modalShape)
-            .background(AmbienceColors.GlassDrawer)
-            .border(
-                width = 1.dp,
-                brush = Brush.verticalGradient(
-                    listOf(Color.White.copy(alpha = 0.24f), accent.copy(alpha = 0.20f))
-                ),
-                shape = modalShape
+            .heightIn(max = 492.dp)
+            .themeNeonGlassSurface(
+                accent = accent,
+                cornerRadius = 24.dp,
+                glowSpread = 16.dp,
+                glowAlpha = 0.30f
             )
             .verticalScroll(scrollState)
             .padding(horizontal = 24.dp, vertical = 14.dp),
@@ -305,6 +306,15 @@ fun HomeSettingsModal(
                     onClick = onCycleDimmerLevel
                 )
             }
+
+            TvSettingRow(
+                icon = Icons.Rounded.AutoAwesome,
+                title = stringResource(R.string.setting_atmospheric_effect),
+                value = atmosphericEffectModeLabel(userPrefs.atmosphericEffectMode),
+                active = userPrefs.atmosphericEffectMode != AtmosphericEffectMode.OFF,
+                accent = accent,
+                onClick = onCycleAtmosphericEffect
+            )
 
             TvLanguageSettingRow(
                 selectedLanguageTag = userPrefs.languageTag,

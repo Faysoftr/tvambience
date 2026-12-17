@@ -58,6 +58,18 @@ object AudioMixCalculator {
         return (clamped * 20f).roundToInt() / 20f
     }
 
+    fun stepChannelVolume(
+        currentVolume: Float,
+        currentlyActive: Boolean,
+        delta: Float
+    ): Float? {
+        if (!currentlyActive) {
+            if (delta <= 0f) return null
+            return stepVolume(0f, delta).coerceAtLeast(0.1f)
+        }
+        return stepVolume(currentVolume, delta)
+    }
+
     fun stepMusicTrackIndex(currentIndex: Int, delta: Int, trackCount: Int): Int {
         if (trackCount <= 0) return 0
         val normalizedCurrent = ((currentIndex % trackCount) + trackCount) % trackCount

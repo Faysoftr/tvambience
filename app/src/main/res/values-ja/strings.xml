@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">TV Ambience</string>
+    <string name="app_name">OmniAtmos</string>
     <string name="brand_tagline">4K アンビエント＆サウンド体験</string>
     <string name="home_play_hint">OKを押して再生</string>
     <string name="home_browse_hint">リモコンの方向キーでテーマを探索</string>
@@ -30,6 +30,42 @@
     <string name="home_settings_subtitle">すべてのシーンとスライドの既定設定</string>
     <string name="home_settings_display_section">スライド＆表示</string>
     <string name="modal_back_close_hint">閉じる: 戻る</string>
+
+    <string name="home_open_menu">メニューを開く</string>
+    <string name="home_drawer_donate">OmniAtmosを応援</string>
+    <string name="home_drawer_donate_subtitle">新しい4Kシーン制作を支援</string>
+    <string name="donate_modal_title">OmniAtmosを応援</string>
+    <string name="donate_modal_subtitle">任意のサポートは新しい4Kシーンや映像ループ、音楽の制作に役立ちます</string>
+    <string name="donate_popular_badge">人気</string>
+    <string name="donate_tier_small_title">温かいコーヒー</string>
+    <string name="donate_tier_small_desc">アンビエントスタジオを続けるためのささやかな応援</string>
+    <string name="donate_tier_medium_title">温かいサポート</string>
+    <string name="donate_tier_medium_desc">新しい4Kシーンや穏やかな楽曲の制作を支援します</string>
+    <string name="donate_tier_large_title">プレミアム支援</string>
+    <string name="donate_tier_large_desc">新テーマや滑らかな動画ループ、サーバー維持に大きく貢献</string>
+    <string name="donate_footer_note">Google Play経由の1回限りの任意サポート • サブスクなし</string>
+    <string name="donate_supporter_badge">サポーター</string>
+    <string name="donate_status_connecting">Google Play ストアに接続中...</string>
+    <string name="donate_status_thank_you">温かいご支援を本当にありがとうございます！</string>
+    <string name="donate_status_pending">お支払いを確認中です。ご支援ありがとうございます！</string>
+    <string name="donate_status_cancelled">サポートをキャンセルしました。</string>
+    <string name="donate_status_unavailable">現在 Google Play の決済は利用できません。</string>
+    <string name="donate_status_error">決済を完了できませんでした。後ほどお試しください。</string>
+
+    <string name="setting_atmospheric_effect">空間エフェクト</string>
+    <string name="player_effect_toggle">空間エフェクトを切り替え</string>
+    <string name="player_effect_on_toast">空間エフェクト オン</string>
+    <string name="player_effect_off_toast">空間エフェクト オフ</string>
+    <string name="effect_mode_auto">自動</string>
+    <string name="effect_mode_off">オフ</string>
+    <string name="effect_mode_snow">降雪</string>
+    <string name="effect_mode_embers">火の粉</string>
+    <string name="effect_mode_rain">雨</string>
+    <string name="effect_mode_petals">花びら</string>
+    <string name="effect_mode_sunlight">木漏れ日</string>
+    <string name="effect_mode_dust">サバンナの風塵</string>
+    <string name="effect_mode_fireflies">ホタル</string>
+    <string name="effect_mode_starlight">星明かり</string>
 
     <string name="badge_video">動画</string>
     <string name="badge_image">画像</string>
@@ -77,6 +113,8 @@
     <string name="drawer_volume_percent_fmt">◀ %d%% ▶</string>
     <string name="drawer_tracks_section">音楽トラック</string>
     <string name="drawer_volume_off">オフ</string>
+    <string name="volume_decrease_desc">音量を下げる</string>
+    <string name="volume_increase_desc">音量を上げる</string>
 
     <string name="drawer_settings_title">環境設定</string>
     <string name="setting_slideshow_interval">スライド間隔</string>

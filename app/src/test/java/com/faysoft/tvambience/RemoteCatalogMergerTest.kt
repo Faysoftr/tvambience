@@ -80,7 +80,20 @@ class RemoteCatalogMergerTest {
                       "thumbnailUri": "thumbs/zen_rain.webp",
                       "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
                       "ambienceLabel": "Camda Yağmur",
-                      "defaultAudioMode": "BOTH"
+                      "defaultAudioMode": "BOTH",
+                      "musicTracks": [
+                        {
+                          "id": "zen_flute_01",
+                          "title": "Bambu Flüt",
+                          "assetUri": "audio/zen_flute.m4a",
+                          "translations": {
+                            "en": "Bamboo Flute"
+                          }
+                        }
+                      ],
+                      "translations": {
+                        "en": ["Zen Garden in Rain", "Stone lantern and bamboo rainfall"]
+                      }
                     }
                   ]
                 }
@@ -154,6 +167,10 @@ class RemoteCatalogMergerTest {
         assertEquals("zen_temple", addedCategoryEn.id)
         assertEquals("Zen Sanctuary", addedCategoryEn.title)
         assertEquals(1, addedCategoryEn.scenes.size)
+        val innerZenScene = addedCategoryEn.scenes.first()
+        assertEquals("Zen Garden in Rain", innerZenScene.title)
+        assertEquals("Stone lantern and bamboo rainfall", innerZenScene.subtitle)
+        assertEquals("Bamboo Flute", innerZenScene.musicTracks.first().title)
     }
 
     @Test

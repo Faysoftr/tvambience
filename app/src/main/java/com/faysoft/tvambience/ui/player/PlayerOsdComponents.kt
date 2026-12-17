@@ -23,6 +23,7 @@ import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.lazy.rememberLazyListState
@@ -34,7 +35,9 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
 import androidx.compose.material.icons.automirrored.rounded.VolumeOff
 import androidx.compose.material.icons.rounded.AccessTime
+import androidx.compose.material.icons.rounded.Add
 import androidx.compose.material.icons.rounded.Audiotrack
+import androidx.compose.material.icons.rounded.AutoAwesome
 import androidx.compose.material.icons.rounded.AutoAwesomeMotion
 import androidx.compose.material.icons.rounded.AvTimer
 import androidx.compose.material.icons.rounded.Bedtime
@@ -49,6 +52,7 @@ import androidx.compose.material.icons.rounded.MusicNote
 import androidx.compose.material.icons.rounded.Pause
 import androidx.compose.material.icons.rounded.PhotoLibrary
 import androidx.compose.material.icons.rounded.PlayArrow
+import androidx.compose.material.icons.rounded.Remove
 import androidx.compose.material.icons.rounded.Settings
 import androidx.compose.material.icons.rounded.SkipNext
 import androidx.compose.material.icons.rounded.SkipPrevious
@@ -63,9 +67,13 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.focus.onFocusChanged
+import androidx.compose.ui.geometry.CornerRadius
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
@@ -76,6 +84,7 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.LayoutDirection
@@ -102,8 +111,11 @@ import com.faysoft.tvambience.data.preferences.AppLanguage
 import com.faysoft.tvambience.data.preferences.ClockStyle
 import com.faysoft.tvambience.player.PlayerUiState
 import com.faysoft.tvambience.ui.components.TvPivotBringIntoViewSpec
+import com.faysoft.tvambience.ui.components.themeNeonGlassSurface
 import com.faysoft.tvambience.ui.theme.AmbienceColors
 import com.faysoft.tvambience.ui.theme.contrastingOnAccent
+import com.faysoft.tvambience.ui.theme.neonGlowAccent
+import com.faysoft.tvambience.ui.theme.neonSurfaceBase
 import com.faysoft.tvambience.ui.theme.parseHexColor
 import kotlin.math.roundToInt
 
@@ -135,24 +147,19 @@ fun PlayerMinimalBottomBar(
     onOpenFilmstrip: () -> Unit,
     onOpenSettings: () -> Unit,
     onToggleFavorite: () -> Unit,
+    onToggleAtmosphericEffect: () -> Unit,
+    onAdjustAmbienceVolume: (Float) -> Unit,
+    onAdjustMusicVolume: (Float) -> Unit,
     onClose: () -> Unit
 ) {
-    val barShape = RoundedCornerShape(22.dp)
-    val glassBorderBrush = Brush.verticalGradient(
-        colors = listOf(
-            Color.White.copy(alpha = 0.24f),
-            accent.copy(alpha = 0.16f)
-        )
-    )
-
     Box(
         modifier = Modifier
             .fillMaxWidth()
             .background(
                 Brush.verticalGradient(
                     0.0f to Color.Transparent,
-                    0.35f to Color(0x9907090E),
-                    1.0f to Color(0xE807090E)
+                    0.35f to neonSurfaceBase(accent, Color(0x9C07090E), 0.12f),
+                    1.0f to neonSurfaceBase(accent, Color(0xEB07090E), 0.14f)
                 )
             )
             .onPreviewKeyEvent { event ->
@@ -161,23 +168,21 @@ fun PlayerMinimalBottomBar(
                 }
                 false
             }
-            .padding(horizontal = 44.dp, vertical = 22.dp)
+            .padding(horizontal = 44.dp, vertical = 18.dp)
     ) {
         Column(
             modifier = Modifier
                 .fillMaxWidth()
-                .clip(barShape)
-                .background(AmbienceColors.GlassBar)
-                .background(
-                    Brush.horizontalGradient(
-                        0.0f to accent.copy(alpha = 0.10f),
-                        0.55f to Color.Transparent,
-                        1.0f to Color.Transparent
-                    )
+                .themeNeonGlassSurface(
+                    accent = accent,
+                    cornerRadius = 22.dp,
+                    baseColor = AmbienceColors.GlassBar,
+                    tintFraction = 0.13f,
+                    glowSpread = 16.dp,
+                    glowAlpha = 0.28f
                 )
-                .border(1.dp, glassBorderBrush, barShape)
-                .padding(horizontal = 24.dp, vertical = 18.dp),
-            verticalArrangement = Arrangement.spacedBy(14.dp)
+                .padding(horizontal = 22.dp, vertical = 15.dp),
+            verticalArrangement = Arrangement.spacedBy(11.dp)
         ) {
             // Row 1: Editorial Scene Info + Compact Status Chips
             Row(
@@ -263,8 +268,48 @@ fun PlayerMinimalBottomBar(
                             .fillMaxWidth(animatedProgress)
                             .fillMaxHeight()
                             .clip(RoundedCornerShape(2.dp))
-                            .background(accent)
+                            .background(
+                                Brush.horizontalGradient(
+                                    colors = listOf(accent.copy(alpha = 0.82f), neonGlowAccent(accent))
+                                )
+                            )
                     )
+                }
+            }
+
+            // Row 1.5: Instant Quick Dual-Channel Volume Controls
+            if (scene.hasAmbienceAudio || scene.hasMusic) {
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(12.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    if (scene.hasAmbienceAudio) {
+                        InlineQuickVolumeControl(
+                            icon = Icons.Rounded.GraphicEq,
+                            label = scene.ambienceLabel.ifBlank {
+                                stringResource(R.string.volume_ambience_default)
+                            },
+                            volume = uiState.ambienceVolume,
+                            active = uiState.ambienceActive,
+                            accent = accent,
+                            modifier = Modifier.weight(1f),
+                            onDecrease = { onAdjustAmbienceVolume(-0.10f) },
+                            onIncrease = { onAdjustAmbienceVolume(0.10f) }
+                        )
+                    }
+                    if (scene.hasMusic) {
+                        InlineQuickVolumeControl(
+                            icon = Icons.Rounded.Audiotrack,
+                            label = stringResource(R.string.volume_music_prefix),
+                            volume = uiState.musicVolume,
+                            active = uiState.musicActive,
+                            accent = accent,
+                            modifier = Modifier.weight(1f),
+                            onDecrease = { onAdjustMusicVolume(-0.10f) },
+                            onIncrease = { onAdjustMusicVolume(0.10f) }
+                        )
+                    }
                 }
             }
 
@@ -355,11 +400,22 @@ fun PlayerMinimalBottomBar(
                     )
                 }
 
-                // Right Utilities: Favorite + Home
+                // Right Utilities: Atmospheric Effect + Favorite + Home
                 Row(
                     horizontalArrangement = Arrangement.spacedBy(8.dp),
                     verticalAlignment = Alignment.CenterVertically
                 ) {
+                    val effectActive = uiState.atmosphericEffectMode != AtmosphericEffectMode.OFF
+                    OsdCircleIconButton(
+                        icon = Icons.Rounded.AutoAwesome,
+                        contentDescription = stringResource(R.string.player_effect_toggle),
+                        accent = accent,
+                        size = 44.dp,
+                        iconSize = 21.dp,
+                        highlighted = effectActive,
+                        onClick = onToggleAtmosphericEffect
+                    )
+
                     OsdCircleIconButton(
                         icon = if (uiState.isFavorite) Icons.Rounded.Favorite else Icons.Rounded.FavoriteBorder,
                         contentDescription = if (uiState.isFavorite) {
@@ -409,21 +465,18 @@ fun PlayerAudioMixerDrawer(
     onSelectMusicTrack: (Int) -> Unit,
     modifier: Modifier = Modifier
 ) {
-    val drawerShape = RoundedCornerShape(24.dp)
     val scrollState = rememberScrollState()
 
     Column(
         modifier = modifier
+            .padding(18.dp)
             .width(540.dp)
             .heightIn(max = 476.dp)
-            .clip(drawerShape)
-            .background(AmbienceColors.GlassDrawer)
-            .border(
-                width = 1.dp,
-                brush = Brush.verticalGradient(
-                    listOf(Color.White.copy(alpha = 0.24f), accent.copy(alpha = 0.18f))
-                ),
-                shape = drawerShape
+            .themeNeonGlassSurface(
+                accent = accent,
+                cornerRadius = 24.dp,
+                glowSpread = 16.dp,
+                glowAlpha = 0.30f
             )
             .onPreviewKeyEvent { event ->
                 if (event.type == KeyEventType.KeyDown) {
@@ -601,25 +654,23 @@ fun PlayerSettingsDrawer(
     onCycleSleepTimer: () -> Unit,
     onCycleClockMode: () -> Unit,
     onCycleDimmerLevel: () -> Unit,
+    onCycleAtmosphericEffect: () -> Unit,
     onStepLanguage: (Int) -> Unit,
     modifier: Modifier = Modifier
 ) {
-    val drawerShape = RoundedCornerShape(24.dp)
     val scrollState = rememberScrollState()
     val hasSlideshow = uiState.categoryImageCount > 1
 
     Column(
         modifier = modifier
+            .padding(18.dp)
             .width(520.dp)
-            .heightIn(max = 460.dp)
-            .clip(drawerShape)
-            .background(AmbienceColors.GlassDrawer)
-            .border(
-                width = 1.dp,
-                brush = Brush.verticalGradient(
-                    listOf(Color.White.copy(alpha = 0.24f), accent.copy(alpha = 0.18f))
-                ),
-                shape = drawerShape
+            .heightIn(max = 480.dp)
+            .themeNeonGlassSurface(
+                accent = accent,
+                cornerRadius = 24.dp,
+                glowSpread = 16.dp,
+                glowAlpha = 0.30f
             )
             .onPreviewKeyEvent { event ->
                 if (event.type == KeyEventType.KeyDown) {
@@ -731,6 +782,15 @@ fun PlayerSettingsDrawer(
             onClick = onCycleDimmerLevel
         )
 
+        TvSettingRow(
+            icon = Icons.Rounded.AutoAwesome,
+            title = stringResource(R.string.setting_atmospheric_effect),
+            value = atmosphericEffectModeLabel(uiState.atmosphericEffectMode),
+            active = uiState.atmosphericEffectMode != AtmosphericEffectMode.OFF,
+            accent = accent,
+            onClick = onCycleAtmosphericEffect
+        )
+
         TvLanguageSettingRow(
             selectedLanguageTag = selectedLanguageTag,
             accent = accent,
@@ -763,16 +823,14 @@ fun PlayerSceneFilmstrip(
         listState.scrollToItem(selectedIndex)
     }
 
-    val panelShape = RoundedCornerShape(22.dp)
-
     Box(
         modifier = modifier
             .fillMaxWidth()
             .background(
                 Brush.verticalGradient(
                     0.0f to Color.Transparent,
-                    0.32f to Color(0xAA07090E),
-                    1.0f to Color(0xF007090E)
+                    0.32f to neonSurfaceBase(accent, Color(0xAA07090E), 0.12f),
+                    1.0f to neonSurfaceBase(accent, Color(0xF007090E), 0.14f)
                 )
             )
             .onPreviewKeyEvent { event ->
@@ -786,14 +844,13 @@ fun PlayerSceneFilmstrip(
         Column(
             modifier = Modifier
                 .fillMaxWidth()
-                .clip(panelShape)
-                .background(AmbienceColors.GlassBar)
-                .border(
-                    1.dp,
-                    Brush.verticalGradient(
-                        listOf(Color.White.copy(alpha = 0.24f), accent.copy(alpha = 0.16f))
-                    ),
-                    panelShape
+                .themeNeonGlassSurface(
+                    accent = accent,
+                    cornerRadius = 22.dp,
+                    baseColor = AmbienceColors.GlassBar,
+                    tintFraction = 0.13f,
+                    glowSpread = 16.dp,
+                    glowAlpha = 0.28f
                 )
                 .padding(top = 16.dp, bottom = 14.dp),
             verticalArrangement = Arrangement.spacedBy(8.dp)
@@ -945,6 +1002,171 @@ private fun FilmstripSceneCard(
 
 @OptIn(ExperimentalTvMaterial3Api::class)
 @Composable
+private fun InlineQuickVolumeControl(
+    icon: ImageVector,
+    label: String,
+    volume: Float,
+    active: Boolean,
+    accent: Color,
+    modifier: Modifier = Modifier,
+    onDecrease: () -> Unit,
+    onIncrease: () -> Unit
+) {
+    var hasFocus by remember { mutableStateOf(false) }
+    val clamped = volume.coerceIn(0f, 1f)
+    val percent = (clamped * 100f).roundToInt()
+    val animatedFill by animateFloatAsState(
+        targetValue = if (active) clamped else 0f,
+        animationSpec = tween(durationMillis = 150),
+        label = "inline_vol_fill"
+    )
+    val shape = RoundedCornerShape(13.dp)
+
+    Row(
+        modifier = modifier
+            .height(42.dp)
+            .onFocusChanged { hasFocus = it.hasFocus }
+            .drawBehind {
+                if (hasFocus) {
+                    val spread = 7.dp.toPx()
+                    val baseR = 13.dp.toPx()
+                    drawRoundRect(
+                        color = accent.copy(alpha = 0.22f),
+                        topLeft = Offset(-spread, -spread),
+                        size = Size(size.width + spread * 2f, size.height + spread * 2f),
+                        cornerRadius = CornerRadius(baseR + spread, baseR + spread)
+                    )
+                }
+            }
+            .clip(shape)
+            .background(
+                if (hasFocus) {
+                    neonSurfaceBase(accent, AmbienceColors.SurfaceVariant, 0.18f)
+                } else {
+                    neonSurfaceBase(accent, AmbienceColors.GlassChip, 0.10f)
+                }
+            )
+            .border(
+                width = if (hasFocus) 1.5.dp else 1.dp,
+                color = when {
+                    hasFocus -> neonGlowAccent(accent).copy(alpha = 0.85f)
+                    active -> accent.copy(alpha = 0.36f)
+                    else -> accent.copy(alpha = 0.18f)
+                },
+                shape = shape
+            )
+            .padding(horizontal = 12.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(8.dp)
+    ) {
+        Icon(
+            imageVector = icon,
+            contentDescription = null,
+            tint = if (active) accent else AmbienceColors.SecondaryText,
+            modifier = Modifier.size(16.dp)
+        )
+        Text(
+            text = label,
+            color = AmbienceColors.OnSurface,
+            fontSize = 12.sp,
+            fontWeight = FontWeight.SemiBold,
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis,
+            modifier = Modifier.widthIn(min = 50.dp, max = 112.dp)
+        )
+
+        OsdVolumeStepButton(
+            icon = Icons.Rounded.Remove,
+            contentDescription = stringResource(R.string.volume_decrease_desc),
+            accent = accent,
+            onClick = onDecrease
+        )
+
+        Box(
+            modifier = Modifier
+                .weight(1f)
+                .height(6.dp)
+                .clip(RoundedCornerShape(3.dp))
+                .background(Color.White.copy(alpha = 0.15f))
+        ) {
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth(animatedFill)
+                    .fillMaxHeight()
+                    .clip(RoundedCornerShape(3.dp))
+                    .background(
+                        Brush.horizontalGradient(
+                            colors = listOf(accent.copy(alpha = 0.85f), neonGlowAccent(accent))
+                        )
+                    )
+            )
+        }
+
+        OsdVolumeStepButton(
+            icon = Icons.Rounded.Add,
+            contentDescription = stringResource(R.string.volume_increase_desc),
+            accent = accent,
+            onClick = onIncrease
+        )
+
+        Text(
+            text = if (active) "$percent%" else stringResource(R.string.drawer_volume_off),
+            color = when {
+                hasFocus -> neonGlowAccent(accent)
+                active -> accent
+                else -> AmbienceColors.SecondaryText
+            },
+            fontSize = 12.sp,
+            fontWeight = FontWeight.Bold,
+            textAlign = TextAlign.End,
+            maxLines = 1,
+            softWrap = false,
+            modifier = Modifier.widthIn(min = 42.dp)
+        )
+    }
+}
+
+@OptIn(ExperimentalTvMaterial3Api::class)
+@Composable
+private fun OsdVolumeStepButton(
+    icon: ImageVector,
+    contentDescription: String,
+    accent: Color,
+    onClick: () -> Unit
+) {
+    val focusedInk = contrastingOnAccent(accent)
+    IconButton(
+        onClick = onClick,
+        modifier = Modifier.size(28.dp),
+        shape = IconButtonDefaults.shape(shape = CircleShape),
+        scale = IconButtonDefaults.scale(focusedScale = 1.12f),
+        colors = IconButtonDefaults.colors(
+            containerColor = neonSurfaceBase(accent, AmbienceColors.GlassChip, 0.14f),
+            contentColor = AmbienceColors.OnSurface,
+            focusedContainerColor = accent,
+            focusedContentColor = focusedInk
+        ),
+        border = IconButtonDefaults.border(
+            border = Border(
+                border = BorderStroke(1.dp, accent.copy(alpha = 0.35f)),
+                shape = CircleShape
+            ),
+            focusedBorder = Border(
+                border = BorderStroke(1.5.dp, Color.White.copy(alpha = 0.90f)),
+                shape = CircleShape
+            )
+        )
+    ) {
+        Icon(
+            imageVector = icon,
+            contentDescription = contentDescription,
+            modifier = Modifier.size(16.dp)
+        )
+    }
+}
+
+@OptIn(ExperimentalTvMaterial3Api::class)
+@Composable
 private fun OsdCircleIconButton(
     icon: ImageVector,
     contentDescription: String,
@@ -962,7 +1184,11 @@ private fun OsdCircleIconButton(
         shape = IconButtonDefaults.shape(shape = CircleShape),
         scale = IconButtonDefaults.scale(focusedScale = 1.10f),
         colors = IconButtonDefaults.colors(
-            containerColor = if (highlighted) accent.copy(alpha = 0.22f) else AmbienceColors.GlassChip,
+            containerColor = if (highlighted) {
+                accent.copy(alpha = 0.22f)
+            } else {
+                neonSurfaceBase(accent, AmbienceColors.GlassChip, 0.09f)
+            },
             contentColor = if (highlighted) accent else AmbienceColors.OnSurface,
             focusedContainerColor = accent,
             focusedContentColor = focusedInk
@@ -971,12 +1197,12 @@ private fun OsdCircleIconButton(
             border = Border(
                 border = BorderStroke(
                     width = 1.dp,
-                    color = if (highlighted) accent.copy(alpha = 0.65f) else AmbienceColors.GlassBorderSubtle
+                    color = if (highlighted) accent.copy(alpha = 0.65f) else accent.copy(alpha = 0.24f)
                 ),
                 shape = CircleShape
             ),
             focusedBorder = Border(
-                border = BorderStroke(2.dp, Color.White.copy(alpha = 0.85f)),
+                border = BorderStroke(2.dp, neonGlowAccent(accent).copy(alpha = 0.90f)),
                 shape = CircleShape
             )
         )
@@ -1007,7 +1233,11 @@ private fun OsdActionPill(
         shape = ButtonDefaults.shape(shape = RoundedCornerShape(12.dp)),
         scale = ButtonDefaults.scale(focusedScale = 1.06f),
         colors = ButtonDefaults.colors(
-            containerColor = if (selected) accent.copy(alpha = 0.24f) else AmbienceColors.GlassChip,
+            containerColor = if (selected) {
+                accent.copy(alpha = 0.24f)
+            } else {
+                neonSurfaceBase(accent, AmbienceColors.GlassChip, 0.09f)
+            },
             contentColor = if (selected) accent else AmbienceColors.OnSurface,
             focusedContainerColor = accent,
             focusedContentColor = focusedInk
@@ -1016,12 +1246,12 @@ private fun OsdActionPill(
             border = Border(
                 border = BorderStroke(
                     width = 1.dp,
-                    color = if (selected) accent.copy(alpha = 0.80f) else AmbienceColors.GlassBorderSubtle
+                    color = if (selected) accent.copy(alpha = 0.80f) else accent.copy(alpha = 0.24f)
                 ),
                 shape = RoundedCornerShape(12.dp)
             ),
             focusedBorder = Border(
-                border = BorderStroke(1.5.dp, Color.White.copy(alpha = 0.85f)),
+                border = BorderStroke(1.5.dp, neonGlowAccent(accent).copy(alpha = 0.90f)),
                 shape = RoundedCornerShape(12.dp)
             )
         )
@@ -1055,10 +1285,16 @@ private fun StatusChip(
         horizontalArrangement = Arrangement.spacedBy(5.dp),
         modifier = Modifier
             .clip(RoundedCornerShape(50))
-            .background(if (highlighted) accent.copy(alpha = 0.18f) else AmbienceColors.GlassChip)
+            .background(
+                if (highlighted) {
+                    accent.copy(alpha = 0.18f)
+                } else {
+                    neonSurfaceBase(accent, AmbienceColors.GlassChip, 0.09f)
+                }
+            )
             .border(
                 width = 1.dp,
-                color = if (highlighted) accent.copy(alpha = 0.55f) else AmbienceColors.GlassBorderSubtle,
+                color = if (highlighted) accent.copy(alpha = 0.55f) else accent.copy(alpha = 0.24f),
                 shape = RoundedCornerShape(50)
             )
             .padding(horizontal = 11.dp, vertical = 5.dp)
@@ -1099,7 +1335,11 @@ internal fun MixerModeButton(
         shape = ButtonDefaults.shape(shape = RoundedCornerShape(12.dp)),
         scale = ButtonDefaults.scale(focusedScale = 1.04f),
         colors = ButtonDefaults.colors(
-            containerColor = if (selected) accent.copy(alpha = 0.25f) else AmbienceColors.GlassChip,
+            containerColor = if (selected) {
+                accent.copy(alpha = 0.25f)
+            } else {
+                neonSurfaceBase(accent, AmbienceColors.GlassChip, 0.09f)
+            },
             contentColor = if (selected) accent else AmbienceColors.OnSurface,
             focusedContainerColor = accent,
             focusedContentColor = focusedInk,
@@ -1110,8 +1350,12 @@ internal fun MixerModeButton(
             border = Border(
                 border = BorderStroke(
                     width = 1.dp,
-                    color = if (selected) accent else AmbienceColors.GlassBorderSubtle
+                    color = if (selected) accent else accent.copy(alpha = 0.24f)
                 ),
+                shape = RoundedCornerShape(12.dp)
+            ),
+            focusedBorder = Border(
+                border = BorderStroke(1.5.dp, neonGlowAccent(accent).copy(alpha = 0.90f)),
                 shape = RoundedCornerShape(12.dp)
             )
         )
@@ -1152,14 +1396,22 @@ internal fun TvDrawerVolumeSlider(
     )
     val shape = RoundedCornerShape(12.dp)
 
+    val isRtl = LocalLayoutDirection.current == LayoutDirection.Rtl
+
     Column(
         modifier = Modifier
             .fillMaxWidth()
             .clip(shape)
-            .background(if (isFocused) AmbienceColors.SurfaceVariant else AmbienceColors.GlassChip)
+            .background(
+                if (isFocused) {
+                    neonSurfaceBase(accent, AmbienceColors.SurfaceVariant, 0.16f)
+                } else {
+                    neonSurfaceBase(accent, AmbienceColors.GlassChip, 0.09f)
+                }
+            )
             .border(
                 width = if (isFocused) 2.dp else 1.dp,
-                color = if (isFocused) accent else AmbienceColors.GlassBorderSubtle,
+                color = if (isFocused) neonGlowAccent(accent) else accent.copy(alpha = 0.24f),
                 shape = shape
             )
             .onFocusChanged { isFocused = it.isFocused }
@@ -1167,11 +1419,11 @@ internal fun TvDrawerVolumeSlider(
                 if (event.type == KeyEventType.KeyDown) {
                     when (event.nativeKeyEvent.keyCode) {
                         AndroidKeyEvent.KEYCODE_DPAD_LEFT -> {
-                            onStep(-0.10f)
+                            onStep(if (isRtl) 0.10f else -0.10f)
                             true
                         }
                         AndroidKeyEvent.KEYCODE_DPAD_RIGHT -> {
-                            onStep(0.10f)
+                            onStep(if (isRtl) -0.10f else 0.10f)
                             true
                         }
                         else -> false
@@ -1216,7 +1468,7 @@ internal fun TvDrawerVolumeSlider(
                 } else {
                     stringResource(R.string.drawer_volume_off)
                 },
-                color = if (isFocused) accent else AmbienceColors.SecondaryText,
+                color = if (isFocused) neonGlowAccent(accent) else AmbienceColors.SecondaryText,
                 fontSize = 13.sp,
                 fontWeight = FontWeight.SemiBold
             )
@@ -1234,7 +1486,11 @@ internal fun TvDrawerVolumeSlider(
                     .fillMaxWidth(animatedFill)
                     .fillMaxHeight()
                     .clip(RoundedCornerShape(4.dp))
-                    .background(if (isFocused) accent else accent.copy(alpha = 0.85f))
+                    .background(
+                        Brush.horizontalGradient(
+                            colors = listOf(accent.copy(alpha = 0.85f), neonGlowAccent(accent))
+                        )
+                    )
             )
         }
     }
@@ -1256,7 +1512,11 @@ private fun TrackSelectRow(
         shape = ButtonDefaults.shape(shape = RoundedCornerShape(12.dp)),
         scale = ButtonDefaults.scale(focusedScale = 1.03f),
         colors = ButtonDefaults.colors(
-            containerColor = if (selected) accent.copy(alpha = 0.22f) else AmbienceColors.GlassChip,
+            containerColor = if (selected) {
+                accent.copy(alpha = 0.22f)
+            } else {
+                neonSurfaceBase(accent, AmbienceColors.GlassChip, 0.09f)
+            },
             contentColor = if (selected) AmbienceColors.OnSurface else AmbienceColors.SecondaryText,
             focusedContainerColor = accent,
             focusedContentColor = focusedInk
@@ -1265,8 +1525,12 @@ private fun TrackSelectRow(
             border = Border(
                 border = BorderStroke(
                     width = 1.dp,
-                    color = if (selected) accent.copy(alpha = 0.8f) else AmbienceColors.GlassBorderSubtle
+                    color = if (selected) accent.copy(alpha = 0.80f) else accent.copy(alpha = 0.24f)
                 ),
+                shape = RoundedCornerShape(12.dp)
+            ),
+            focusedBorder = Border(
+                border = BorderStroke(1.5.dp, neonGlowAccent(accent).copy(alpha = 0.90f)),
                 shape = RoundedCornerShape(12.dp)
             )
         )
@@ -1328,7 +1592,11 @@ internal fun TvSettingRow(
         shape = ButtonDefaults.shape(shape = RoundedCornerShape(14.dp)),
         scale = ButtonDefaults.scale(focusedScale = 1.03f),
         colors = ButtonDefaults.colors(
-            containerColor = if (active) accent.copy(alpha = 0.16f) else AmbienceColors.GlassChip,
+            containerColor = if (active) {
+                accent.copy(alpha = 0.16f)
+            } else {
+                neonSurfaceBase(accent, AmbienceColors.GlassChip, 0.09f)
+            },
             contentColor = AmbienceColors.OnSurface,
             focusedContainerColor = accent,
             focusedContentColor = focusedInk
@@ -1337,8 +1605,12 @@ internal fun TvSettingRow(
             border = Border(
                 border = BorderStroke(
                     width = 1.dp,
-                    color = if (active) accent.copy(alpha = 0.55f) else AmbienceColors.GlassBorderSubtle
+                    color = if (active) accent.copy(alpha = 0.55f) else accent.copy(alpha = 0.24f)
                 ),
+                shape = RoundedCornerShape(14.dp)
+            ),
+            focusedBorder = Border(
+                border = BorderStroke(1.5.dp, neonGlowAccent(accent).copy(alpha = 0.90f)),
                 shape = RoundedCornerShape(14.dp)
             )
         )
@@ -1424,7 +1696,11 @@ internal fun TvLanguageSettingRow(
         shape = ButtonDefaults.shape(shape = RoundedCornerShape(14.dp)),
         scale = ButtonDefaults.scale(focusedScale = 1.03f),
         colors = ButtonDefaults.colors(
-            containerColor = if (selectedLang != AppLanguage.SYSTEM) accent.copy(alpha = 0.16f) else AmbienceColors.GlassChip,
+            containerColor = if (selectedLang != AppLanguage.SYSTEM) {
+                accent.copy(alpha = 0.16f)
+            } else {
+                neonSurfaceBase(accent, AmbienceColors.GlassChip, 0.09f)
+            },
             contentColor = AmbienceColors.OnSurface,
             focusedContainerColor = accent,
             focusedContentColor = focusedInk
@@ -1433,8 +1709,12 @@ internal fun TvLanguageSettingRow(
             border = Border(
                 border = BorderStroke(
                     width = 1.dp,
-                    color = if (selectedLang != AppLanguage.SYSTEM) accent.copy(alpha = 0.55f) else AmbienceColors.GlassBorderSubtle
+                    color = if (selectedLang != AppLanguage.SYSTEM) accent.copy(alpha = 0.55f) else accent.copy(alpha = 0.24f)
                 ),
+                shape = RoundedCornerShape(14.dp)
+            ),
+            focusedBorder = Border(
+                border = BorderStroke(1.5.dp, neonGlowAccent(accent).copy(alpha = 0.90f)),
                 shape = RoundedCornerShape(14.dp)
             )
         )
@@ -1499,4 +1779,18 @@ private fun audioModeShortLabel(mode: AudioMode): String = when (mode) {
     AudioMode.AMBIENCE_ONLY -> stringResource(R.string.audio_mode_ambience)
     AudioMode.MUSIC_ONLY -> stringResource(R.string.audio_mode_music)
     AudioMode.BOTH -> stringResource(R.string.audio_mode_both)
+}
+
+@Composable
+internal fun atmosphericEffectModeLabel(mode: AtmosphericEffectMode): String = when (mode) {
+    AtmosphericEffectMode.AUTO -> stringResource(R.string.effect_mode_auto)
+    AtmosphericEffectMode.OFF -> stringResource(R.string.effect_mode_off)
+    AtmosphericEffectMode.SNOW -> stringResource(R.string.effect_mode_snow)
+    AtmosphericEffectMode.EMBERS -> stringResource(R.string.effect_mode_embers)
+    AtmosphericEffectMode.RAIN -> stringResource(R.string.effect_mode_rain)
+    AtmosphericEffectMode.PETALS -> stringResource(R.string.effect_mode_petals)
+    AtmosphericEffectMode.SUNLIGHT_MIST -> stringResource(R.string.effect_mode_sunlight)
+    AtmosphericEffectMode.DUST_WIND -> stringResource(R.string.effect_mode_dust)
+    AtmosphericEffectMode.FIREFLIES -> stringResource(R.string.effect_mode_fireflies)
+    AtmosphericEffectMode.STARLIGHT -> stringResource(R.string.effect_mode_starlight)
 }

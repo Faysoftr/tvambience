@@ -4,10 +4,12 @@ import com.faysoft.tvambience.data.model.AudioMode
 import com.faysoft.tvambience.data.model.MusicTrack
 import com.faysoft.tvambience.data.model.SceneItem
 import com.faysoft.tvambience.data.preferences.ClockStyle
+import com.faysoft.tvambience.ui.player.AtmosphericEffectMode
 
 data class PlayerUiState(
     val currentScene: SceneItem? = null,
     val currentCategoryTitle: String = "",
+    val currentCategoryIconKey: String = "",
     val currentCategoryScenes: List<SceneItem> = emptyList(),
     val nextPreloadImageUri: String? = null,
     val isPlaying: Boolean = true,
@@ -21,6 +23,7 @@ data class PlayerUiState(
     val showClock: Boolean = false,
     val clockStyle: ClockStyle = ClockStyle.CORNER_MINIMAL,
     val dimmerLevel: Float = 0f,
+    val atmosphericEffectMode: AtmosphericEffectMode = AtmosphericEffectMode.AUTO,
     val sceneToastText: String? = null,
     val slideshowPlaying: Boolean = false,
     val slideshowIntervalSeconds: Int = 15,

@@ -2,6 +2,7 @@ package com.faysoft.tvambience.ui.theme
 
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.lerp
 import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
@@ -149,3 +150,11 @@ fun parseHexColor(hex: String, fallback: Color = AmbienceColors.WarmAmber): Colo
         else -> fallback
     }
 }
+
+fun neonSurfaceBase(
+    accent: Color,
+    base: Color = AmbienceColors.GlassDrawer,
+    tintFraction: Float = 0.12f
+): Color = lerp(base, accent.copy(alpha = base.alpha), tintFraction.coerceIn(0f, 0.35f))
+
+fun neonGlowAccent(accent: Color): Color = lerp(accent, Color.White, 0.24f)

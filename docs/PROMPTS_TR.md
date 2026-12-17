@@ -1,6 +1,6 @@
-# TV Ambience — Sinematik Görsel, Video ve Ses Üretim Rehberi
+# OmniAtmos — Sinematik Görsel, Video ve Ses Üretim Rehberi
 
-Bu rehber, **TV Ambience** uygulamasına kendi 4K görsellerini, kesintisiz döngü videolarını (Veo / Kling / Runway / Luma) ve telifsiz ortam/müzik seslerini (Suno / ElevenLabs) eklemen için hazırlanmıştır.
+Bu rehber, **OmniAtmos** uygulamasına kendi 4K görsellerini, kesintisiz döngü videolarını (Veo / Kling / Runway / Luma) ve telifsiz ortam/müzik seslerini (Suno / ElevenLabs) eklemen için hazırlanmıştır.
 
 > **Altın Kural (Görseller İçin):** Tüm promptların sonunda `16:9 widescreen, ultra-detailed, no text, no watermark` ifadesini koru; böylece TV ekranında kenar boşluğu ve yazı olmadan tam ekran sinematik görüntü elde edersin.
 

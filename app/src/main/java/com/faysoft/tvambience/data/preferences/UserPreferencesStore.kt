@@ -3,6 +3,7 @@ package com.faysoft.tvambience.data.preferences
 import android.content.Context
 import com.faysoft.tvambience.data.model.AudioMode
 import com.faysoft.tvambience.player.AudioMixCalculator
+import com.faysoft.tvambience.ui.player.AtmosphericEffectMode
 import kotlin.math.abs
 
 enum class ClockStyle {
@@ -22,7 +23,9 @@ data class UserPreferencesState(
     val preferredAmbienceVolume: Float = 0.70f,
     val preferredMusicVolume: Float = 0.55f,
     val hasCustomAudioPrefs: Boolean = false,
-    val languageTag: String = ""
+    val languageTag: String = "",
+    val donationCount: Int = 0,
+    val atmosphericEffectMode: AtmosphericEffectMode = AtmosphericEffectMode.AUTO
 )
 
 object PreferenceListHelper {
@@ -182,6 +185,11 @@ class SharedPreferencesUserStore(context: Context) : UserPreferencesStore {
         val preferredMusicVolume = prefs.getFloat(KEY_PREFERRED_MUSIC_VOLUME, 0.55f).coerceIn(0f, 1f)
         val hasCustomAudioPrefs = prefs.getBoolean(KEY_HAS_CUSTOM_AUDIO_PREFS, false)
         val languageTag = prefs.getString(KEY_LANGUAGE_TAG, "").orEmpty()
+        val donationCount = prefs.getInt(KEY_DONATION_COUNT, 0).coerceAtLeast(0)
+        val effectModeName = prefs.getString(KEY_ATMOSPHERIC_EFFECT, AtmosphericEffectMode.AUTO.name)
+        val atmosphericEffectMode = runCatching {
+            AtmosphericEffectMode.valueOf(effectModeName ?: AtmosphericEffectMode.AUTO.name)
+        }.getOrDefault(AtmosphericEffectMode.AUTO)
 
         return UserPreferencesState(
             favoriteSceneIds = PreferenceListHelper.decodeIds(prefs.getString(KEY_FAVORITES, "")),
@@ -194,7 +202,9 @@ class SharedPreferencesUserStore(context: Context) : UserPreferencesStore {
             preferredAmbienceVolume = preferredAmbienceVolume,
             preferredMusicVolume = preferredMusicVolume,
             hasCustomAudioPrefs = hasCustomAudioPrefs,
-            languageTag = languageTag
+            languageTag = languageTag,
+            donationCount = donationCount,
+            atmosphericEffectMode = atmosphericEffectMode
         )
     }
 
@@ -211,6 +221,8 @@ class SharedPreferencesUserStore(context: Context) : UserPreferencesStore {
             .putFloat(KEY_PREFERRED_MUSIC_VOLUME, state.preferredMusicVolume.coerceIn(0f, 1f))
             .putBoolean(KEY_HAS_CUSTOM_AUDIO_PREFS, state.hasCustomAudioPrefs)
             .putString(KEY_LANGUAGE_TAG, state.languageTag)
+            .putInt(KEY_DONATION_COUNT, state.donationCount.coerceAtLeast(0))
+            .putString(KEY_ATMOSPHERIC_EFFECT, state.atmosphericEffectMode.name)
             .apply()
     }
 
@@ -227,6 +239,8 @@ class SharedPreferencesUserStore(context: Context) : UserPreferencesStore {
         const val KEY_PREFERRED_MUSIC_VOLUME = "preferred_music_volume"
         const val KEY_HAS_CUSTOM_AUDIO_PREFS = "has_custom_audio_prefs"
         const val KEY_LANGUAGE_TAG = "language_tag"
+        const val KEY_DONATION_COUNT = "donation_count"
+        const val KEY_ATMOSPHERIC_EFFECT = "atmospheric_effect_mode"
         val VALID_INTERVALS = setOf(10, 15, 30, 60)
     }
 }

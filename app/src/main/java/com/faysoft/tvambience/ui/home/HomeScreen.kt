@@ -58,6 +58,7 @@ import androidx.compose.material.icons.rounded.GraphicEq
 import androidx.compose.material.icons.rounded.History
 import androidx.compose.material.icons.rounded.Landscape
 import androidx.compose.material.icons.rounded.LocalBar
+import androidx.compose.material.icons.rounded.Menu
 import androidx.compose.material.icons.rounded.MusicNote
 import androidx.compose.material.icons.rounded.Park
 import androidx.compose.material.icons.rounded.Pets
@@ -65,6 +66,7 @@ import androidx.compose.material.icons.rounded.PlayArrow
 import androidx.compose.material.icons.rounded.Public
 import androidx.compose.material.icons.rounded.Settings
 import androidx.compose.material.icons.rounded.Videocam
+import androidx.compose.material.icons.rounded.VolunteerActivism
 import androidx.compose.material.icons.rounded.Waves
 import androidx.compose.material.icons.rounded.Whatshot
 import androidx.compose.runtime.Composable
@@ -104,9 +106,13 @@ import androidx.tv.material3.CardDefaults
 import androidx.tv.material3.ExperimentalTvMaterial3Api
 import androidx.tv.material3.Glow
 import androidx.tv.material3.Icon
+import androidx.tv.material3.IconButton
+import androidx.tv.material3.IconButtonDefaults
 import androidx.tv.material3.Text
 import coil.compose.AsyncImage
 import com.faysoft.tvambience.R
+import com.faysoft.tvambience.billing.DonationTier
+import com.faysoft.tvambience.billing.DonationUiState
 import com.faysoft.tvambience.data.model.AmbienceCatalog
 import com.faysoft.tvambience.data.model.AmbienceCategory
 import com.faysoft.tvambience.data.model.AudioMode
@@ -117,8 +123,10 @@ import com.faysoft.tvambience.ui.components.LiveHeaderClock
 import com.faysoft.tvambience.ui.components.TvBrandMark
 import com.faysoft.tvambience.ui.components.TvPivotBringIntoViewSpec
 import com.faysoft.tvambience.ui.components.requestFocusSafely
+import com.faysoft.tvambience.ui.components.themeNeonEdgeDrawer
 import com.faysoft.tvambience.ui.theme.AmbienceColors
 import com.faysoft.tvambience.ui.theme.contrastingOnAccent
+import com.faysoft.tvambience.ui.theme.neonSurfaceBase
 import com.faysoft.tvambience.ui.theme.parseHexColor
 
 @OptIn(ExperimentalTvMaterial3Api::class, ExperimentalFoundationApi::class)
@@ -129,10 +137,14 @@ fun HomeScreen(
     selectedMood: HomeMood,
     lastSelection: HomeSelectionState,
     sleepTimerMinutes: Int?,
+    donationUiState: DonationUiState,
     onMoodSelected: (HomeMood) -> Unit,
     onSceneSelected: (SceneItem, String) -> Unit,
     onStartCategorySlideshow: (String) -> Unit,
     onSurpriseMe: () -> Unit,
+    onPrepareDonations: () -> Unit,
+    onDonateTier: (DonationTier) -> Unit,
+    onDismissDonateModal: () -> Unit,
     onSelectDefaultAudioMode: (AudioMode) -> Unit,
     onAdjustDefaultAmbienceVolume: (Float) -> Unit,
     onAdjustDefaultMusicVolume: (Float) -> Unit,
@@ -140,6 +152,7 @@ fun HomeScreen(
     onCycleSleepTimer: () -> Unit,
     onCycleClockMode: () -> Unit,
     onCycleDimmerLevel: () -> Unit,
+    onCycleAtmosphericEffect: () -> Unit,
     onStepLanguage: (Int) -> Unit
 ) {
     val favoritesTitle = stringResource(R.string.shelf_favorites)
@@ -182,6 +195,7 @@ fun HomeScreen(
 
     var isDrawerOpen by remember { mutableStateOf(false) }
     var isSettingsOpen by remember { mutableStateOf(false) }
+    var isDonateOpen by remember { mutableStateOf(false) }
     var localSelection by remember(lastSelection) { mutableStateOf(lastSelection) }
     var pendingFocusRequestId by remember { mutableLongStateOf(1L) }
     var handledFocusRequestId by remember { mutableLongStateOf(0L) }
@@ -207,6 +221,7 @@ fun HomeScreen(
             isSlideshowCard = focusedIsSlideshowCard
         )
         isSettingsOpen = false
+        isDonateOpen = false
         isDrawerOpen = true
     }
 
@@ -217,11 +232,37 @@ fun HomeScreen(
 
     fun openSettingsFromDrawer() {
         isDrawerOpen = false
+        isDonateOpen = false
         isSettingsOpen = true
     }
 
     fun closeSettingsAndRestoreFocus() {
         isSettingsOpen = false
+        pendingFocusRequestId++
+    }
+
+    fun openDonateFromDrawer() {
+        isDrawerOpen = false
+        isSettingsOpen = false
+        isDonateOpen = true
+        onPrepareDonations()
+    }
+
+    fun openDonateFromTopBar() {
+        localSelection = HomeSelectionState(
+            categoryId = focusedCategory?.id,
+            sceneId = focusedScene?.id,
+            isSlideshowCard = focusedIsSlideshowCard
+        )
+        isDrawerOpen = false
+        isSettingsOpen = false
+        isDonateOpen = true
+        onPrepareDonations()
+    }
+
+    fun closeDonateAndRestoreFocus() {
+        isDonateOpen = false
+        onDismissDonateModal()
         pendingFocusRequestId++
     }
 
@@ -238,16 +279,34 @@ fun HomeScreen(
         pendingFocusRequestId++
     }
 
-    BackHandler(enabled = isDrawerOpen || isSettingsOpen) {
-        if (isSettingsOpen) {
-            closeSettingsAndRestoreFocus()
-        } else {
-            closeDrawerAndRestoreFocus()
+    BackHandler(enabled = isDrawerOpen || isSettingsOpen || isDonateOpen) {
+        when {
+            isDonateOpen -> closeDonateAndRestoreFocus()
+            isSettingsOpen -> closeSettingsAndRestoreFocus()
+            else -> closeDrawerAndRestoreFocus()
         }
     }
 
-    LaunchedEffect(pendingFocusRequestId, displayedCatalog, isDrawerOpen, isSettingsOpen) {
-        if (!isDrawerOpen && !isSettingsOpen && pendingFocusRequestId != handledFocusRequestId) {
+    // Keep Hero editorial data synchronized when remote catalog loads or language changes
+    LaunchedEffect(displayedCatalog) {
+        val matchedCat = focusedCategory?.id?.let { id ->
+            displayedCatalog.categories.firstOrNull { it.id == id }
+        }
+        val matchedScene = matchedCat?.let { cat ->
+            focusedScene?.id?.let { sid -> cat.scenes.firstOrNull { it.id == sid } }
+        }
+        if (matchedCat != null && matchedScene != null) {
+            focusedCategory = matchedCat
+            focusedScene = matchedScene
+        } else {
+            focusedCategory = displayedCatalog.categories.getOrNull(focusTarget.categoryIndex)
+            focusedScene = focusTarget.scene
+            focusedIsSlideshowCard = focusTarget.isSlideshowCard
+        }
+    }
+
+    LaunchedEffect(pendingFocusRequestId, displayedCatalog, isDrawerOpen, isSettingsOpen, isDonateOpen) {
+        if (!isDrawerOpen && !isSettingsOpen && !isDonateOpen && pendingFocusRequestId != handledFocusRequestId) {
             val targetCategoryId = localSelection.categoryId
             if (targetCategoryId != null &&
                 selectedMood != HomeMood.ALL &&
@@ -303,11 +362,13 @@ fun HomeScreen(
             HomeTopBar(
                 accent = animatedAccent,
                 selectedMood = selectedMood,
+                isSupporter = donationUiState.isSupporter,
                 onMoodSelected = { mood ->
                     localSelection = HomeSelectionState()
                     onMoodSelected(mood)
                 },
                 onOpenCategoryDrawer = ::openDrawer,
+                onOpenDonate = ::openDonateFromTopBar,
                 onSurpriseMe = onSurpriseMe
             )
 
@@ -360,9 +421,9 @@ fun HomeScreen(
             }
         }
 
-        // 3. Dim Scrim & Overlays: Left Menu Drawer + Centered Settings Modal
+        // 3. Dim Scrim & Overlays: Left Menu Drawer + Centered Settings / Donate Modals
         AnimatedVisibility(
-            visible = isDrawerOpen || isSettingsOpen,
+            visible = isDrawerOpen || isSettingsOpen || isDonateOpen,
             enter = fadeIn(tween(200)),
             exit = fadeOut(tween(180))
         ) {
@@ -384,6 +445,7 @@ fun HomeScreen(
                 activeCategoryId = focusedCategory?.id,
                 accent = animatedAccent,
                 onOpenSettings = ::openSettingsFromDrawer,
+                onOpenDonate = ::openDonateFromDrawer,
                 onSelectCategory = ::selectDrawerCategory,
                 onDismiss = ::closeDrawerAndRestoreFocus
             )
@@ -406,7 +468,21 @@ fun HomeScreen(
                 onCycleSleepTimer = onCycleSleepTimer,
                 onCycleClockMode = onCycleClockMode,
                 onCycleDimmerLevel = onCycleDimmerLevel,
+                onCycleAtmosphericEffect = onCycleAtmosphericEffect,
                 onStepLanguage = onStepLanguage
+            )
+        }
+
+        AnimatedVisibility(
+            visible = isDonateOpen,
+            enter = fadeIn(tween(220)) + scaleIn(tween(240), initialScale = 0.94f),
+            exit = fadeOut(tween(180)) + scaleOut(tween(180), targetScale = 0.96f),
+            modifier = Modifier.align(Alignment.Center)
+        ) {
+            HomeDonateModal(
+                donationUiState = donationUiState,
+                accent = animatedAccent,
+                onSelectTier = onDonateTier
             )
         }
     }
@@ -499,79 +575,148 @@ private fun FullBleedHeroBackdrop(
     }
 }
 
-@OptIn(ExperimentalTvMaterial3Api::class)
+@OptIn(ExperimentalTvMaterial3Api::class, ExperimentalFoundationApi::class)
 @Composable
 private fun HomeTopBar(
     accent: Color,
     selectedMood: HomeMood,
+    isSupporter: Boolean,
     onMoodSelected: (HomeMood) -> Unit,
     onOpenCategoryDrawer: () -> Unit,
+    onOpenDonate: () -> Unit,
     onSurpriseMe: () -> Unit
 ) {
+    val isRtl = LocalLayoutDirection.current == LayoutDirection.Rtl
+    val openDrawerKey = if (isRtl) {
+        AndroidKeyEvent.KEYCODE_DPAD_RIGHT
+    } else {
+        AndroidKeyEvent.KEYCODE_DPAD_LEFT
+    }
+    val focusedInk = contrastingOnAccent(accent)
+    val moodPivotSpec = remember { TvPivotBringIntoViewSpec(parentFraction = 0.08f) }
+
     Row(
         modifier = Modifier
             .fillMaxWidth()
             .padding(start = 44.dp, end = 44.dp, top = 18.dp, bottom = 6.dp),
         verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.SpaceBetween
+        horizontalArrangement = Arrangement.spacedBy(12.dp)
     ) {
-        // Brand Identity
+        // Discoverable Menu Button + Brand Identity
         Row(
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(10.dp)
         ) {
+            IconButton(
+                onClick = onOpenCategoryDrawer,
+                modifier = Modifier
+                    .size(34.dp)
+                    .onPreviewKeyEvent { event ->
+                        if (event.type == KeyEventType.KeyDown &&
+                            event.nativeKeyEvent.keyCode == openDrawerKey
+                        ) {
+                            onOpenCategoryDrawer()
+                            true
+                        } else {
+                            false
+                        }
+                    },
+                shape = IconButtonDefaults.shape(shape = CircleShape),
+                scale = IconButtonDefaults.scale(focusedScale = 1.08f),
+                colors = IconButtonDefaults.colors(
+                    containerColor = neonSurfaceBase(accent, Color(0x99111622), 0.14f),
+                    contentColor = AmbienceColors.OnSurface,
+                    focusedContainerColor = accent,
+                    focusedContentColor = focusedInk
+                ),
+                border = IconButtonDefaults.border(
+                    border = Border(
+                        border = BorderStroke(1.dp, accent.copy(alpha = 0.28f)),
+                        shape = CircleShape
+                    ),
+                    focusedBorder = Border(
+                        border = BorderStroke(1.5.dp, Color.White.copy(alpha = 0.85f)),
+                        shape = CircleShape
+                    )
+                )
+            ) {
+                Icon(
+                    imageVector = Icons.Rounded.Menu,
+                    contentDescription = stringResource(R.string.home_open_menu),
+                    modifier = Modifier.size(18.dp)
+                )
+            }
+
             TvBrandMark(accent = accent)
             Text(
-                text = stringResource(R.string.app_name).uppercase(),
+                text = stringResource(R.string.app_name),
                 color = AmbienceColors.OnSurface,
-                fontSize = 13.sp,
+                fontSize = 15.sp,
                 fontWeight = FontWeight.Bold,
-                letterSpacing = 2.2.sp,
+                letterSpacing = 0.8.sp,
                 maxLines = 1
             )
         }
 
-        // Mood Quick-Filter Pills
-        Row(
-            horizontalArrangement = Arrangement.spacedBy(6.dp),
-            verticalAlignment = Alignment.CenterVertically
-        ) {
-            HomeMood.entries.forEachIndexed { index, mood ->
-                val isRtl = LocalLayoutDirection.current == LayoutDirection.Rtl
-                val openDrawerKey = if (isRtl) {
-                    AndroidKeyEvent.KEYCODE_DPAD_RIGHT
-                } else {
-                    AndroidKeyEvent.KEYCODE_DPAD_LEFT
+        // Scrollable Mood Quick-Filter Pills (prevents clipping in long translations)
+        CompositionLocalProvider(LocalBringIntoViewSpec provides moodPivotSpec) {
+            LazyRow(
+                modifier = Modifier.weight(1f),
+                contentPadding = PaddingValues(horizontal = 8.dp),
+                horizontalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterHorizontally),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                itemsIndexed(
+                    items = HomeMood.entries,
+                    key = { _, mood -> mood.name }
+                ) { _, mood ->
+                    MoodFilterPill(
+                        label = moodLabel(mood),
+                        selected = mood == selectedMood,
+                        accent = accent,
+                        onClick = { onMoodSelected(mood) }
+                    )
                 }
-                MoodFilterPill(
-                    label = moodLabel(mood),
-                    selected = mood == selectedMood,
-                    accent = accent,
-                    modifier = if (index == 0) {
-                        Modifier.onPreviewKeyEvent { event ->
-                            if (event.type == KeyEventType.KeyDown &&
-                                event.nativeKeyEvent.keyCode == openDrawerKey
-                            ) {
-                                onOpenCategoryDrawer()
-                                true
-                            } else {
-                                false
-                            }
-                        }
-                    } else {
-                        Modifier
-                    },
-                    onClick = { onMoodSelected(mood) }
-                )
             }
         }
 
-        // Right Utilities: Surprise Ambience + Live Clock
+        // Right Utilities: Donate + Surprise Ambience + Live Clock
         Row(
-            horizontalArrangement = Arrangement.spacedBy(10.dp),
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
             verticalAlignment = Alignment.CenterVertically
         ) {
-            val focusedInk = contrastingOnAccent(accent)
+            IconButton(
+                onClick = onOpenDonate,
+                modifier = Modifier.size(34.dp),
+                shape = IconButtonDefaults.shape(shape = CircleShape),
+                scale = IconButtonDefaults.scale(focusedScale = 1.08f),
+                colors = IconButtonDefaults.colors(
+                    containerColor = if (isSupporter) accent.copy(alpha = 0.24f) else Color(0x88111622),
+                    contentColor = accent,
+                    focusedContainerColor = accent,
+                    focusedContentColor = focusedInk
+                ),
+                border = IconButtonDefaults.border(
+                    border = Border(
+                        border = BorderStroke(
+                            width = 1.dp,
+                            color = if (isSupporter) accent.copy(alpha = 0.70f) else accent.copy(alpha = 0.45f)
+                        ),
+                        shape = CircleShape
+                    ),
+                    focusedBorder = Border(
+                        border = BorderStroke(1.5.dp, Color.White.copy(alpha = 0.85f)),
+                        shape = CircleShape
+                    )
+                )
+            ) {
+                Icon(
+                    imageVector = Icons.Rounded.VolunteerActivism,
+                    contentDescription = stringResource(R.string.home_drawer_donate),
+                    modifier = Modifier.size(17.dp)
+                )
+            }
+
             Button(
                 onClick = onSurpriseMe,
                 contentPadding = PaddingValues(horizontal = 12.dp, vertical = 6.dp),
@@ -1357,6 +1502,7 @@ private fun HomeCategoryDrawer(
     activeCategoryId: String?,
     accent: Color,
     onOpenSettings: () -> Unit,
+    onOpenDonate: () -> Unit,
     onSelectCategory: (String) -> Unit,
     onDismiss: () -> Unit
 ) {
@@ -1383,10 +1529,15 @@ private fun HomeCategoryDrawer(
 
     Column(
         modifier = Modifier
+            .padding(end = 20.dp)
             .width(304.dp)
             .fillMaxHeight()
-            .background(AmbienceColors.GlassDrawer)
-            .border(BorderStroke(1.dp, AmbienceColors.GlassBorder))
+            .themeNeonEdgeDrawer(
+                accent = accent,
+                cornerRadius = 24.dp,
+                glowSpread = 18.dp,
+                glowAlpha = 0.28f
+            )
             .onPreviewKeyEvent { event ->
                 if (event.type == KeyEventType.KeyDown) {
                     when (event.nativeKeyEvent.keyCode) {
@@ -1404,7 +1555,7 @@ private fun HomeCategoryDrawer(
                 }
             }
             .padding(horizontal = 18.dp, vertical = 22.dp),
-        verticalArrangement = Arrangement.spacedBy(12.dp)
+        verticalArrangement = Arrangement.spacedBy(10.dp)
     ) {
         // Drawer Header
         Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
@@ -1490,6 +1641,59 @@ private fun HomeCategoryDrawer(
                     )
                     Text(
                         text = stringResource(R.string.home_drawer_settings_subtitle),
+                        fontSize = 11.sp,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis,
+                        modifier = Modifier.graphicsLayer { alpha = 0.78f }
+                    )
+                }
+            }
+        }
+
+        // Support / Donate Action
+        Button(
+            onClick = onOpenDonate,
+            modifier = Modifier.fillMaxWidth(),
+            contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
+            shape = ButtonDefaults.shape(shape = RoundedCornerShape(12.dp)),
+            scale = ButtonDefaults.scale(focusedScale = 1.03f),
+            colors = ButtonDefaults.colors(
+                containerColor = Color(0x881B2334),
+                contentColor = AmbienceColors.OnSurface,
+                focusedContainerColor = accent,
+                focusedContentColor = settingsFocusedInk
+            ),
+            border = ButtonDefaults.border(
+                border = Border(
+                    border = BorderStroke(1.dp, accent.copy(alpha = 0.42f)),
+                    shape = RoundedCornerShape(12.dp)
+                ),
+                focusedBorder = Border(
+                    border = BorderStroke(2.dp, Color.White.copy(alpha = 0.85f)),
+                    shape = RoundedCornerShape(12.dp)
+                )
+            )
+        ) {
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(10.dp),
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                Icon(
+                    imageVector = Icons.Rounded.VolunteerActivism,
+                    contentDescription = null,
+                    modifier = Modifier.size(19.dp)
+                )
+                Column(modifier = Modifier.weight(1f)) {
+                    Text(
+                        text = stringResource(R.string.home_drawer_donate),
+                        fontSize = 14.sp,
+                        fontWeight = FontWeight.Bold,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                    Text(
+                        text = stringResource(R.string.home_drawer_donate_subtitle),
                         fontSize = 11.sp,
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis,

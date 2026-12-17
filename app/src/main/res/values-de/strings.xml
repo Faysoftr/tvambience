@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">TV Ambience</string>
+    <string name="app_name">OmniAtmos</string>
     <string name="brand_tagline">4K-Ambiente &amp; Klangerlebnis</string>
     <string name="home_play_hint">Zum Abspielen OK drücken</string>
     <string name="home_browse_hint">Themen mit den Richtungstasten entdecken</string>
@@ -30,6 +30,42 @@
     <string name="home_settings_subtitle">Standardeinstellungen für alle Szenen und Diashows</string>
     <string name="home_settings_display_section">Diashow &amp; Anzeige</string>
     <string name="modal_back_close_hint">Schließen: Zurück</string>
+
+    <string name="home_open_menu">Menü öffnen</string>
+    <string name="home_drawer_donate">OmniAtmos unterstützen</string>
+    <string name="home_drawer_donate_subtitle">Hilf uns, neue 4K-Szenen zu erstellen</string>
+    <string name="donate_modal_title">OmniAtmos unterstützen</string>
+    <string name="donate_modal_subtitle">Dein freiwilliger Beitrag finanziert neue 4K-Szenen, Loops &amp; Musik</string>
+    <string name="donate_popular_badge">Beliebt</string>
+    <string name="donate_tier_small_title">Warmer Kaffee</string>
+    <string name="donate_tier_small_desc">Eine kleine Geste für unser Ambiente-Studio</string>
+    <string name="donate_tier_medium_title">Herzliche Hilfe</string>
+    <string name="donate_tier_medium_desc">Fördert neue 4K-Szenen und ruhige Instrumentalmusik</string>
+    <string name="donate_tier_large_title">Gemütlicher Förderer</string>
+    <string name="donate_tier_large_desc">Große Hilfe für neue Themen, Videoloops und Server</string>
+    <string name="donate_footer_note">Freiwillige Einmalzahlung über Google Play • Kein Abo</string>
+    <string name="donate_supporter_badge">Unterstützer</string>
+    <string name="donate_status_connecting">Verbindung zum Google Play Store...</string>
+    <string name="donate_status_thank_you">Vielen Dank für deine großzügige Unterstützung!</string>
+    <string name="donate_status_pending">Zahlung ausstehend. Vielen Dank für deine Hilfe!</string>
+    <string name="donate_status_cancelled">Beitrag abgebrochen.</string>
+    <string name="donate_status_unavailable">Google Play-Abrechnung ist derzeit nicht verfügbar.</string>
+    <string name="donate_status_error">Kauf fehlgeschlagen. Bitte später erneut versuchen.</string>
+
+    <string name="setting_atmospheric_effect">Atmosphäre-Effekt</string>
+    <string name="player_effect_toggle">Atmosphäre-Effekt umschalten</string>
+    <string name="player_effect_on_toast">Atmosphäre-Effekt Ein</string>
+    <string name="player_effect_off_toast">Atmosphäre-Effekt Aus</string>
+    <string name="effect_mode_auto">Automatik</string>
+    <string name="effect_mode_off">Aus</string>
+    <string name="effect_mode_snow">Schneefall</string>
+    <string name="effect_mode_embers">Glut</string>
+    <string name="effect_mode_rain">Regen</string>
+    <string name="effect_mode_petals">Blütenblätter</string>
+    <string name="effect_mode_sunlight">Sonnenlicht</string>
+    <string name="effect_mode_dust">Savannenstaub</string>
+    <string name="effect_mode_fireflies">Glühwürmchen</string>
+    <string name="effect_mode_starlight">Sternenlicht</string>
 
     <string name="badge_video">VIDEO</string>
     <string name="badge_image">BILD</string>
@@ -77,6 +113,8 @@
     <string name="drawer_volume_percent_fmt">◀ %d%% ▶</string>
     <string name="drawer_tracks_section">Musiktitel</string>
     <string name="drawer_volume_off">Aus</string>
+    <string name="volume_decrease_desc">Lautstärke verringern</string>
+    <string name="volume_increase_desc">Lautstärke erhöhen</string>
 
     <string name="drawer_settings_title">Ambiente-Einstellungen</string>
     <string name="setting_slideshow_interval">Diashow-Dauer</string>

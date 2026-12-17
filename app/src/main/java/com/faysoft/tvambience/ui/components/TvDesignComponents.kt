@@ -22,19 +22,25 @@ import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.tv.material3.ExperimentalTvMaterial3Api
 import androidx.tv.material3.Text
 import com.faysoft.tvambience.ui.theme.AmbienceColors
+import com.faysoft.tvambience.ui.theme.neonGlowAccent
+import com.faysoft.tvambience.ui.theme.neonSurfaceBase
 import kotlinx.coroutines.delay
 import java.text.SimpleDateFormat
 import java.util.Date
@@ -160,4 +166,123 @@ suspend fun requestFocusSafely(focusRequester: FocusRequester, attempts: Int = 6
         }
     }
     return false
+}
+
+fun Modifier.themeNeonGlassSurface(
+    accent: Color,
+    cornerRadius: Dp = 22.dp,
+    baseColor: Color = AmbienceColors.GlassDrawer,
+    tintFraction: Float = 0.12f,
+    glowSpread: Dp = 16.dp,
+    glowAlpha: Float = 0.28f,
+    borderWidth: Dp = 1.25.dp
+): Modifier {
+    val shape = RoundedCornerShape(cornerRadius)
+    val brightEdge = neonGlowAccent(accent)
+    return this
+        .drawBehind {
+            val spreadPx = glowSpread.toPx()
+            val baseRadiusPx = cornerRadius.toPx()
+            val rings = listOf(
+                1.00f to 0.14f,
+                0.66f to 0.24f,
+                0.34f to 0.42f
+            )
+            rings.forEach { (scale, alphaMul) ->
+                val expand = spreadPx * scale
+                drawRoundRect(
+                    color = accent.copy(alpha = (glowAlpha * alphaMul).coerceIn(0f, 0.5f)),
+                    topLeft = Offset(-expand, -expand),
+                    size = Size(size.width + expand * 2f, size.height + expand * 2f),
+                    cornerRadius = CornerRadius(baseRadiusPx + expand, baseRadiusPx + expand)
+                )
+            }
+        }
+        .clip(shape)
+        .background(neonSurfaceBase(accent = accent, base = baseColor, tintFraction = tintFraction))
+        .background(
+            Brush.linearGradient(
+                colors = listOf(
+                    accent.copy(alpha = 0.17f),
+                    accent.copy(alpha = 0.05f),
+                    Color.Transparent,
+                    accent.copy(alpha = 0.08f)
+                )
+            )
+        )
+        .border(
+            width = borderWidth,
+            brush = Brush.linearGradient(
+                colors = listOf(
+                    brightEdge.copy(alpha = 0.78f),
+                    accent.copy(alpha = 0.36f),
+                    accent.copy(alpha = 0.20f),
+                    brightEdge.copy(alpha = 0.52f)
+                )
+            ),
+            shape = shape
+        )
+}
+
+fun Modifier.themeNeonEdgeDrawer(
+    accent: Color,
+    cornerRadius: Dp = 24.dp,
+    baseColor: Color = AmbienceColors.GlassDrawer,
+    tintFraction: Float = 0.12f,
+    glowSpread: Dp = 18.dp,
+    glowAlpha: Float = 0.28f,
+    borderWidth: Dp = 1.25.dp
+): Modifier {
+    val shape = RoundedCornerShape(topEnd = cornerRadius, bottomEnd = cornerRadius)
+    val brightEdge = neonGlowAccent(accent)
+    return this
+        .drawBehind {
+            val spreadPx = glowSpread.toPx()
+            val isRtl = layoutDirection == LayoutDirection.Rtl
+            val bands = listOf(
+                1.00f to 0.16f,
+                0.60f to 0.28f,
+                0.28f to 0.44f
+            )
+            bands.forEach { (scale, alphaMul) ->
+                val w = spreadPx * scale
+                val left = if (isRtl) -w else size.width - w * 0.25f
+                val width = w * 1.25f
+                drawRect(
+                    brush = Brush.horizontalGradient(
+                        colors = if (isRtl) {
+                            listOf(Color.Transparent, accent.copy(alpha = glowAlpha * alphaMul))
+                        } else {
+                            listOf(accent.copy(alpha = glowAlpha * alphaMul), Color.Transparent)
+                        },
+                        startX = left,
+                        endX = left + width
+                    ),
+                    topLeft = Offset(left, 0f),
+                    size = Size(width, size.height)
+                )
+            }
+        }
+        .clip(shape)
+        .background(neonSurfaceBase(accent = accent, base = baseColor, tintFraction = tintFraction))
+        .background(
+            Brush.linearGradient(
+                colors = listOf(
+                    accent.copy(alpha = 0.16f),
+                    accent.copy(alpha = 0.05f),
+                    Color.Transparent
+                )
+            )
+        )
+        .border(
+            width = borderWidth,
+            brush = Brush.linearGradient(
+                colors = listOf(
+                    brightEdge.copy(alpha = 0.72f),
+                    accent.copy(alpha = 0.34f),
+                    brightEdge.copy(alpha = 0.48f)
+                )
+            ),
+            shape = shape
+        )
 }

@@ -6,6 +6,7 @@ import androidx.activity.compose.BackHandler
 import androidx.annotation.OptIn
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.FastOutSlowInEasing
 import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.animation.core.animateFloatAsState
@@ -74,6 +75,7 @@ import com.faysoft.tvambience.data.model.VisualType
 import com.faysoft.tvambience.data.preferences.ClockStyle
 import com.faysoft.tvambience.player.PlayerUiState
 import com.faysoft.tvambience.ui.components.requestFocusSafely
+import com.faysoft.tvambience.ui.components.themeNeonGlassSurface
 import com.faysoft.tvambience.ui.theme.AmbienceColors
 import com.faysoft.tvambience.ui.theme.parseHexColor
 import kotlinx.coroutines.delay
@@ -101,11 +103,18 @@ fun PlayerScreen(
     onCycleSleepTimer: () -> Unit,
     onCycleClockMode: () -> Unit,
     onCycleDimmerLevel: () -> Unit,
+    onCycleAtmosphericEffect: () -> Unit,
     onStepLanguage: (Int) -> Unit,
-    onToggleFavorite: (String) -> Unit
+    onToggleFavorite: (String) -> Unit,
+    onToggleAtmosphericEffect: () -> Unit
 ) {
     val scene = uiState.currentScene ?: return
-    val accent = parseHexColor(scene.accentHex)
+    val targetAccent = parseHexColor(scene.accentHex)
+    val accent by animateColorAsState(
+        targetValue = targetAccent,
+        animationSpec = tween(durationMillis = 500),
+        label = "player_theme_accent"
+    )
     val context = LocalContext.current
 
     var overlayMode by remember { mutableStateOf(PlayerOverlayMode.BOTTOM_BAR) }
@@ -237,6 +246,18 @@ fun PlayerScreen(
                     slideIndex = uiState.categoryImageIndex
                 )
             }
+
+            val activeVisualEffect = AtmosphericEffectResolver.resolveVisualEffect(
+                mode = uiState.atmosphericEffectMode,
+                categoryId = scene.categoryId,
+                iconKey = uiState.currentCategoryIconKey
+            )
+            AtmosphericEffectsLayer(
+                effect = activeVisualEffect,
+                accent = accent,
+                isPlaying = uiState.isPlaying,
+                modifier = Modifier.fillMaxSize()
+            )
         }
 
         // 2. Night Dimmer Overlay
@@ -286,13 +307,19 @@ fun PlayerScreen(
             exit = fadeOut(tween(260)),
             modifier = Modifier
                 .align(Alignment.TopStart)
-                .padding(top = 28.dp, start = 36.dp)
+                .padding(top = 16.dp, start = 24.dp)
         ) {
             Box(
                 modifier = Modifier
-                    .clip(RoundedCornerShape(14.dp))
-                    .background(AmbienceColors.GlassBar)
-                    .border(1.dp, accent.copy(alpha = 0.55f), RoundedCornerShape(14.dp))
+                    .padding(12.dp)
+                    .themeNeonGlassSurface(
+                        accent = accent,
+                        cornerRadius = 14.dp,
+                        baseColor = AmbienceColors.GlassBar,
+                        tintFraction = 0.14f,
+                        glowSpread = 10.dp,
+                        glowAlpha = 0.26f
+                    )
                     .padding(horizontal = 18.dp, vertical = 10.dp)
             ) {
                 Text(
@@ -408,6 +435,18 @@ fun PlayerScreen(
                     touchInteraction()
                     onToggleFavorite(scene.id)
                 },
+                onToggleAtmosphericEffect = {
+                    touchInteraction()
+                    onToggleAtmosphericEffect()
+                },
+                onAdjustAmbienceVolume = { delta ->
+                    touchInteraction()
+                    onAdjustAmbienceVolume(delta)
+                },
+                onAdjustMusicVolume = { delta ->
+                    touchInteraction()
+                    onAdjustMusicVolume(delta)
+                },
                 onClose = onClose
             )
         }
@@ -473,6 +512,10 @@ fun PlayerScreen(
                 onCycleDimmerLevel = {
                     touchInteraction()
                     onCycleDimmerLevel()
+                },
+                onCycleAtmosphericEffect = {
+                    touchInteraction()
+                    onCycleAtmosphericEffect()
                 },
                 onStepLanguage = { delta ->
                     touchInteraction()

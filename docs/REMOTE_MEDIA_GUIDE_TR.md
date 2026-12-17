@@ -1,6 +1,6 @@
-# TV Ambience — Hibrit Uzaktan Medya & Katalog Rehberi
+# OmniAtmos — Hibrit Uzaktan Medya & Katalog Rehberi
 
-Bu rehber, **TV Ambience** uygulamasında APK boyutunu büyütmeden **Cloudflare R2 + GitHub** üzerinden yeni 2K resimler, döngülü 1080p MP4 videolar ve Suno müzikleri yayınlamak için kullanılır.
+Bu rehber, **OmniAtmos** uygulamasında APK boyutunu büyütmeden **Cloudflare R2 + GitHub** üzerinden yeni 2K resimler, döngülü 1080p MP4 videolar ve Suno müzikleri yayınlamak için kullanılır.
 
 ---
 

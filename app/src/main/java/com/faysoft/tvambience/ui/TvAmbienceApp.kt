@@ -43,6 +43,7 @@ fun TvAmbienceApp(
     val userPrefs by viewModel.userPrefs.collectAsStateWithLifecycle()
     val selectedMood by viewModel.selectedMood.collectAsStateWithLifecycle()
     val lastHomeSelection by viewModel.lastHomeSelection.collectAsStateWithLifecycle()
+    val donationUiState by viewModel.donationUiState.collectAsStateWithLifecycle()
 
     val lifecycleOwner = LocalLifecycleOwner.current
     val activityContext = LocalContext.current
@@ -106,6 +107,8 @@ fun TvAmbienceApp(
     ) {
         val addedToast = stringResource(R.string.player_favorite_added_toast)
         val removedToast = stringResource(R.string.player_favorite_removed_toast)
+        val effectOnToast = stringResource(R.string.player_effect_on_toast)
+        val effectOffToast = stringResource(R.string.player_effect_off_toast)
 
         TvAmbienceTheme {
             AnimatedContent(
@@ -123,6 +126,7 @@ fun TvAmbienceApp(
                         selectedMood = selectedMood,
                         lastSelection = lastHomeSelection,
                         sleepTimerMinutes = uiState.sleepTimerMinutes,
+                        donationUiState = donationUiState,
                         onMoodSelected = viewModel::setSelectedMood,
                         onSceneSelected = { scene, sourceCategoryId ->
                             viewModel.openScene(
@@ -134,6 +138,13 @@ fun TvAmbienceApp(
                             viewModel.openCategorySlideshow(categoryId)
                         },
                         onSurpriseMe = viewModel::openRandomAmbience,
+                        onPrepareDonations = viewModel::prepareDonations,
+                        onDonateTier = { tier ->
+                            (activityContext as? Activity)?.let { activity ->
+                                viewModel.launchDonation(activity, tier)
+                            }
+                        },
+                        onDismissDonateModal = viewModel::resetDonationStatus,
                         onSelectDefaultAudioMode = viewModel::setPreferredAudioMode,
                         onAdjustDefaultAmbienceVolume = viewModel::adjustPreferredAmbienceVolume,
                         onAdjustDefaultMusicVolume = viewModel::adjustPreferredMusicVolume,
@@ -141,6 +152,7 @@ fun TvAmbienceApp(
                         onCycleSleepTimer = viewModel::cycleSleepTimer,
                         onCycleClockMode = viewModel::cycleClockMode,
                         onCycleDimmerLevel = viewModel::cycleDimmerLevel,
+                        onCycleAtmosphericEffect = viewModel::cycleAtmosphericEffect,
                         onStepLanguage = viewModel::stepLanguage
                     )
                 } else {
@@ -167,12 +179,19 @@ fun TvAmbienceApp(
                         onCycleSleepTimer = viewModel::cycleSleepTimer,
                         onCycleClockMode = viewModel::cycleClockMode,
                         onCycleDimmerLevel = viewModel::cycleDimmerLevel,
+                        onCycleAtmosphericEffect = viewModel::cycleAtmosphericEffect,
                         onStepLanguage = viewModel::stepLanguage,
                         onToggleFavorite = { sceneId ->
                             viewModel.toggleFavorite(
                                 sceneId = sceneId,
                                 addedToast = addedToast,
                                 removedToast = removedToast
+                            )
+                        },
+                        onToggleAtmosphericEffect = {
+                            viewModel.toggleAtmosphericEffect(
+                                onToast = effectOnToast,
+                                offToast = effectOffToast
                             )
                         }
                     )

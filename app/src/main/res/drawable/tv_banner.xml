@@ -45,28 +45,40 @@
         android:fillColor="#FFD199"
         android:pathData="M57,78 C61,85 65,89 65,96 C65,103 60,108 55,108 C49,108 45,103 45,96 C45,89 51,85 57,78 Z" />
 
-    <!-- Minimal geometric wordmark bars ("TV AMBIENCE" visual accent) -->
+    <!-- Minimal geometric "OA" monogram ("OmniAtmos" visual accent) -->
     <path
-        android:fillColor="#F5F2EB"
-        android:pathData="M98,66 L122,66 L122,71 L113,71 L113,94 L107,94 L107,71 L98,71 Z" />
+        android:fillColor="#00000000"
+        android:pathData="M112,66.75 a12.25,12.25 0 1,0 0,24.5 a12.25,12.25 0 1,0 0,-24.5 Z"
+        android:strokeColor="#F5F2EB"
+        android:strokeWidth="5.5" />
     <path
-        android:fillColor="#F5F2EB"
-        android:pathData="M126,66 L133,66 L140,87 L147,66 L154,66 L143,94 L137,94 Z" />
+        android:fillColor="#00000000"
+        android:pathData="M135,91.25 L146,66.75 L157,91.25"
+        android:strokeColor="#F5F2EB"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="5.5" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M139.5,83.5 L152.5,83.5"
+        android:strokeColor="#F5F2EB"
+        android:strokeLineCap="round"
+        android:strokeWidth="4.8" />
 
-    <!-- Warm soundwave bars next to TV -->
+    <!-- Warm soundwave bars next to monogram -->
     <path
         android:fillColor="#FF9A4A"
-        android:pathData="M168,78 L173,78 L173,94 L168,94 Z
-                          M178,70 L183,70 L183,94 L178,94 Z
-                          M188,62 L193,62 L193,94 L188,94 Z
-                          M198,72 L203,72 L203,94 L198,94 Z
-                          M208,80 L213,80 L213,94 L208,94 Z" />
+        android:pathData="M172,78 L177,78 L177,94 L172,94 Z
+                          M182,70 L187,70 L187,94 L182,94 Z
+                          M192,62 L197,62 L197,94 L192,94 Z
+                          M202,72 L207,72 L207,94 L202,94 Z
+                          M212,80 L217,80 L217,94 L212,94 Z" />
 
     <!-- Subtitle accent line -->
     <path
         android:fillColor="#A3ACBD"
-        android:pathData="M98,105 L242,105 L242,108 L98,108 Z" />
+        android:pathData="M97,105 L242,105 L242,108 L97,108 Z" />
     <path
         android:fillColor="#FF9A4A"
-        android:pathData="M98,105 L154,105 L154,108 L98,108 Z" />
+        android:pathData="M97,105 L160,105 L160,108 L97,108 Z" />
 </vector>

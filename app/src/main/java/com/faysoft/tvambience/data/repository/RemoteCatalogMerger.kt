@@ -11,7 +11,8 @@ import org.json.JSONObject
 
 data class RemoteCategoryEntry(
     val category: AmbienceCategory,
-    val translations: Map<String, Pair<String, String>> = emptyMap()
+    val translations: Map<String, Pair<String, String>> = emptyMap(),
+    val sceneEntries: List<RemoteSceneEntry> = emptyList()
 )
 
 data class RemoteSceneEntry(
@@ -122,10 +123,10 @@ object RemoteCatalogParser {
         val categoryId = obj.getString("id")
         val accentHex = obj.optString("accentHex", "#FF9A4A")
         val scenesArray = obj.optJSONArray("scenes") ?: JSONArray()
-        val scenes = buildList {
+        val parsedSceneEntries = buildList {
             for (i in 0 until scenesArray.length()) {
                 val sceneObj = scenesArray.optJSONObject(i) ?: continue
-                add(parseSceneEntry(sceneObj, categoryId, accentHex, mediaBaseUrl).scene)
+                add(parseSceneEntry(sceneObj, categoryId, accentHex, mediaBaseUrl))
             }
         }
         val visibleFrom = obj.optString("visibleFromMonthDay", "").trim().ifEmpty { null }
@@ -138,11 +139,12 @@ object RemoteCatalogParser {
             accentHex = accentHex,
             visibleFromMonthDay = visibleFrom,
             visibleUntilMonthDay = visibleUntil,
-            scenes = scenes
+            scenes = parsedSceneEntries.map { it.scene }
         )
         return RemoteCategoryEntry(
             category = category,
-            translations = parsePairMap(obj.optJSONObject("translations"))
+            translations = parsePairMap(obj.optJSONObject("translations")),
+            sceneEntries = parsedSceneEntries
         )
     }
 
@@ -292,6 +294,17 @@ object RemoteCatalogMerger {
             .map { entry ->
                 val cat = entry.category
                 val pair = entry.translations[normalizedLang] ?: entry.translations["en"]
+                val localizedBaseScenes = if (entry.sceneEntries.isNotEmpty()) {
+                    entry.sceneEntries.map { localizeRemoteScene(it, normalizedLang) }
+                } else {
+                    cat.scenes
+                }
+                val existingInnerIds = localizedBaseScenes.mapTo(HashSet()) { it.id }
+                val extraInner = extrasByCategory[cat.id].orEmpty()
+                    .filter { it.scene.id !in existingInnerIds }
+                    .map { localizeRemoteScene(it, normalizedLang) }
+                val combinedScenes = localizedBaseScenes + extraInner
+
                 val extraTracks = remote.extraMusicTracks
                     .filter { it.categoryIds.isEmpty() || cat.id in it.categoryIds }
                     .map { tEntry ->
@@ -301,9 +314,9 @@ object RemoteCatalogMerger {
                         tEntry.track.copy(title = tTitle)
                     }
                 val mergedScenes = if (extraTracks.isEmpty()) {
-                    cat.scenes
+                    combinedScenes
                 } else {
-                    cat.scenes.map { scene ->
+                    combinedScenes.map { scene ->
                         val existingTrackIds = scene.musicTracks.mapTo(HashSet()) { it.id }
                         val addTracks = extraTracks.filter { it.id !in existingTrackIds }
                         if (addTracks.isEmpty()) scene else scene.copy(musicTracks = scene.musicTracks + addTracks)

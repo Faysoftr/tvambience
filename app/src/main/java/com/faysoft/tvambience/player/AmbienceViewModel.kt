@@ -1,9 +1,13 @@
 package com.faysoft.tvambience.player
 
+import android.app.Activity
 import android.app.Application
 import android.content.Context
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
+import com.faysoft.tvambience.billing.DonationBillingManager
+import com.faysoft.tvambience.billing.DonationTier
+import com.faysoft.tvambience.billing.DonationUiState
 import com.faysoft.tvambience.data.model.AmbienceCatalog
 import com.faysoft.tvambience.data.model.AudioMode
 import com.faysoft.tvambience.data.model.SceneItem
@@ -19,6 +23,8 @@ import com.faysoft.tvambience.ui.home.HomeCatalogOrganizer
 import com.faysoft.tvambience.ui.home.HomeMood
 import com.faysoft.tvambience.ui.home.HomeSelectionState
 import com.faysoft.tvambience.ui.locale.LocaleHelper
+import com.faysoft.tvambience.ui.player.AtmosphericEffectMode
+import com.faysoft.tvambience.ui.player.AtmosphericEffectResolver
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
@@ -52,7 +58,8 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
             showClock = initialPrefs.showClock,
             clockStyle = initialPrefs.clockStyle,
             slideshowIntervalSeconds = initialPrefs.slideshowIntervalSeconds,
-            dimmerLevel = initialPrefs.dimmerLevel
+            dimmerLevel = initialPrefs.dimmerLevel,
+            atmosphericEffectMode = initialPrefs.atmosphericEffectMode
         )
     )
     val uiState: StateFlow<PlayerUiState> = _uiState.asStateFlow()
@@ -60,10 +67,27 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
     private val _lastHomeSelection = MutableStateFlow(HomeSelectionState())
     val lastHomeSelection: StateFlow<HomeSelectionState> = _lastHomeSelection.asStateFlow()
 
+    private val donationBillingManager = DonationBillingManager(
+        context = application.applicationContext,
+        initialDonationCount = initialPrefs.donationCount,
+        onDonationCompleted = {
+            viewModelScope.launch(Dispatchers.Main) {
+                recordCompletedDonation()
+            }
+        }
+    )
+    val donationUiState: StateFlow<DonationUiState> = donationBillingManager.uiState
+
     private var toastJob: Job? = null
     private var sleepJob: Job? = null
     private var slideshowJob: Job? = null
     private var appliedLangCode: String? = null
+
+    @Volatile
+    private var lastRemoteFetchAttemptMs: Long = 0L
+
+    @Volatile
+    private var lastKnownOnline: Boolean = false
 
     init {
         val initLangCode = LocaleHelper.resolveEffectiveCode(initialPrefs.languageTag)
@@ -72,13 +96,45 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
             LocaleHelper.resolveEffectiveLocale(initialPrefs.languageTag)
         )
         applyLocalization(initLangCode, initLocalizedCtx)
-        refreshRemoteCatalog()
+        refreshRemoteCatalog(force = true)
     }
 
-    fun refreshRemoteCatalog() {
+    fun prepareDonations() {
+        donationBillingManager.connectAndLoadProducts()
+    }
+
+    fun launchDonation(activity: Activity, tier: DonationTier) {
+        donationBillingManager.launchPurchase(activity, tier)
+    }
+
+    fun resetDonationStatus() {
+        donationBillingManager.resetTransientStatus()
+    }
+
+    private fun recordCompletedDonation() {
+        var nextCount = 0
+        updateAndSavePrefs { prefs ->
+            nextCount = prefs.donationCount + 1
+            prefs.copy(donationCount = nextCount)
+        }
+        donationBillingManager.updateDonationCount(nextCount)
+    }
+
+    fun refreshRemoteCatalog(force: Boolean = false) {
         val appCtx = getApplication<Application>().applicationContext
         viewModelScope.launch(Dispatchers.IO) {
             val online = RemoteCatalogFetcher.isOnline(appCtx)
+            val now = System.currentTimeMillis()
+            if (!force &&
+                online == lastKnownOnline &&
+                lastRemoteFetchAttemptMs > 0L &&
+                (now - lastRemoteFetchAttemptMs) < REMOTE_REFRESH_COOLDOWN_MS
+            ) {
+                return@launch
+            }
+            lastKnownOnline = online
+            lastRemoteFetchAttemptMs = now
+
             if (!online) {
                 withContext(Dispatchers.Main) {
                     repository.updateRemoteCatalog(null, isOnline = false)
@@ -110,11 +166,17 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
         val currentScene = _uiState.value.currentScene ?: return
         val updatedScene = repository.getSceneById(currentScene.id) ?: currentScene
         val updatedCategory = repository.getCategoryById(updatedScene.categoryId)
+        val (imgIdx, imgCount) = repository.getImagePositionInCategory(updatedScene)
+        val nextPreload = computeNextPreloadUri(updatedScene, imgCount)
         _uiState.update { state ->
             state.copy(
                 currentScene = updatedScene,
                 currentCategoryTitle = updatedCategory?.title ?: state.currentCategoryTitle,
-                currentCategoryScenes = updatedCategory?.scenes ?: state.currentCategoryScenes
+                currentCategoryIconKey = updatedCategory?.iconKey ?: state.currentCategoryIconKey,
+                currentCategoryScenes = updatedCategory?.scenes ?: state.currentCategoryScenes,
+                categoryImageIndex = imgIdx,
+                categoryImageCount = imgCount,
+                nextPreloadImageUri = nextPreload
             )
         }
     }
@@ -134,11 +196,17 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
         val currentScene = _uiState.value.currentScene ?: return
         val localizedScene = repository.getSceneById(currentScene.id) ?: currentScene
         val localizedCategory = repository.getCategoryById(localizedScene.categoryId)
+        val (imgIdx, imgCount) = repository.getImagePositionInCategory(localizedScene)
+        val nextPreload = computeNextPreloadUri(localizedScene, imgCount)
         _uiState.update { state ->
             state.copy(
                 currentScene = localizedScene,
                 currentCategoryTitle = localizedCategory?.title ?: state.currentCategoryTitle,
-                currentCategoryScenes = localizedCategory?.scenes ?: state.currentCategoryScenes
+                currentCategoryIconKey = localizedCategory?.iconKey ?: state.currentCategoryIconKey,
+                currentCategoryScenes = localizedCategory?.scenes ?: state.currentCategoryScenes,
+                categoryImageIndex = imgIdx,
+                categoryImageCount = imgCount,
+                nextPreloadImageUri = nextPreload
             )
         }
     }
@@ -155,6 +223,7 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
     ) {
         val category = repository.getCategoryById(scene.categoryId)
         val categoryTitle = category?.title.orEmpty()
+        val categoryIconKey = category?.iconKey.orEmpty()
         val categoryScenes = category?.scenes.orEmpty()
         val prefsSnapshot = _userPrefs.value
         val requestedMode = if (prefsSnapshot.hasCustomAudioPrefs) {
@@ -200,6 +269,7 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
         val nextState = PlayerUiState(
             currentScene = scene,
             currentCategoryTitle = categoryTitle,
+            currentCategoryIconKey = categoryIconKey,
             currentCategoryScenes = categoryScenes,
             nextPreloadImageUri = nextPreloadUri,
             isPlaying = true,
@@ -213,6 +283,7 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
             showClock = current.showClock,
             clockStyle = current.clockStyle,
             dimmerLevel = current.dimmerLevel,
+            atmosphericEffectMode = current.atmosphericEffectMode,
             sceneToastText = if (showSwitchToast) "$categoryTitle • ${scene.title}" else null,
             slideshowPlaying = shouldPlaySlideshow,
             slideshowIntervalSeconds = current.slideshowIntervalSeconds,
@@ -296,7 +367,8 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
                 showClock = it.showClock,
                 clockStyle = it.clockStyle,
                 slideshowIntervalSeconds = it.slideshowIntervalSeconds,
-                dimmerLevel = it.dimmerLevel
+                dimmerLevel = it.dimmerLevel,
+                atmosphericEffectMode = it.atmosphericEffectMode
             )
         }
     }
@@ -353,6 +425,8 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
             val (imgIdx, imgCount) = repository.getImagePositionInCategory(firstImage)
             val updated = state.copy(
                 currentScene = firstImage,
+                currentCategoryTitle = category?.title ?: state.currentCategoryTitle,
+                currentCategoryIconKey = category?.iconKey ?: state.currentCategoryIconKey,
                 currentCategoryScenes = category?.scenes.orEmpty(),
                 nextPreloadImageUri = computeNextPreloadUri(firstImage, imgCount),
                 isFavorite = firstImage.id in _userPrefs.value.favoriteSceneIds,
@@ -458,7 +532,11 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
             val scene = state.currentScene ?: return@update state
             if (!scene.hasAmbienceAudio) return@update state
 
-            val newVol = AudioMixCalculator.stepVolume(state.ambienceVolume, delta)
+            val newVol = AudioMixCalculator.stepChannelVolume(
+                currentVolume = state.ambienceVolume,
+                currentlyActive = state.ambienceActive,
+                delta = delta
+            ) ?: return@update state
             val nextMode = when {
                 newVol <= 0f && state.audioMode == AudioMode.BOTH -> AudioMode.MUSIC_ONLY
                 newVol <= 0f && state.audioMode == AudioMode.AMBIENCE_ONLY -> AudioMode.SILENT
@@ -495,7 +573,11 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
             val scene = state.currentScene ?: return@update state
             if (!scene.hasMusic) return@update state
 
-            val newVol = AudioMixCalculator.stepVolume(state.musicVolume, delta)
+            val newVol = AudioMixCalculator.stepChannelVolume(
+                currentVolume = state.musicVolume,
+                currentlyActive = state.musicActive,
+                delta = delta
+            ) ?: return@update state
             val nextMode = when {
                 newVol <= 0f && state.audioMode == AudioMode.BOTH -> AudioMode.AMBIENCE_ONLY
                 newVol <= 0f && state.audioMode == AudioMode.MUSIC_ONLY -> AudioMode.SILENT
@@ -715,6 +797,30 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
         updateAndSavePrefs { it.copy(dimmerLevel = nextDimmer) }
     }
 
+    fun toggleAtmosphericEffect(
+        onToast: String? = null,
+        offToast: String? = null
+    ) {
+        val nextMode = AtmosphericEffectResolver.toggleQuick(_uiState.value.atmosphericEffectMode)
+        val toast = if (nextMode == AtmosphericEffectMode.OFF) offToast else onToast
+        _uiState.update {
+            it.copy(
+                atmosphericEffectMode = nextMode,
+                sceneToastText = toast ?: it.sceneToastText
+            )
+        }
+        updateAndSavePrefs { it.copy(atmosphericEffectMode = nextMode) }
+        if (!toast.isNullOrBlank()) {
+            scheduleToastClear()
+        }
+    }
+
+    fun cycleAtmosphericEffect() {
+        val nextMode = AtmosphericEffectResolver.nextMode(_uiState.value.atmosphericEffectMode)
+        _uiState.update { it.copy(atmosphericEffectMode = nextMode) }
+        updateAndSavePrefs { it.copy(atmosphericEffectMode = nextMode) }
+    }
+
     fun onAppPause() {
         cancelSlideshowLoop()
         playerEngine.onPause()
@@ -737,6 +843,7 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
         val updated = _uiState.value.copy(
             currentScene = target,
             currentCategoryTitle = category?.title ?: _uiState.value.currentCategoryTitle,
+            currentCategoryIconKey = category?.iconKey ?: _uiState.value.currentCategoryIconKey,
             currentCategoryScenes = category?.scenes ?: _uiState.value.currentCategoryScenes,
             nextPreloadImageUri = nextPreload,
             isFavorite = target.id in favIds,
@@ -825,5 +932,10 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
     override fun onCleared() {
         super.onCleared()
         playerEngine.release()
+        donationBillingManager.destroy()
+    }
+
+    private companion object {
+        const val REMOTE_REFRESH_COOLDOWN_MS = 10L * 60L * 1000L
     }
 }

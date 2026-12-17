@@ -1,5 +1,8 @@
 package com.faysoft.tvambience
 
+import com.faysoft.tvambience.billing.DonationHelper
+import com.faysoft.tvambience.billing.DonationTier
+import com.faysoft.tvambience.billing.DonationUiState
 import com.faysoft.tvambience.data.model.AudioMode
 import com.faysoft.tvambience.data.preferences.ClockStyle
 import com.faysoft.tvambience.data.preferences.PreferenceListHelper
@@ -263,5 +266,110 @@ class ModernUiLogicTest {
         val bothRestored = PreferenceListHelper.adjustDefaultMusicVolume(ambienceRaisedFromSilent, 0.25f)
         assertEquals(0.25f, bothRestored.preferredMusicVolume, 0.001f)
         assertEquals(AudioMode.BOTH, bothRestored.preferredAudioMode)
+    }
+
+    @Test
+    fun donationTiers_mergeStorePricesAndPreserveDefaults() {
+        val defaults = DonationHelper.defaultTiers()
+        assertEquals(3, defaults.size)
+        assertEquals(listOf("$2.99", "$7.99", "$19.99"), defaults.map { it.formattedPrice })
+        assertTrue(defaults.all { !it.isStorePriceLoaded })
+        assertEquals(DonationTier.WARM_SUPPORT, defaults.single { it.tier.isPopular }.tier)
+
+        assertEquals(
+            listOf("tv_ambience_tip_small", "tv_ambience_tip_medium", "tv_ambience_tip_large"),
+            DonationHelper.productIds()
+        )
+        assertEquals(DonationTier.COFFEE, DonationHelper.tierForProductId("tv_ambience_tip_small"))
+        assertEquals(DonationTier.WARM_SUPPORT, DonationHelper.tierForProductId("tv_ambience_tip_medium"))
+        assertEquals(DonationTier.PATRON, DonationHelper.tierForProductId("tv_ambience_tip_large"))
+        assertEquals(null, DonationHelper.tierForProductId("unknown_product"))
+
+        val merged = DonationHelper.mergeStorePrices(
+            mapOf(
+                "tv_ambience_tip_small" to "₺99,99",
+                "tv_ambience_tip_medium" to "₺279,99"
+            )
+        )
+        assertEquals("₺99,99", merged[0].formattedPrice)
+        assertTrue(merged[0].isStorePriceLoaded)
+        assertEquals("₺279,99", merged[1].formattedPrice)
+        assertTrue(merged[1].isStorePriceLoaded)
+        assertEquals("$19.99", merged[2].formattedPrice)
+        assertFalse(merged[2].isStorePriceLoaded)
+
+        assertFalse(DonationUiState(totalDonationsCount = 0).isSupporter)
+        assertTrue(DonationUiState(totalDonationsCount = 1).isSupporter)
+    }
+
+    @Test
+    fun atmosphericEffects_resolveAllThemesAndModesCleanly() {
+        val expectedByTheme = mapOf(
+            "christmas" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.SNOW,
+            "winter_snow" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.SNOW,
+            "warm_fire" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.EMBERS,
+            "volcano" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.EMBERS,
+            "wine_lounge" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.RAIN,
+            "spring_nature" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.PETALS,
+            "cute_birds" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.PETALS,
+            "sea_summer" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.SUNLIGHT_MIST,
+            "landscapes" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.SUNLIGHT_MIST,
+            "cute_animals" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.SUNLIGHT_MIST,
+            "birds_of_prey" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.SUNLIGHT_MIST,
+            "wild_predators" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.DUST_WIND,
+            "fantasy_realms" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.FIREFLIES,
+            "romantic" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.FIREFLIES,
+            "space" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.STARLIGHT,
+            "dance_party" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.STARLIGHT
+        )
+
+        expectedByTheme.forEach { (themeId, expectedEffect) ->
+            assertEquals(
+                expectedEffect,
+                com.faysoft.tvambience.ui.player.AtmosphericEffectResolver.resolveVisualEffect(
+                    mode = com.faysoft.tvambience.ui.player.AtmosphericEffectMode.AUTO,
+                    categoryId = themeId
+                )
+            )
+            org.junit.Assert.assertNull(
+                com.faysoft.tvambience.ui.player.AtmosphericEffectResolver.resolveVisualEffect(
+                    mode = com.faysoft.tvambience.ui.player.AtmosphericEffectMode.OFF,
+                    categoryId = themeId
+                )
+            )
+        }
+
+        assertEquals(
+            com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.SNOW,
+            com.faysoft.tvambience.ui.player.AtmosphericEffectResolver.resolveVisualEffect(
+                mode = com.faysoft.tvambience.ui.player.AtmosphericEffectMode.SNOW,
+                categoryId = "warm_fire"
+            )
+        )
+
+        assertEquals(
+            com.faysoft.tvambience.ui.player.AtmosphericEffectMode.OFF,
+            com.faysoft.tvambience.ui.player.AtmosphericEffectResolver.toggleQuick(
+                com.faysoft.tvambience.ui.player.AtmosphericEffectMode.AUTO
+            )
+        )
+        assertEquals(
+            com.faysoft.tvambience.ui.player.AtmosphericEffectMode.AUTO,
+            com.faysoft.tvambience.ui.player.AtmosphericEffectResolver.toggleQuick(
+                com.faysoft.tvambience.ui.player.AtmosphericEffectMode.OFF
+            )
+        )
+
+        var cycled = com.faysoft.tvambience.ui.player.AtmosphericEffectMode.AUTO
+        val visited = mutableListOf(cycled)
+        repeat(com.faysoft.tvambience.ui.player.AtmosphericEffectMode.entries.size - 1) {
+            cycled = com.faysoft.tvambience.ui.player.AtmosphericEffectResolver.nextMode(cycled)
+            visited += cycled
+        }
+        assertEquals(com.faysoft.tvambience.ui.player.AtmosphericEffectMode.entries, visited)
+        assertEquals(
+            com.faysoft.tvambience.ui.player.AtmosphericEffectMode.AUTO,
+            com.faysoft.tvambience.ui.player.AtmosphericEffectResolver.nextMode(cycled)
+        )
     }
 }

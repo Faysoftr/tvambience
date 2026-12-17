@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">TV Ambience</string>
+    <string name="app_name">OmniAtmos</string>
     <string name="brand_tagline">4K एम्बिएंस और साउंड अनुभव</string>
     <string name="home_play_hint">चलाने के लिए OK दबाएं</string>
     <string name="home_browse_hint">थीम देखने के लिए रिमोट की दिशा कुंजियां दबाएं</string>
@@ -30,6 +30,42 @@
     <string name="home_settings_subtitle">सभी दृश्यों और स्लाइडशो के लिए डिफ़ॉल्ट सेटिंग्स</string>
     <string name="home_settings_display_section">स्लाइडशो और स्क्रीन</string>
     <string name="modal_back_close_hint">बंद करें: वापस</string>
+
+    <string name="home_open_menu">मेनू खोलें</string>
+    <string name="home_drawer_donate">OmniAtmos का समर्थन करें</string>
+    <string name="home_drawer_donate_subtitle">नए 4K दृश्य जोड़ने में मदद करें</string>
+    <string name="donate_modal_title">OmniAtmos का समर्थन करें</string>
+    <string name="donate_modal_subtitle">आपका स्वैच्छिक योगदान नए 4K दृश्य, स्मूद वीडियो और संगीत में मदद करता है</string>
+    <string name="donate_popular_badge">लोकप्रिय</string>
+    <string name="donate_tier_small_title">गर्म कॉफ़ी</string>
+    <string name="donate_tier_small_desc">हमारे स्टूडियो को जारी रखने के लिए एक छोटा सा सहयोग</string>
+    <string name="donate_tier_medium_title">मधुर सहयोग</string>
+    <string name="donate_tier_medium_desc">नए 4K दृश्य और शांत वाद्य संगीत बनाने में मदद करें</string>
+    <string name="donate_tier_large_title">प्रमुख समर्थक</string>
+    <string name="donate_tier_large_desc">नई थीम, लाइव वीडियो लूप और सर्वर बैंडविड्थ के लिए बड़ा योगदान</string>
+    <string name="donate_footer_note">Google Play के माध्यम से एक बार का स्वैच्छिक योगदान • कोई सदस्यता नहीं</string>
+    <string name="donate_supporter_badge">समर्थक</string>
+    <string name="donate_status_connecting">Google Play Store से कनेक्ट हो रहा है...</string>
+    <string name="donate_status_thank_you">आपके उदार सहयोग के लिए बहुत-बहुत धन्यवाद!</string>
+    <string name="donate_status_pending">भुगतान लंबित है। समर्थन के लिए धन्यवाद!</string>
+    <string name="donate_status_cancelled">योगदान रद्द कर दिया गया।</string>
+    <string name="donate_status_unavailable">Google Play बिलिंग अभी उपलब्ध नहीं है।</string>
+    <string name="donate_status_error">खरीदारी पूरी नहीं हो सकी। कृपया बाद में पुनः प्रयास करें।</string>
+
+    <string name="setting_atmospheric_effect">वातावरणीय प्रभाव</string>
+    <string name="player_effect_toggle">वातावरणीय प्रभाव टॉगल करें</string>
+    <string name="player_effect_on_toast">वातावरणीय प्रभाव चालू</string>
+    <string name="player_effect_off_toast">वातावरणीय प्रभाव बंद</string>
+    <string name="effect_mode_auto">ऑटो</string>
+    <string name="effect_mode_off">बंद</string>
+    <string name="effect_mode_snow">बर्फबारी</string>
+    <string name="effect_mode_embers">चिंगारियां</string>
+    <string name="effect_mode_rain">बारिश</string>
+    <string name="effect_mode_petals">पंखुड़ियां</string>
+    <string name="effect_mode_sunlight">धूप</string>
+    <string name="effect_mode_dust">सवाना धूल</string>
+    <string name="effect_mode_fireflies">जुगनू</string>
+    <string name="effect_mode_starlight">तारों की रोशनी</string>
 
     <string name="badge_video">वीडियो</string>
     <string name="badge_image">चित्र</string>
@@ -77,6 +113,8 @@
     <string name="drawer_volume_percent_fmt">◀ %d%% ▶</string>
     <string name="drawer_tracks_section">संगीत ट्रैक</string>
     <string name="drawer_volume_off">बंद</string>
+    <string name="volume_decrease_desc">आवाज़ कम करें</string>
+    <string name="volume_increase_desc">आवाज़ बढ़ाएं</string>
 
     <string name="drawer_settings_title">वातावरण सेटिंग्स</string>
     <string name="setting_slideshow_interval">स्लाइड समय</string>

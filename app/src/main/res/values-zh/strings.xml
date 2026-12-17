@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">TV Ambience</string>
+    <string name="app_name">OmniAtmos</string>
     <string name="brand_tagline">4K 氛围视觉与音效体验</string>
     <string name="home_play_hint">按确认键播放</string>
     <string name="home_browse_hint">使用遥控器方向键探索主题</string>
@@ -30,6 +30,42 @@
     <string name="home_settings_subtitle">所有场景与幻灯片的默认设置</string>
     <string name="home_settings_display_section">幻灯片与显示</string>
     <string name="modal_back_close_hint">关闭：返回</string>
+
+    <string name="home_open_menu">打开菜单</string>
+    <string name="home_drawer_donate">支持 OmniAtmos</string>
+    <string name="home_drawer_donate_subtitle">助力创作更多 4K 风景与音效</string>
+    <string name="donate_modal_title">支持 OmniAtmos</string>
+    <string name="donate_modal_subtitle">您的自愿支持将用于制作更多 4K 场景、流畅视频循环与舒缓音乐</string>
+    <string name="donate_popular_badge">热门</string>
+    <string name="donate_tier_small_title">一杯暖咖啡</string>
+    <string name="donate_tier_small_desc">一份温暖心意，让工作室持续创造美好氛围</string>
+    <string name="donate_tier_medium_title">温馨支持</string>
+    <string name="donate_tier_medium_desc">帮助制作更多 4K 实景画面与宁静纯音乐</string>
+    <string name="donate_tier_large_title">荣耀赞助者</string>
+    <string name="donate_tier_large_desc">大力支持全新主题、动态视频循环与服务器带宽</string>
+    <string name="donate_footer_note">通过 Google Play 一次性自愿赞赏 • 无自动续费订阅</string>
+    <string name="donate_supporter_badge">支持者</string>
+    <string name="donate_status_connecting">正在连接 Google Play 商店...</string>
+    <string name="donate_status_thank_you">衷心感谢您的慷慨支持！</string>
+    <string name="donate_status_pending">付款确认中，感谢您支持 OmniAtmos！</string>
+    <string name="donate_status_cancelled">已取消赞赏。</string>
+    <string name="donate_status_unavailable">当前暂无法使用 Google Play 支付。</string>
+    <string name="donate_status_error">未能完成支付，请稍后再试。</string>
+
+    <string name="setting_atmospheric_effect">氛围特效</string>
+    <string name="player_effect_toggle">切换氛围特效</string>
+    <string name="player_effect_on_toast">氛围特效已开启</string>
+    <string name="player_effect_off_toast">氛围特效已关闭</string>
+    <string name="effect_mode_auto">自动</string>
+    <string name="effect_mode_off">关闭</string>
+    <string name="effect_mode_snow">飘雪</string>
+    <string name="effect_mode_embers">火星</string>
+    <string name="effect_mode_rain">细雨</string>
+    <string name="effect_mode_petals">花瓣</string>
+    <string name="effect_mode_sunlight">日光</string>
+    <string name="effect_mode_dust">草原微尘</string>
+    <string name="effect_mode_fireflies">萤火虫</string>
+    <string name="effect_mode_starlight">星光</string>
 
     <string name="badge_video">视频</string>
     <string name="badge_image">图片</string>
@@ -77,6 +113,8 @@
     <string name="drawer_volume_percent_fmt">◀ %d%% ▶</string>
     <string name="drawer_tracks_section">音乐曲目</string>
     <string name="drawer_volume_off">关闭</string>
+    <string name="volume_decrease_desc">降低音量</string>
+    <string name="volume_increase_desc">提高音量</string>
 
     <string name="drawer_settings_title">氛围设置</string>
     <string name="setting_slideshow_interval">幻灯片间隔</string>

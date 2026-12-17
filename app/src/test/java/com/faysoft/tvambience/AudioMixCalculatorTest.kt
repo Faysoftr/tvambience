@@ -91,4 +91,26 @@ class AudioMixCalculatorTest {
             AudioMixCalculator.toggleMusicInMode(AudioMode.AMBIENCE_ONLY, hasAmbience = false, hasMusic = false)
         )
     }
+
+    @Test
+    fun stepChannelVolume_keepsMutedOnDecreaseAndStartsCleanlyOnIncrease() {
+        org.junit.Assert.assertNull(
+            AudioMixCalculator.stepChannelVolume(0.8f, currentlyActive = false, delta = -0.1f)
+        )
+        assertEquals(
+            0.1f,
+            AudioMixCalculator.stepChannelVolume(0.8f, currentlyActive = false, delta = 0.1f)!!,
+            0.001f
+        )
+        assertEquals(
+            0.7f,
+            AudioMixCalculator.stepChannelVolume(0.8f, currentlyActive = true, delta = -0.1f)!!,
+            0.001f
+        )
+        assertEquals(
+            0.0f,
+            AudioMixCalculator.stepChannelVolume(0.1f, currentlyActive = true, delta = -0.1f)!!,
+            0.001f
+        )
+    }
 }

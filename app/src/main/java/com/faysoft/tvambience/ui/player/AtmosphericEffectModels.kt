@@ -1,0 +1,82 @@
+package com.faysoft.tvambience.ui.player
+
+enum class AtmosphericVisualEffect {
+    SNOW,
+    EMBERS,
+    RAIN,
+    PETALS,
+    SUNLIGHT_MIST,
+    DUST_WIND,
+    FIREFLIES,
+    STARLIGHT
+}
+
+enum class AtmosphericEffectMode {
+    AUTO,
+    OFF,
+    SNOW,
+    EMBERS,
+    RAIN,
+    PETALS,
+    SUNLIGHT_MIST,
+    DUST_WIND,
+    FIREFLIES,
+    STARLIGHT
+}
+
+object AtmosphericEffectResolver {
+
+    fun defaultEffectForTheme(
+        categoryId: String,
+        iconKey: String = ""
+    ): AtmosphericVisualEffect = when (categoryId.lowercase()) {
+        "christmas", "winter_snow" -> AtmosphericVisualEffect.SNOW
+        "warm_fire", "volcano" -> AtmosphericVisualEffect.EMBERS
+        "wine_lounge" -> AtmosphericVisualEffect.RAIN
+        "spring_nature", "cute_birds" -> AtmosphericVisualEffect.PETALS
+        "sea_summer", "landscapes", "cute_animals", "birds_of_prey" -> AtmosphericVisualEffect.SUNLIGHT_MIST
+        "wild_predators" -> AtmosphericVisualEffect.DUST_WIND
+        "fantasy_realms", "romantic" -> AtmosphericVisualEffect.FIREFLIES
+        "space", "dance_party" -> AtmosphericVisualEffect.STARLIGHT
+        else -> when (iconKey.uppercase()) {
+            "WINTER", "CHRISTMAS" -> AtmosphericVisualEffect.SNOW
+            "FIREPLACE", "VOLCANO" -> AtmosphericVisualEffect.EMBERS
+            "WINE" -> AtmosphericVisualEffect.RAIN
+            "NATURE", "SONGBIRD" -> AtmosphericVisualEffect.PETALS
+            "FANTASY", "ROMANTIC" -> AtmosphericVisualEffect.FIREFLIES
+            "SPACE", "DANCE" -> AtmosphericVisualEffect.STARLIGHT
+            "PREDATOR" -> AtmosphericVisualEffect.DUST_WIND
+            else -> AtmosphericVisualEffect.SUNLIGHT_MIST
+        }
+    }
+
+    fun resolveVisualEffect(
+        mode: AtmosphericEffectMode,
+        categoryId: String,
+        iconKey: String = ""
+    ): AtmosphericVisualEffect? = when (mode) {
+        AtmosphericEffectMode.OFF -> null
+        AtmosphericEffectMode.AUTO -> defaultEffectForTheme(categoryId, iconKey)
+        AtmosphericEffectMode.SNOW -> AtmosphericVisualEffect.SNOW
+        AtmosphericEffectMode.EMBERS -> AtmosphericVisualEffect.EMBERS
+        AtmosphericEffectMode.RAIN -> AtmosphericVisualEffect.RAIN
+        AtmosphericEffectMode.PETALS -> AtmosphericVisualEffect.PETALS
+        AtmosphericEffectMode.SUNLIGHT_MIST -> AtmosphericVisualEffect.SUNLIGHT_MIST
+        AtmosphericEffectMode.DUST_WIND -> AtmosphericVisualEffect.DUST_WIND
+        AtmosphericEffectMode.FIREFLIES -> AtmosphericVisualEffect.FIREFLIES
+        AtmosphericEffectMode.STARLIGHT -> AtmosphericVisualEffect.STARLIGHT
+    }
+
+    fun toggleQuick(current: AtmosphericEffectMode): AtmosphericEffectMode =
+        if (current == AtmosphericEffectMode.OFF) {
+            AtmosphericEffectMode.AUTO
+        } else {
+            AtmosphericEffectMode.OFF
+        }
+
+    fun nextMode(current: AtmosphericEffectMode): AtmosphericEffectMode {
+        val all = AtmosphericEffectMode.entries
+        val idx = all.indexOf(current).coerceAtLeast(0)
+        return all[(idx + 1) % all.size]
+    }
+}

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">TV Ambience</string>
+    <string name="app_name">OmniAtmos</string>
     <string name="brand_tagline">4K Ortam &amp; Ses Deneyimi</string>
     <string name="home_play_hint">Oynatmak için OK tuşuna basın</string>
     <string name="home_browse_hint">Kumanda yön tuşlarıyla temaları keşfedin</string>
@@ -30,6 +30,42 @@
     <string name="home_settings_subtitle">Tüm sahne ve slaytlar için varsayılan ayarlar</string>
     <string name="home_settings_display_section">Slayt &amp; Ekran</string>
     <string name="modal_back_close_hint">Kapat: Geri</string>
+
+    <string name="home_open_menu">Menüyü Aç</string>
+    <string name="home_drawer_donate">Destek Ol</string>
+    <string name="home_drawer_donate_subtitle">Yeni 4K sahneler için katkı sağla</string>
+    <string name="donate_modal_title">OmniAtmos\'a Destek Ol</string>
+    <string name="donate_modal_subtitle">Gönüllü desteğin yeni 4K sahneler, akıcı döngüler ve müzikler üretmemize güç verir</string>
+    <string name="donate_popular_badge">Popüler</string>
+    <string name="donate_tier_small_title">Sıcak Bir Kahve</string>
+    <string name="donate_tier_small_desc">Stüdyomuzun sıcak kalmasına küçük ve tatlı bir katkı</string>
+    <string name="donate_tier_medium_title">Sıcak Destek</string>
+    <string name="donate_tier_medium_desc">Yeni 4K sahneler ve sakin enstrümantal müzikler üretmemize destek ol</string>
+    <string name="donate_tier_large_title">Büyük Destekçi</string>
+    <string name="donate_tier_large_desc">Yeni temalar, canlı video döngüleri ve sunucu maliyetleri için büyük güç</string>
+    <string name="donate_footer_note">Google Play üzerinden tek seferlik gönüllü katkı • Abonelik içermez</string>
+    <string name="donate_supporter_badge">Destekçi</string>
+    <string name="donate_status_connecting">Google Play Store\'a bağlanılıyor...</string>
+    <string name="donate_status_thank_you">Cömert desteğin için çok teşekkür ederiz!</string>
+    <string name="donate_status_pending">Ödeme onay bekliyor. Desteğin için teşekkürler!</string>
+    <string name="donate_status_cancelled">Katkı işlemi iptal edildi.</string>
+    <string name="donate_status_unavailable">Google Play faturalandırması şu anda kullanılamıyor.</string>
+    <string name="donate_status_error">İşlem tamamlanamadı. Lütfen daha sonra tekrar deneyin.</string>
+
+    <string name="setting_atmospheric_effect">Atmosfer Efekti</string>
+    <string name="player_effect_toggle">Atmosfer Efektini Aç / Kapat</string>
+    <string name="player_effect_on_toast">Atmosfer Efekti Açık</string>
+    <string name="player_effect_off_toast">Atmosfer Efekti Kapalı</string>
+    <string name="effect_mode_auto">Otomatik</string>
+    <string name="effect_mode_off">Kapalı</string>
+    <string name="effect_mode_snow">Kar Yağışı</string>
+    <string name="effect_mode_embers">Kıvılcımlar</string>
+    <string name="effect_mode_rain">Yağmur</string>
+    <string name="effect_mode_petals">Çiçek Yaprakları</string>
+    <string name="effect_mode_sunlight">Gün Işığı</string>
+    <string name="effect_mode_dust">Savan Tozu</string>
+    <string name="effect_mode_fireflies">Ateş Böcekleri</string>
+    <string name="effect_mode_starlight">Yıldız Işığı</string>
 
     <string name="badge_video">VİDEO</string>
     <string name="badge_image">GÖRSEL</string>
@@ -77,6 +113,8 @@
     <string name="drawer_volume_percent_fmt">◀ %%%d ▶</string>
     <string name="drawer_tracks_section">Müzik Parçaları</string>
     <string name="drawer_volume_off">Kapalı</string>
+    <string name="volume_decrease_desc">Sesi azalt</string>
+    <string name="volume_increase_desc">Sesi artır</string>
 
     <string name="drawer_settings_title">Ortam Ayarları</string>
     <string name="setting_slideshow_interval">Slayt Süresi</string>

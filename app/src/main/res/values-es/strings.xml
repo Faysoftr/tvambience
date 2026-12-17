@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">TV Ambience</string>
+    <string name="app_name">OmniAtmos</string>
     <string name="brand_tagline">Experiencia 4K de Ambiente y Sonido</string>
     <string name="home_play_hint">Pulsa OK para reproducir</string>
     <string name="home_browse_hint">Usa las flechas del mando para explorar temas</string>
@@ -30,6 +30,42 @@
     <string name="home_settings_subtitle">Configuración predeterminada para todas las escenas</string>
     <string name="home_settings_display_section">Presentación y Pantalla</string>
     <string name="modal_back_close_hint">Cerrar: Atrás</string>
+
+    <string name="home_open_menu">Abrir menú</string>
+    <string name="home_drawer_donate">Apoyar a OmniAtmos</string>
+    <string name="home_drawer_donate_subtitle">Ayúdanos a crear nuevas escenas 4K</string>
+    <string name="donate_modal_title">Apoyar a OmniAtmos</string>
+    <string name="donate_modal_subtitle">Tu aporte voluntario impulsa nuevas escenas 4K, bucles fluidos y música</string>
+    <string name="donate_popular_badge">Popular</string>
+    <string name="donate_tier_small_title">Café Caliente</string>
+    <string name="donate_tier_small_desc">Un pequeño gesto que mantiene vivo nuestro estudio</string>
+    <string name="donate_tier_medium_title">Apoyo Cálido</string>
+    <string name="donate_tier_medium_desc">Ayuda a producir nuevas escenas 4K y música relajante</string>
+    <string name="donate_tier_large_title">Gran Mecenas</string>
+    <string name="donate_tier_large_desc">Gran impulso para nuevos temas, video en bucle y servidores</string>
+    <string name="donate_footer_note">Aporte único opcional vía Google Play • Sin suscripción</string>
+    <string name="donate_supporter_badge">Colaborador</string>
+    <string name="donate_status_connecting">Conectando con Google Play Store...</string>
+    <string name="donate_status_thank_you">¡Muchas gracias por tu generoso apoyo!</string>
+    <string name="donate_status_pending">Pago pendiente. ¡Gracias por apoyar OmniAtmos!</string>
+    <string name="donate_status_cancelled">Contribución cancelada.</string>
+    <string name="donate_status_unavailable">La facturación de Google Play no está disponible ahora.</string>
+    <string name="donate_status_error">No se pudo completar la compra. Inténtalo más tarde.</string>
+
+    <string name="setting_atmospheric_effect">Efecto Atmosférico</string>
+    <string name="player_effect_toggle">Alternar Efecto Atmosférico</string>
+    <string name="player_effect_on_toast">Efecto Atmosférico Activado</string>
+    <string name="player_effect_off_toast">Efecto Atmosférico Desactivado</string>
+    <string name="effect_mode_auto">Automático</string>
+    <string name="effect_mode_off">Desactivado</string>
+    <string name="effect_mode_snow">Nieve</string>
+    <string name="effect_mode_embers">Brasas</string>
+    <string name="effect_mode_rain">Lluvia</string>
+    <string name="effect_mode_petals">Pétalos</string>
+    <string name="effect_mode_sunlight">Luz Solar</string>
+    <string name="effect_mode_dust">Polvo de Sabana</string>
+    <string name="effect_mode_fireflies">Luciérnagas</string>
+    <string name="effect_mode_starlight">Luz Estelar</string>
 
     <string name="badge_video">VÍDEO</string>
     <string name="badge_image">IMAGEN</string>
@@ -77,6 +113,8 @@
     <string name="drawer_volume_percent_fmt">◀ %d%% ▶</string>
     <string name="drawer_tracks_section">Pistas Musicales</string>
     <string name="drawer_volume_off">Desactivado</string>
+    <string name="volume_decrease_desc">Bajar volumen</string>
+    <string name="volume_increase_desc">Subir volumen</string>
 
     <string name="drawer_settings_title">Ajustes de Ambiente</string>
     <string name="setting_slideshow_interval">Intervalo de Presentación</string>
