@@ -5,6 +5,8 @@ enum class AtmosphericVisualEffect {
     EMBERS,
     RAIN,
     PETALS,
+    LEAVES,
+    HEARTS,
     SUNLIGHT_MIST,
     DUST_WIND,
     FIREFLIES,
@@ -18,6 +20,8 @@ enum class AtmosphericEffectMode {
     EMBERS,
     RAIN,
     PETALS,
+    LEAVES,
+    HEARTS,
     SUNLIGHT_MIST,
     DUST_WIND,
     FIREFLIES,
@@ -32,19 +36,23 @@ object AtmosphericEffectResolver {
     ): AtmosphericVisualEffect = when (categoryId.lowercase()) {
         "christmas", "winter_snow" -> AtmosphericVisualEffect.SNOW
         "warm_fire", "volcano" -> AtmosphericVisualEffect.EMBERS
-        "wine_lounge" -> AtmosphericVisualEffect.RAIN
-        "spring_nature", "cute_birds" -> AtmosphericVisualEffect.PETALS
+        "rain", "wine_lounge" -> AtmosphericVisualEffect.RAIN
+        "spring_nature" -> AtmosphericVisualEffect.LEAVES
+        "cute_birds" -> AtmosphericVisualEffect.PETALS
         "sea_summer", "landscapes", "cute_animals", "birds_of_prey",
         "sunset", "clouds", "mountains" -> AtmosphericVisualEffect.SUNLIGHT_MIST
         "wild_predators" -> AtmosphericVisualEffect.DUST_WIND
-        "fantasy_realms", "romantic" -> AtmosphericVisualEffect.FIREFLIES
+        "romantic" -> AtmosphericVisualEffect.HEARTS
+        "fantasy_realms" -> AtmosphericVisualEffect.FIREFLIES
         "space", "solar_system", "dance_party" -> AtmosphericVisualEffect.STARLIGHT
         else -> when (iconKey.uppercase()) {
             "WINTER", "CHRISTMAS" -> AtmosphericVisualEffect.SNOW
             "FIREPLACE", "VOLCANO" -> AtmosphericVisualEffect.EMBERS
-            "WINE" -> AtmosphericVisualEffect.RAIN
-            "NATURE", "SONGBIRD" -> AtmosphericVisualEffect.PETALS
-            "FANTASY", "ROMANTIC" -> AtmosphericVisualEffect.FIREFLIES
+            "RAIN", "WINE" -> AtmosphericVisualEffect.RAIN
+            "NATURE" -> AtmosphericVisualEffect.LEAVES
+            "SONGBIRD" -> AtmosphericVisualEffect.PETALS
+            "ROMANTIC" -> AtmosphericVisualEffect.HEARTS
+            "FANTASY" -> AtmosphericVisualEffect.FIREFLIES
             "SPACE", "SOLAR_SYSTEM", "DANCE" -> AtmosphericVisualEffect.STARLIGHT
             "PREDATOR" -> AtmosphericVisualEffect.DUST_WIND
             else -> AtmosphericVisualEffect.SUNLIGHT_MIST
@@ -62,6 +70,8 @@ object AtmosphericEffectResolver {
         AtmosphericEffectMode.EMBERS -> AtmosphericVisualEffect.EMBERS
         AtmosphericEffectMode.RAIN -> AtmosphericVisualEffect.RAIN
         AtmosphericEffectMode.PETALS -> AtmosphericVisualEffect.PETALS
+        AtmosphericEffectMode.LEAVES -> AtmosphericVisualEffect.LEAVES
+        AtmosphericEffectMode.HEARTS -> AtmosphericVisualEffect.HEARTS
         AtmosphericEffectMode.SUNLIGHT_MIST -> AtmosphericVisualEffect.SUNLIGHT_MIST
         AtmosphericEffectMode.DUST_WIND -> AtmosphericVisualEffect.DUST_WIND
         AtmosphericEffectMode.FIREFLIES -> AtmosphericVisualEffect.FIREFLIES

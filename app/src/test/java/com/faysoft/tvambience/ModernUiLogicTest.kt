@@ -310,8 +310,9 @@ class ModernUiLogicTest {
             "winter_snow" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.SNOW,
             "warm_fire" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.EMBERS,
             "volcano" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.EMBERS,
+            "rain" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.RAIN,
             "wine_lounge" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.RAIN,
-            "spring_nature" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.PETALS,
+            "spring_nature" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.LEAVES,
             "cute_birds" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.PETALS,
             "sea_summer" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.SUNLIGHT_MIST,
             "landscapes" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.SUNLIGHT_MIST,
@@ -322,7 +323,7 @@ class ModernUiLogicTest {
             "mountains" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.SUNLIGHT_MIST,
             "wild_predators" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.DUST_WIND,
             "fantasy_realms" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.FIREFLIES,
-            "romantic" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.FIREFLIES,
+            "romantic" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.HEARTS,
             "space" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.STARLIGHT,
             "solar_system" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.STARLIGHT,
             "dance_party" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.STARLIGHT
@@ -349,6 +350,20 @@ class ModernUiLogicTest {
             com.faysoft.tvambience.ui.player.AtmosphericEffectResolver.resolveVisualEffect(
                 mode = com.faysoft.tvambience.ui.player.AtmosphericEffectMode.SNOW,
                 categoryId = "warm_fire"
+            )
+        )
+        assertEquals(
+            com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.HEARTS,
+            com.faysoft.tvambience.ui.player.AtmosphericEffectResolver.resolveVisualEffect(
+                mode = com.faysoft.tvambience.ui.player.AtmosphericEffectMode.HEARTS,
+                categoryId = "rain"
+            )
+        )
+        assertEquals(
+            com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.LEAVES,
+            com.faysoft.tvambience.ui.player.AtmosphericEffectResolver.resolveVisualEffect(
+                mode = com.faysoft.tvambience.ui.player.AtmosphericEffectMode.LEAVES,
+                categoryId = "romantic"
             )
         )
 

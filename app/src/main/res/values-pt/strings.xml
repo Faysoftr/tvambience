@@ -218,4 +218,10 @@
     <string name="track_uplifting_piano">Piano Elevado</string>
     <string name="track_starlight_piano">Piano Estelar</string>
     <string name="track_evening_jazz">Jazz Noturno</string>
+    <string name="effect_mode_hearts">Corações Flutuantes</string>
+    <string name="effect_mode_leaves">Folhas da Floresta</string>
+    <string name="cat_rain_title">Chuva</string>
+    <string name="cat_rain_subtitle">Gotas no vidro, ruas molhadas e chuvas relaxantes</string>
+    <string name="amb_rain_thunder">Chuva e Trovão</string>
+    <string name="amb_waterfall_stream">Cachoeira e Riacho</string>
 </resources>

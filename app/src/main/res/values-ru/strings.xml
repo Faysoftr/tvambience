@@ -218,4 +218,10 @@
     <string name="track_uplifting_piano">Светлое пианино</string>
     <string name="track_starlight_piano">Звёздное пианино</string>
     <string name="track_evening_jazz">Вечерний джаз</string>
+    <string name="effect_mode_hearts">Парящие сердца</string>
+    <string name="effect_mode_leaves">Лесные листья</string>
+    <string name="cat_rain_title">Дождь</string>
+    <string name="cat_rain_subtitle">Капли на стекле, мокрые улицы и спокойный ливень</string>
+    <string name="amb_rain_thunder">Дождь и гром</string>
+    <string name="amb_waterfall_stream">Водопад и ручей</string>
 </resources>

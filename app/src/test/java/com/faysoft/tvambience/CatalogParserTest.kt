@@ -31,7 +31,7 @@ class CatalogParserTest {
         assertTrue("catalog.json must exist", catalogFile.exists())
 
         val catalog = CatalogParser.parse(catalogFile.readText(Charsets.UTF_8))
-        assertEquals(20, catalog.categories.size)
+        assertEquals(21, catalog.categories.size)
 
         val christmas = catalog.categories.firstOrNull { it.id == "christmas" }
         assertNotNull("christmas category must exist", christmas)
@@ -53,7 +53,7 @@ class CatalogParserTest {
         assertNotNull("landscapes category must exist", landscapes)
         assertTrue((landscapes?.scenes?.size ?: 0) >= 10)
 
-        for (newCatId in listOf("space", "solar_system", "volcano", "sunset", "clouds", "mountains")) {
+        for (newCatId in listOf("space", "solar_system", "volcano", "sunset", "clouds", "mountains", "rain")) {
             val cat = catalog.categories.firstOrNull { it.id == newCatId }
             assertNotNull("$newCatId category must exist", cat)
             assertTrue("$newCatId must have >= 10 scenes", (cat?.scenes?.size ?: 0) >= 10)
@@ -64,7 +64,7 @@ class CatalogParserTest {
         }
 
         val allScenes = catalog.categories.flatMap { it.scenes }
-        assertTrue("Expected at least 207 scenes", allScenes.size >= 207)
+        assertTrue("Expected at least 217 scenes", allScenes.size >= 217)
         assertTrue(allScenes.all { it.visualType == VisualType.IMAGE || it.visualType == VisualType.VIDEO })
 
         for (scene in allScenes) {

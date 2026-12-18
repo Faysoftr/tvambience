@@ -32,7 +32,8 @@ object HomeCatalogOrganizer {
         "landscapes",
         "sunset",
         "clouds",
-        "mountains"
+        "mountains",
+        "rain"
     )
 
     private val animalsIds = setOf(
@@ -57,7 +58,8 @@ object HomeCatalogOrganizer {
         "space",
         "solar_system",
         "fantasy_realms",
-        "sunset"
+        "sunset",
+        "rain"
     )
 
     private val daytimeCategoryIds = setOf(

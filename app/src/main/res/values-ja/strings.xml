@@ -218,4 +218,10 @@
     <string name="track_uplifting_piano">澄みわたるピアノ</string>
     <string name="track_starlight_piano">星空ピアノ</string>
     <string name="track_evening_jazz">夜のジャズ</string>
+    <string name="effect_mode_hearts">舞うハート</string>
+    <string name="effect_mode_leaves">森の木の葉</string>
+    <string name="cat_rain_title">雨</string>
+    <string name="cat_rain_subtitle">窓の雨粒、濡れた夜の通り、心地よい雨音</string>
+    <string name="amb_rain_thunder">雨と雷鳴</string>
+    <string name="amb_waterfall_stream">滝とせせらぎ</string>
 </resources>

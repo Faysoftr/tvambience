@@ -218,4 +218,10 @@
     <string name="track_uplifting_piano">उमंग पियानो</string>
     <string name="track_starlight_piano">तारों भरा पियानो</string>
     <string name="track_evening_jazz">संध्या जैज़</string>
+    <string name="effect_mode_hearts">तैरते दिल</string>
+    <string name="effect_mode_leaves">जंगल की पत्तियां</string>
+    <string name="cat_rain_title">बारिश</string>
+    <string name="cat_rain_subtitle">कांच पर बूंदें, भीगी रात की सड़कें और सुकून भरी फुहार</string>
+    <string name="amb_rain_thunder">बारिश और गड़गड़ाहट</string>
+    <string name="amb_waterfall_stream">झरना और धारा</string>
 </resources>

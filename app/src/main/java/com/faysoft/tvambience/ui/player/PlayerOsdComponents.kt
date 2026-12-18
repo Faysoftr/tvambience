@@ -1789,6 +1789,8 @@ internal fun atmosphericEffectModeLabel(mode: AtmosphericEffectMode): String = w
     AtmosphericEffectMode.EMBERS -> stringResource(R.string.effect_mode_embers)
     AtmosphericEffectMode.RAIN -> stringResource(R.string.effect_mode_rain)
     AtmosphericEffectMode.PETALS -> stringResource(R.string.effect_mode_petals)
+    AtmosphericEffectMode.LEAVES -> stringResource(R.string.effect_mode_leaves)
+    AtmosphericEffectMode.HEARTS -> stringResource(R.string.effect_mode_hearts)
     AtmosphericEffectMode.SUNLIGHT_MIST -> stringResource(R.string.effect_mode_sunlight)
     AtmosphericEffectMode.DUST_WIND -> stringResource(R.string.effect_mode_dust)
     AtmosphericEffectMode.FIREFLIES -> stringResource(R.string.effect_mode_fireflies)

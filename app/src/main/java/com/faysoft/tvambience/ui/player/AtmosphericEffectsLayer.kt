@@ -17,12 +17,14 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.withTransform
 import androidx.compose.ui.graphics.lerp
 import androidx.compose.ui.unit.dp
 import kotlin.math.PI
+import kotlin.math.abs
 import kotlin.math.cos
 import kotlin.math.sin
 import kotlin.random.Random
@@ -63,6 +65,8 @@ fun AtmosphericEffectsLayer(
     if (renderEffect == null || layerAlpha <= 0.005f) return
 
     val seeds = remember(renderEffect) { generateSeeds(renderEffect) }
+    val heartUnitPath = remember { buildHeartUnitPath() }
+    val leafUnitPath = remember { buildLeafUnitPath() }
     var elapsedSec by remember(renderEffect) { mutableFloatStateOf(0f) }
 
     LaunchedEffect(renderEffect, isPlaying) {
@@ -85,6 +89,8 @@ fun AtmosphericEffectsLayer(
             AtmosphericVisualEffect.EMBERS -> drawEmbers(seeds, elapsedSec, accent, layerAlpha)
             AtmosphericVisualEffect.RAIN -> drawRain(seeds, elapsedSec, layerAlpha)
             AtmosphericVisualEffect.PETALS -> drawPetals(seeds, elapsedSec, accent, layerAlpha)
+            AtmosphericVisualEffect.LEAVES -> drawLeaves(seeds, elapsedSec, layerAlpha, leafUnitPath)
+            AtmosphericVisualEffect.HEARTS -> drawHearts(seeds, elapsedSec, accent, layerAlpha, heartUnitPath)
             AtmosphericVisualEffect.SUNLIGHT_MIST -> drawSunlightMist(seeds, elapsedSec, layerAlpha)
             AtmosphericVisualEffect.DUST_WIND -> drawDustWind(seeds, elapsedSec, accent, layerAlpha)
             AtmosphericVisualEffect.FIREFLIES -> drawFireflies(seeds, elapsedSec, accent, layerAlpha)
@@ -98,8 +104,10 @@ private fun generateSeeds(effect: AtmosphericVisualEffect): List<ParticleSeed> {
     val count = when (effect) {
         AtmosphericVisualEffect.SNOW -> 74
         AtmosphericVisualEffect.EMBERS -> 58
-        AtmosphericVisualEffect.RAIN -> 80
+        AtmosphericVisualEffect.RAIN -> 120
         AtmosphericVisualEffect.PETALS -> 42
+        AtmosphericVisualEffect.LEAVES -> 46
+        AtmosphericVisualEffect.HEARTS -> 38
         AtmosphericVisualEffect.SUNLIGHT_MIST -> 44
         AtmosphericVisualEffect.DUST_WIND -> 54
         AtmosphericVisualEffect.FIREFLIES -> 34
@@ -138,10 +146,10 @@ private fun generateSeeds(effect: AtmosphericVisualEffect): List<ParticleSeed> {
             AtmosphericVisualEffect.RAIN -> ParticleSeed(
                 x0 = rng.nextFloat(),
                 y0 = rng.nextFloat(),
-                speedX = 0.095f + layer * 0.02f,
-                speedY = 0.62f + layer * 0.18f + rng.nextFloat() * 0.18f,
-                sizeDp = 14f + layer * 7f + rng.nextFloat() * 6f,
-                baseAlpha = 0.11f + layer * 0.055f + rng.nextFloat() * 0.04f,
+                speedX = 0.105f + layer * 0.024f,
+                speedY = 0.68f + layer * 0.22f + rng.nextFloat() * 0.20f,
+                sizeDp = 16f + layer * 9f + rng.nextFloat() * 8f,
+                baseAlpha = 0.18f + layer * 0.09f + rng.nextFloat() * 0.08f,
                 phase = rng.nextFloat(),
                 swayAmp = 0f,
                 swayFreq = 0f,
@@ -159,6 +167,32 @@ private fun generateSeeds(effect: AtmosphericVisualEffect): List<ParticleSeed> {
                 swayAmp = 0.018f + rng.nextFloat() * 0.022f,
                 swayFreq = 0.7f + rng.nextFloat() * 0.7f,
                 variant = idx % 4
+            )
+
+            AtmosphericVisualEffect.LEAVES -> ParticleSeed(
+                x0 = rng.nextFloat(),
+                y0 = rng.nextFloat(),
+                speedX = 0.018f + rng.nextFloat() * 0.024f,
+                speedY = 0.032f + layer * 0.014f + rng.nextFloat() * 0.012f,
+                sizeDp = 8.0f + layer * 2.5f + rng.nextFloat() * 2.5f,
+                baseAlpha = 0.42f + layer * 0.10f + rng.nextFloat() * 0.16f,
+                phase = rng.nextFloat() * (2f * PI.toFloat()),
+                swayAmp = 0.018f + rng.nextFloat() * 0.022f,
+                swayFreq = 0.65f + rng.nextFloat() * 0.75f,
+                variant = idx % 6
+            )
+
+            AtmosphericVisualEffect.HEARTS -> ParticleSeed(
+                x0 = rng.nextFloat(),
+                y0 = rng.nextFloat(),
+                speedX = (rng.nextFloat() - 0.5f) * 0.010f,
+                speedY = -(0.028f + layer * 0.015f + rng.nextFloat() * 0.014f),
+                sizeDp = 6.5f + layer * 2.6f + rng.nextFloat() * 2.8f,
+                baseAlpha = 0.36f + layer * 0.10f + rng.nextFloat() * 0.16f,
+                phase = rng.nextFloat() * (2f * PI.toFloat()),
+                swayAmp = 0.014f + rng.nextFloat() * 0.018f,
+                swayFreq = 0.55f + rng.nextFloat() * 0.65f,
+                variant = idx % 5
             )
 
             AtmosphericVisualEffect.SUNLIGHT_MIST -> ParticleSeed(
@@ -292,23 +326,146 @@ private fun DrawScope.drawRain(
 ) {
     val w = size.width
     val h = size.height
-    val rainTint = Color(0xFFD2E4FF)
+    val rainTint = Color(0xFFDCEBFF)
 
     for (s in seeds) {
         val xFrac = wrap01(s.x0 + s.speedX * elapsedSec)
         val yFrac = wrap01(s.y0 + s.speedY * elapsedSec)
         val lenPx = s.sizeDp.dp.toPx()
         val start = Offset(xFrac * w, yFrac * h)
-        val end = Offset(start.x + lenPx * 0.20f, start.y + lenPx)
+        val end = Offset(start.x + lenPx * 0.18f, start.y + lenPx)
         val alpha = (s.baseAlpha * layerAlpha).coerceIn(0f, 1f)
 
         drawLine(
             color = rainTint.copy(alpha = alpha),
             start = start,
             end = end,
-            strokeWidth = (1.1f + s.variant * 0.25f).dp.toPx(),
+            strokeWidth = (1.2f + s.variant * 0.35f).dp.toPx(),
             cap = StrokeCap.Round
         )
+    }
+}
+
+private fun buildHeartUnitPath(): Path = Path().apply {
+    // Symmetrical smooth heart centered around (0, 0), spanning approx -1..1
+    moveTo(0f, 0.88f)
+    cubicTo(-0.22f, 0.68f, -1.0f, 0.18f, -1.0f, -0.34f)
+    cubicTo(-1.0f, -0.78f, -0.62f, -0.96f, -0.28f, -0.82f)
+    cubicTo(-0.10f, -0.74f, 0f, -0.56f, 0f, -0.44f)
+    cubicTo(0f, -0.56f, 0.10f, -0.74f, 0.28f, -0.82f)
+    cubicTo(0.62f, -0.96f, 1.0f, -0.78f, 1.0f, -0.34f)
+    cubicTo(1.0f, 0.18f, 0.22f, 0.68f, 0f, 0.88f)
+    close()
+}
+
+private fun buildLeafUnitPath(): Path = Path().apply {
+    // Pointed botanical leaf centered around (0, 0), spanning -1..1 in X and -0.52..0.52 in Y
+    moveTo(-1.0f, 0f)
+    cubicTo(-0.45f, -0.56f, 0.38f, -0.52f, 1.0f, 0f)
+    cubicTo(0.38f, 0.52f, -0.45f, 0.56f, -1.0f, 0f)
+    close()
+}
+
+private fun DrawScope.drawHearts(
+    seeds: List<ParticleSeed>,
+    elapsedSec: Float,
+    accent: Color,
+    layerAlpha: Float,
+    unitPath: Path
+) {
+    val w = size.width
+    val h = size.height
+    val palette = listOf(
+        Color(0xFFFF4D79),
+        Color(0xFFFF7597),
+        Color(0xFFFF9EB5),
+        Color(0xFFFFC2D1),
+        lerp(Color(0xFFFF6B8B), accent, 0.25f)
+    )
+
+    for (s in seeds) {
+        val yFrac = wrap01(s.y0 + s.speedY * elapsedSec)
+        val xFrac = wrap01(s.x0 + s.speedX * elapsedSec + sin(elapsedSec * s.swayFreq + s.phase) * s.swayAmp)
+        val topFade = (yFrac / 0.18f).coerceIn(0f, 1f)
+        val bottomFade = ((1f - yFrac) / 0.12f).coerceIn(0f, 1f)
+        val pulse = 0.82f + 0.18f * sin(elapsedSec * (s.swayFreq * 1.9f) + s.phase)
+        val alpha = (s.baseAlpha * topFade * bottomFade * pulse * layerAlpha).coerceIn(0f, 1f)
+        if (alpha <= 0.01f) continue
+
+        val cx = xFrac * w
+        val cy = yFrac * h
+        val r = s.sizeDp.dp.toPx() * (0.94f + 0.08f * pulse)
+        val tiltDeg = sin(elapsedSec * (s.swayFreq * 1.1f) + s.phase) * 16f
+        val baseColor = palette[s.variant % palette.size]
+
+        drawCircle(
+            color = baseColor.copy(alpha = alpha * 0.18f),
+            radius = r * 1.9f,
+            center = Offset(cx, cy)
+        )
+        withTransform({
+            translate(left = cx, top = cy)
+            rotate(degrees = tiltDeg, pivot = Offset.Zero)
+            scale(scaleX = r, scaleY = r, pivot = Offset.Zero)
+        }) {
+            drawPath(
+                path = unitPath,
+                color = baseColor.copy(alpha = alpha)
+            )
+        }
+    }
+}
+
+private fun DrawScope.drawLeaves(
+    seeds: List<ParticleSeed>,
+    elapsedSec: Float,
+    layerAlpha: Float,
+    unitPath: Path
+) {
+    val w = size.width
+    val h = size.height
+    val palette = listOf(
+        Color(0xFF40916C),
+        Color(0xFF52B788),
+        Color(0xFF74C69D),
+        Color(0xFF95D5B2),
+        Color(0xFFD4A351),
+        Color(0xFFE09F3E)
+    )
+
+    for (s in seeds) {
+        val xFrac = wrap01(s.x0 + s.speedX * elapsedSec + sin(elapsedSec * s.swayFreq + s.phase) * s.swayAmp)
+        val yFrac = wrap01(s.y0 + s.speedY * elapsedSec)
+        val topFade = (yFrac / 0.08f).coerceIn(0f, 1f)
+        val bottomFade = ((1f - yFrac) / 0.10f).coerceIn(0f, 1f)
+        val alpha = (s.baseAlpha * topFade * bottomFade * layerAlpha).coerceIn(0f, 1f)
+        if (alpha <= 0.01f) continue
+
+        val cx = xFrac * w
+        val cy = yFrac * h
+        val r = s.sizeDp.dp.toPx()
+        val flutter = 0.48f + 0.52f * abs(cos(elapsedSec * (s.swayFreq * 1.6f) + s.phase))
+        val angleDeg = (elapsedSec * (26f + s.variant * 5f) + s.phase * 57f) + sin(elapsedSec * 1.3f + s.phase) * 32f
+        val baseColor = palette[s.variant % palette.size]
+        val veinColor = lerp(baseColor, Color(0xFFFFF8E6), 0.38f).copy(alpha = alpha * 0.65f)
+
+        withTransform({
+            translate(left = cx, top = cy)
+            rotate(degrees = angleDeg, pivot = Offset.Zero)
+            scale(scaleX = r, scaleY = r * flutter, pivot = Offset.Zero)
+        }) {
+            drawPath(
+                path = unitPath,
+                color = baseColor.copy(alpha = alpha)
+            )
+            drawLine(
+                color = veinColor,
+                start = Offset(-0.82f, 0f),
+                end = Offset(0.76f, 0f),
+                strokeWidth = 0.07f,
+                cap = StrokeCap.Round
+            )
+        }
     }
 }
 

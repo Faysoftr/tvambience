@@ -218,4 +218,10 @@
     <string name="track_uplifting_piano">Soaring Piano</string>
     <string name="track_starlight_piano">Starlight Piano</string>
     <string name="track_evening_jazz">Evening Jazz</string>
+    <string name="effect_mode_hearts">Floating Hearts</string>
+    <string name="effect_mode_leaves">Forest Leaves</string>
+    <string name="cat_rain_title">Rain</string>
+    <string name="cat_rain_subtitle">Raindrops on glass, wet night streets, and soothing downpours</string>
+    <string name="amb_rain_thunder">Rain &amp; Thunder</string>
+    <string name="amb_waterfall_stream">Waterfall &amp; Stream</string>
 </resources>

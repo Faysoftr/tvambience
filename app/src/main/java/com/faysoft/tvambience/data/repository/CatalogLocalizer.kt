@@ -28,7 +28,8 @@ object CatalogLocalizer {
         "volcano" to (R.string.cat_volcano_title to R.string.cat_volcano_subtitle),
         "sunset" to (R.string.cat_sunset_title to R.string.cat_sunset_subtitle),
         "clouds" to (R.string.cat_clouds_title to R.string.cat_clouds_subtitle),
-        "mountains" to (R.string.cat_mountains_title to R.string.cat_mountains_subtitle)
+        "mountains" to (R.string.cat_mountains_title to R.string.cat_mountains_subtitle),
+        "rain" to (R.string.cat_rain_title to R.string.cat_rain_subtitle)
     )
 
     private val ambienceLabelMap: Map<String, Int> = mapOf(
@@ -51,7 +52,9 @@ object CatalogLocalizer {
         "Sakin Gece" to R.string.amb_calm_night,
         "Sıcak Ortam" to R.string.amb_warm_ambience,
         "Vahşi Rüzgar" to R.string.amb_wild_wind,
+        "Yağmur & Gök Gürültüsü" to R.string.amb_rain_thunder,
         "Zirve Rüzgarı" to R.string.amb_summit_wind,
+        "Şelale & Dere" to R.string.amb_waterfall_stream,
         "Şömine & Kış" to R.string.amb_fireplace_winter
     )
 

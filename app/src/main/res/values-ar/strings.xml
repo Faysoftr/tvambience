@@ -218,4 +218,10 @@
     <string name="track_uplifting_piano">بيانو مشرق</string>
     <string name="track_starlight_piano">بيانو النجوم</string>
     <string name="track_evening_jazz">جاز المساء</string>
+    <string name="effect_mode_hearts">قلوب متطايرة</string>
+    <string name="effect_mode_leaves">أوراق الغابة</string>
+    <string name="cat_rain_title">مطر</string>
+    <string name="cat_rain_subtitle">قطرات على الزجاج وشوارع مبللة وزخات مطر هادئة</string>
+    <string name="amb_rain_thunder">مطر ورعد</string>
+    <string name="amb_waterfall_stream">شلال وجدول</string>
 </resources>

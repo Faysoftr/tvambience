@@ -218,4 +218,10 @@
     <string name="track_uplifting_piano">Piano Celestial</string>
     <string name="track_starlight_piano">Piano Estelar</string>
     <string name="track_evening_jazz">Jazz Nocturno</string>
+    <string name="effect_mode_hearts">Corazones Flotantes</string>
+    <string name="effect_mode_leaves">Hojas del Bosque</string>
+    <string name="cat_rain_title">Lluvia</string>
+    <string name="cat_rain_subtitle">Gotas en el cristal, calles húmedas y lluvia serena</string>
+    <string name="amb_rain_thunder">Lluvia y Truenos</string>
+    <string name="amb_waterfall_stream">Cascada y Arroyo</string>
 </resources>

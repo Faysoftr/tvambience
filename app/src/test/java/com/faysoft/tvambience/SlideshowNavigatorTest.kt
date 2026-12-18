@@ -21,7 +21,7 @@ class SlideshowNavigatorTest {
     @Test
     fun imageScenesInCategory_staysIsolatedPerCategory() {
         val catalog = loadCatalog()
-        assertEquals(20, catalog.categories.size)
+        assertEquals(21, catalog.categories.size)
         for (cat in catalog.categories) {
             val images = SlideshowNavigator.imageScenesInCategory(catalog, cat.id)
             assertTrue(images.isNotEmpty())
@@ -45,7 +45,8 @@ class SlideshowNavigatorTest {
             "volcano",
             "sunset",
             "clouds",
-            "mountains"
+            "mountains",
+            "rain"
         )) {
             val images = SlideshowNavigator.imageScenesInCategory(catalog, categoryId)
             assertTrue("$categoryId must have >= 3 images", images.size >= 3)

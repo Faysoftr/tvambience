@@ -218,4 +218,10 @@
     <string name="track_uplifting_piano">Weites Klavier</string>
     <string name="track_starlight_piano">Sternenklavier</string>
     <string name="track_evening_jazz">Abendjazz</string>
+    <string name="effect_mode_hearts">Schwebende Herzen</string>
+    <string name="effect_mode_leaves">Waldblätter</string>
+    <string name="cat_rain_title">Regen</string>
+    <string name="cat_rain_subtitle">Tropfen am Glas, nasse Straßen und ruhige Schauer</string>
+    <string name="amb_rain_thunder">Regen &amp; Donner</string>
+    <string name="amb_waterfall_stream">Wasserfall &amp; Bach</string>
 </resources>

@@ -218,4 +218,10 @@
     <string name="track_uplifting_piano">Piano Céleste</string>
     <string name="track_starlight_piano">Piano Étoilé</string>
     <string name="track_evening_jazz">Jazz du Soir</string>
+    <string name="effect_mode_hearts">Cœurs Flottants</string>
+    <string name="effect_mode_leaves">Feuilles de Forêt</string>
+    <string name="cat_rain_title">Pluie</string>
+    <string name="cat_rain_subtitle">Gouttes sur la vitre, rues mouillées et averses apaisantes</string>
+    <string name="amb_rain_thunder">Pluie et Tonnerre</string>
+    <string name="amb_waterfall_stream">Cascade et Ruisseau</string>
 </resources>

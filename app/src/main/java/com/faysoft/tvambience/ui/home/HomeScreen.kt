@@ -70,6 +70,7 @@ import androidx.compose.material.icons.rounded.Settings
 import androidx.compose.material.icons.rounded.Terrain
 import androidx.compose.material.icons.rounded.Videocam
 import androidx.compose.material.icons.rounded.VolunteerActivism
+import androidx.compose.material.icons.rounded.WaterDrop
 import androidx.compose.material.icons.rounded.Waves
 import androidx.compose.material.icons.rounded.WbTwilight
 import androidx.compose.material.icons.rounded.Whatshot
@@ -1499,6 +1500,7 @@ private fun categoryIcon(key: String): ImageVector = when (key.uppercase()) {
     "SUNSET" -> Icons.Rounded.WbTwilight
     "CLOUDS" -> Icons.Rounded.Cloud
     "MOUNTAINS" -> Icons.Rounded.Terrain
+    "RAIN" -> Icons.Rounded.WaterDrop
     "CLOCK" -> Icons.Rounded.History
     else -> Icons.Rounded.Fireplace
 }

@@ -218,4 +218,10 @@
     <string name="track_uplifting_piano">Yüksek Piyano</string>
     <string name="track_starlight_piano">Yıldız Piyanosu</string>
     <string name="track_evening_jazz">Akşam Cazı</string>
+    <string name="effect_mode_hearts">Uçuşan Kalpler</string>
+    <string name="effect_mode_leaves">Orman Yaprakları</string>
+    <string name="cat_rain_title">Yağmur</string>
+    <string name="cat_rain_subtitle">Camda yağmur damlaları, ıslak sokaklar ve dingin sağanak sesleri</string>
+    <string name="amb_rain_thunder">Yağmur &amp; Gök Gürültüsü</string>
+    <string name="amb_waterfall_stream">Şelale &amp; Dere</string>
 </resources>

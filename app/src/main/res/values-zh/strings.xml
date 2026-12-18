@@ -218,4 +218,10 @@
     <string name="track_uplifting_piano">明朗钢琴</string>
     <string name="track_starlight_piano">星光钢琴</string>
     <string name="track_evening_jazz">夜晚爵士</string>
+    <string name="effect_mode_hearts">飘浮爱心</string>
+    <string name="effect_mode_leaves">森林落叶</string>
+    <string name="cat_rain_title">雨景</string>
+    <string name="cat_rain_subtitle">窗上雨滴、湿润夜街与舒缓雨声</string>
+    <string name="amb_rain_thunder">雨声与雷鸣</string>
+    <string name="amb_waterfall_stream">瀑布与溪流</string>
 </resources>
