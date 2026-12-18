@@ -36,6 +36,7 @@
     <string name="home_drawer_donate_subtitle">新しい4Kシーン制作を支援</string>
     <string name="donate_modal_title">OmniAtmosを応援</string>
     <string name="donate_modal_subtitle">任意のサポートは新しい4Kシーンや映像ループ、音楽の制作に役立ちます</string>
+    <string name="donate_free_app_message">当アプリは完全無料です。皆様のご寄付とご支援は OmniAtmos の継続的な開発にとって非常に大切です。心より感謝申し上げます！</string>
     <string name="donate_popular_badge">人気</string>
     <string name="donate_tier_small_title">温かいコーヒー</string>
     <string name="donate_tier_small_desc">アンビエントスタジオを続けるためのささやかな応援</string>
@@ -167,8 +168,16 @@
     <string name="cat_landscapes_subtitle">実写2Kの山々、湖、滝と大自然パノラマ</string>
     <string name="cat_space_title">宇宙＆コスモス</string>
     <string name="cat_space_subtitle">銀河、星雲、天の川と深宇宙の神秘</string>
+    <string name="cat_solar_system_title">太陽系</string>
+    <string name="cat_solar_system_subtitle">太陽、地球、月、火星、土星など壮大な惑星たちの絶景</string>
     <string name="cat_volcano_title">火山＆溶岩</string>
     <string name="cat_volcano_subtitle">灼熱の溶岩流、火口と大自然の炎の力</string>
+    <string name="cat_sunset_title">サンセット</string>
+    <string name="cat_sunset_subtitle">黄金の地平線、茜色の空、穏やかな夕暮れ</string>
+    <string name="cat_clouds_title">雲と空</string>
+    <string name="cat_clouds_subtitle">流れる雲、柔らかな陽光、静かな天空の景色</string>
+    <string name="cat_mountains_title">山々</string>
+    <string name="cat_mountains_subtitle">雄大な峰々、アルプスの渓谷、壮観な山のパノラマ</string>
 
     <!-- Ambience Sound Labels -->
     <string name="amb_fire_crackle">焚き火の音</string>

@@ -1,164 +1,830 @@
 {
-  "yilbasi_noel_01_somine_ve_agac": ["圣诞树与壁炉", "点亮的松树、石砌壁炉与窗外飘雪相伴的温馨圣诞夜"],
-  "yilbasi_noel_02_karli_yilbasi_koyu": ["雪中圣诞村", "蓝色暮色下的巨型圣诞树与灯火通明的木屋市集"],
-  "yilbasi_noel_03_pencereden_kar_ve_isik": ["节日之窗与飘雪", "松枝花环与金色灯光映衬下窗外静谧的冰雪森林"],
-  "yilbasi_noel_04_kuzey_kutbu_kulubesi": ["北极木屋", "松林深处装饰着金色节日彩灯的雪覆原木小屋"],
-  "yilbasi_noel_05_altin_yilbasi_sofrasi": ["金色节日灯影", "红金蜡烛、松枝与柔和的圣诞树光斑相映成趣"],
-  "yilbasi_noel_06_yilbasi_havai_fisek": ["新年烟花之夜", "午夜金色烟花在积雪覆地的湖畔小镇上空绽放"],
-  "yilbasi_noel_07_isikli_dev_agac": ["璀璨圣诞树", "挂满数百盏温暖金灯的宏伟节日松树闪耀夜空"],
-  "yilbasi_noel_08_kardan_adam_isiklari": ["雪人与温暖光斑", "在温馨节日灯光前露出灿烂笑容的可爱雪人"],
-  "yilbasi_noel_09_karli_gece_agaci": ["雪夜公园圣诞树", "积雪覆盖的夜色公园里亮起璀璨灯光的圣诞树"],
-  "yilbasi_noel_10_suslu_yilbasi_bokeh": ["红球装饰与松枝", "翠绿松枝间闪耀的经典红色圣诞装饰球"],
-  "warm_fire_01": ["石炉暖火", "木屋山庄里熊熊燃烧的橡木余烬与温暖火焰"],
-  "warm_fire_02": ["星空篝火", "松林空地上繁星之下噼啪燃烧的宁静篝火"],
-  "sicak_ve_somine_01_iskandinav_evi": ["北欧壁炉客厅", "冬夜里石砌壁炉火光与烛影照亮的温暖木质客厅"],
-  "sicak_ve_somine_02_mum_kosesi": ["暖光烛影角落", "质朴木质壁炉旁金色散景与柔和温暖的烛光"],
-  "sicak_ve_somine_03_col_kamp_atesi": ["沙漠峡谷篝火", "银河之下照亮红砂岩峡谷岩壁的温暖营火"],
-  "sicak_ve_somine_04_kutuphane_sominesi": ["书房壁炉", "实木书架、皮质沙发与大理石壁炉旁的静谧夜晚"],
-  "sicak_ve_somine_05_modern_cam_somine": ["现代玻璃壁炉", "雨夜城市灯火前透过玻璃舞动的现代壁炉火焰"],
-  "sicak_ve_somine_06_alevli_somine": ["跃动壁炉火光", "深色木柴间噼啪作响、欢快跳跃的温暖火焰"],
-  "sicak_ve_somine_07_orman_kamp_atesi": ["林间篝火", "夜幕降临时在高大林木间平静燃烧的森林营火"],
-  "sicak_ve_somine_08_ahsap_kulube_soba": ["木屋烧柴火炉", "温暖木屋里透过炉窗映出跳动火光的经典铁炉"],
-  "winter_snow_01": ["雪山木屋", "蓝色黄昏飘落的雪花与温暖窗户透出的金色灯光"],
-  "kis_ve_kar_01_kuzey_isiklari": ["极光与冰湖", "雪峰环绕的冰封湖面上倒映着翡翠与紫色北极光"],
-  "kis_ve_kar_02_pencereden_kar": ["窗外飞雪", "从温暖木屋望向暮色中银装素裹的雪夜森林"],
-  "kis_ve_kar_03_karli_koy_fenerleri": ["雪林石灯", "积雪覆盖的静谧雪松林小径旁散发暖光的石灯笼"],
-  "kis_ve_kar_04_buzlu_alp_golu": ["冬日阿尔卑斯湖晨曦", "日出时分如镜冰湖清晰倒映着粉霞雪峰"],
-  "kis_ve_kar_05_buz_magarasi": ["蓝色冰洞", "冰岛冰川洞穴里半透明的青绿光芒与晶莹冰拱"],
-  "kis_ve_kar_06_karli_dag_koyu": ["雪山村落黄昏", "暮色降临时雪山脚下亮起温暖灯火的木屋村庄"],
-  "kis_ve_kar_07_fiyort_alacakaranlik": ["挪威峡湾冬夜", "陡峭雪崖间如镜海水上微微晃动的峡湾灯影"],
-  "kis_ve_kar_08_gece_parlayan_kulube": ["雪夜发光木屋", "白雪皑皑的夜色林海中散发金光的温馨小屋"],
-  "kis_ve_kar_09_karli_vadi_koyu": ["雪谷山村", "被覆雪松林与巍峨雪峰环抱的静谧冬日山村"],
-  "sea_summer_01": ["地中海金色日落", "温暖夕阳的金色光芒轻抚着宁静的岩石海湾"],
-  "sea_summer_02": ["碧绿热带泻湖", "洁白沙滩、摇曳椰影与清澈透亮的绿松石海水"],
-  "sea_summer_03": ["月夜海面", "星光夏夜里温柔海浪上泛起的银色月光涟漪"],
-  "deniz_ve_yaz_01_biyoluminesans_kumsal": ["星夜蓝眼泪海滩", "夏夜星空下闪烁着梦幻蓝色微光的平静海浪"],
-  "deniz_ve_yaz_02_ege_koyu_terasi": ["爱琴海湾与三角梅", "粉红三角梅环绕的石砌露台俯瞰蔚蓝爱琴海湾"],
-  "deniz_ve_yaz_03_deniz_feneri_gun_batimi": ["日落灯塔", "夕阳红霞中悬崖尽头向海面投射光芒的白色灯塔"],
-  "deniz_ve_yaz_04_maldivler_iskelesi": ["热带海上木栈桥", "粉彩清晨中伸向玻璃般平静绿松石泻湖的木桥"],
-  "deniz_ve_yaz_05_altin_saat_kumsali": ["金色时刻海浪", "在日落余晖的温暖色彩中轻拍岸边的夏日光波"],
-  "deniz_ve_yaz_06_mor_gok_dalgalar": ["紫霞天际与海岸", "粉紫暮云映照下闪烁柔和微光的宁静海滨沙滩"],
-  "deniz_ve_yaz_07_palmiye_gun_batimi": ["椰林与热带日落", "热带海滩绚丽晚霞前优雅舒展的棕榈树剪影"],
-  "spring_nature_01": ["雨后翠绿森林", "晨光穿透青苔林木与林间溪流升起的薄雾"],
-  "bahar_ve_doga_01_kiraz_cicekleri": ["樱花池塘", "明镜池畔在柔和春日金光中盛开的浪漫樱花树"],
-  "bahar_ve_doga_02_lavanta_tarlasi": ["普罗旺斯薰衣草日落", "普罗旺斯山丘间伸向金色夕阳的紫色薰衣草田"],
-  "bahar_ve_doga_03_bambu_ormani": ["薄雾竹林", "金色晨光穿过高耸翠绿竹林洒在青苔小径之上"],
-  "bahar_ve_doga_04_zumrut_selale": ["翡翠瀑布泻湖", "蕨草春花环绕间飞泻入澄澈绿松石水潭的瀑布"],
-  "bahar_ve_doga_05_nilufer_goleti": ["睡莲清晨池塘", "垂柳枝下铺满粉色睡莲的静谧春日池塘"],
-  "bahar_ve_doga_06_cicekli_yayla": ["繁花高山草甸", "薄雾青山脚下铺满五彩野花的生机春日高原"],
-  "bahar_ve_doga_07_yosunlu_dere": ["青苔森林溪流", "翠绿森林中轻柔流淌过绿苔石块的丝滑春溪"],
-  "bahar_ve_doga_08_cicek_tarlasi_gun_batimi": ["花田日落", "温暖春夜里被金色夕阳温柔点亮的缤纷花海"],
-  "bahar_ve_doga_09_lale_bahcesi_sabah": ["晨光郁金香花园", "沐浴在温暖清晨阳光中的娇艳粉色郁金香园"],
-  "wine_lounge_01": ["红酒与雨夜城市", "雨滴窗旁烛光摇曳的红酒杯与璀璨夜色都市灯火"],
-  "sarap_ve_lounge_01_toskana_mahzeni": ["托斯卡纳石砌酒窖", "古老石窖内暖琥珀壁灯照耀下的陈年橡木酒桶"],
-  "sarap_ve_lounge_02_caz_kulubu": ["微醺爵士俱乐部", "丝绒沙发、温暖舞台射灯与静谧优雅的三角钢琴角"],
-  "sarap_ve_lounge_03_speakeasy_kose": ["琥珀复古酒吧角", "爱迪生暖灯泡、真皮沙发与胡桃木桌上的醒酒器"],
-  "sarap_ve_lounge_04_bag_evi_aksami": ["酒庄暮色红酒", "夕阳下俯瞰托斯卡纳葡萄园的烛光石头露台"],
-  "sarap_ve_lounge_05_penthouse_yagmur": ["雨夜顶层酒廊", "雨湿落地窗外城市霓虹与室内摇曳的烛光酒杯"],
-  "sarap_ve_lounge_06_plak_kosesi": ["黑胶唱片与红酒角", "温暖电子管功放、旋转黑胶唱片与柔和琥珀氛围"],
-  "sarap_ve_lounge_07_yagmurlu_kafe": ["雨夜街角咖啡馆", "黄铜吊灯映暖的咖啡馆，窗外路灯在雨中微漾"],
-  "sarap_ve_lounge_08_mese_fici_mahzeni": ["幽暗橡木桶酒窖", "柔和微光下整齐排列的传统木质葡萄酒酿造桶"],
-  "sarap_ve_lounge_09_mum_isigi_sarap_sofrasi": ["烛光夜宴酒桌", "暮色微光下精致酒杯、水晶醒酒器与跳动烛焰"],
-  "romantic_01": ["孔明灯与静湖", "暮色天际间数百盏温暖祈愿天灯缓缓升空"],
-  "romantic_02": ["满月浪漫木栈桥", "宁静高山湖泊映出粉紫晚霞与栈桥一盏暖灯"],
-  "romantik_01_mum_isigi_balkon": ["烛光海景夜阳台", "轻柔纱帘与烛光露台俯瞰星空点缀的地中海湾"],
-  "romantik_02_paris_terasi": ["暮色屋顶露台", "温暖串灯、玫瑰与粉紫晚霞相伴的浪漫天台"],
-  "romantik_03_sahilde_gun_batimi": ["海滩金色黄昏", "平静沙滩上两盏暖灯映照着柔美粉霞天空"],
-  "romantik_04_yildizli_gol_kayigi": ["星湖夜舟", "银河之下挂着灯笼的小木船缓缓划过如镜湖面"],
-  "romantik_05_atesbocegi_ormani": ["萤火虫森林", "深蓝夏夜暮色中数百只金色萤火虫翩翩起舞"],
-  "romantik_06_fenerli_iskele_gecesi": ["灯笼夜色码头", "延伸进平静夜湖的木栈道点亮了一排温暖灯笼"],
-  "romantik_07_sehir_manzarali_mum_isigi": ["城景烛光夜", "璀璨夜色都市轮廓前温馨烛光点亮的浪漫夜晚"],
-  "romantik_08_pembe_alacakaranlik_fener": ["粉蓝暮色与双灯", "粉蓝柔美晚霞天际线前静静亮起的两盏路灯"],
-  "dance_party_01": ["霓虹摩天露台", "赛博都市天际线与炫彩青红霓虹高空露台夜景"],
-  "dans_ve_parti_01_synthwave_ufuk": ["复古合成波地平线", "80年代霓虹日落网格伴随品红与青绿激光束律动"],
-  "dans_ve_parti_02_disko_kuresi": ["水晶迪斯科灯球", "午夜舞池上四射出金色、紫色与青色光斑的灯球"],
-  "dans_ve_parti_03_neon_tokyo_yagmuru": ["雨夜霓虹街道", "雨后湿润地面映照出粉色与电光蓝都市霓虹"],
-  "dans_ve_parti_04_lazer_kulup": ["激光夜店舞池", "迷雾电子音乐厅中交织穿刺的青紫红酷炫激光束"],
-  "dans_ve_parti_05_neon_tunel": ["无尽霓虹光隧", "湿润地面上无限倒映的青绿与粉色几何霓虹光环"],
-  "dans_ve_parti_06_festival_gecesi": ["夏夜音乐节灯光", "星空夏日音乐节舞台射出的金、紫与青色光柱"],
-  "dans_ve_parti_07_disko_kuresi_isiklari": ["旋转迪斯科光影", "黑暗空间中散射出金色与火红流光的闪耀灯球"],
-  "dans_ve_parti_08_mavi_lazer_show": ["幽蓝激光光影秀", "舞台中央向四周震撼扇形绽放的电光蓝激光阵"],
-  "dans_ve_parti_09_neon_lazer_konser": ["蓝绿激光演唱会", "露天夜场演唱会直冲夜空的绚丽蓝绿色激光光束"],
-  "fantasy_realms_01": ["云端浮空岛", "金色云海之上漂浮的白大理石神殿与飞流瀑布"],
-  "fantasy_realms_02": ["宇宙星云观象台", "俯瞰青、金、洋红璀璨星云的星空云端古堡"],
-  "fantasy_realms_03": ["沉没亚特兰蒂斯神庙", "发光珊瑚与蝠鲼环绕的梦幻深海古代遗迹神殿"],
-  "fantastik_alemler_01_yuzen_kutuphane": ["幽洞悬浮图书馆", "阳光洒入的巨大洞窟内大理石阶梯、飞瀑与浮灯"],
-  "fantastik_alemler_02_lav_ve_yildizlar": ["熔岩与星辰之境", "银河之下炽热流动的岩浆河与发光幽蓝水晶"],
-  "fantastik_alemler_03_denizalti_sehri": ["海底玻璃穹顶城", "深海海床之上亮着暖金灯光的玻璃穹顶与海兽"],
-  "fantastik_alemler_04_ruya_treni": ["云海梦境列车", "金色晚霞云层上沿着水晶轨道滑行的奇幻列车"],
-  "fantastik_alemler_05_kristal_orman": ["荧光水晶森林", "发光青紫巨型水晶群与萤火虫及梦幻迷雾森林"],
-  "fantastik_alemler_06_aurora_katedrali": ["极光冰晶大教堂", "极光辉映的冰封峡湾上矗立起的雄伟冰晶圣殿"],
-  "fantastik_alemler_07_altin_ejderha_vadisi": ["金龙飞瀑峡谷", "金色霞光中巨龙雕像与倾泻进翠绿迷雾的瀑布"],
-  "fantastik_alemler_08_zaman_saati_kulesi": ["星辰时光钟楼", "星尘之间旋转的巨大金色齿轮与瑰丽彩窗光影"],
-  "fantastik_alemler_09_dev_mantar_koyu": ["巨型蘑菇精灵村", "萤火飞舞中建在发光巨大蘑菇里的童话光影村落"],
-  "sevimli_hayvanlar_01_somine_kedi": ["壁炉旁熟睡小猫", "暖暖壁炉火光中在柔软毛毯上香甜入睡的小橘猫"],
-  "sevimli_hayvanlar_02_golden_yavrusu": ["花丛中的金毛幼犬", "夕阳微光下在春花草丛间悠闲休憩的可爱小金毛"],
-  "sevimli_hayvanlar_03_tavsan_bahcesi": ["雏菊花丛小兔", "柔和晨光中静静坐在白色雏菊间的毛茸茸小兔"],
-  "sevimli_hayvanlar_04_kizil_panda": ["竹枝上的小熊猫", "翠绿竹叶间惬意舒展、安详小憩的可爱小熊猫"],
-  "sevimli_hayvanlar_05_kedi_yavrulari": ["篮中相拥的小奶猫", "晨光里两只挤在藤编篮子中熟睡的软萌小猫"],
-  "sevimli_hayvanlar_06_corgi_sonbahar": ["秋日微笑柯基犬", "金黄秋叶间开心微笑端坐的呆萌小柯基幼犬"],
-  "sevimli_hayvanlar_07_su_samuru": ["湖畔牵手小水獭", "静谧森林湖面上合起小爪飘浮休憩的暖心水獭"],
-  "sevimli_hayvanlar_08_bebek_geyik": ["草地斑点小鹿", "清晨薄雾野花丛间亭亭而立的呆萌斑点幼鹿"],
-  "sevimli_hayvanlar_09_uyuyan_yavru_kopekler": ["草地相依眠的幼犬", "翠绿草坪上紧密依偎在一起熟睡的三只萌萌小狗"],
-  "sevimli_hayvanlar_10_cayirda_minik_tavsan": ["绿野棕色小兔", "鲜嫩春草之间安静端坐的毛茸茸软萌小棕兔"],
-  "yirtici_hayvanlar_01_savana_aslani": ["草原之王雄狮", "金色日落时分遥望广袤非洲大草原的威严雄狮"],
-  "yirtici_hayvanlar_02_bengal_kaplani": ["密林溪畔孟加拉虎", "翡翠热带雨林溪水旁稳步巡游的雄壮老虎"],
-  "yirtici_hayvanlar_03_kar_leopari": ["喜马拉雅雪豹", "蓝调暮色中蛰伏于雪山脊线的稀有高冷雪豹"],
-  "yirtici_hayvanlar_04_gece_kurdu": ["月下北极白狼", "星空冬谷之上立于积雪悬崖的高贵纯白孤狼"],
-  "yirtici_hayvanlar_05_kara_panter": ["雨林暗夜黑豹", "夜雨树枝间闪烁着锐利绿宝石双眸的优雅黑豹"],
-  "yirtici_hayvanlar_06_kutup_ayisi": ["极光下的北极熊", "绿色极光映照下稳步走过北极冰原的雄伟北极熊"],
-  "yirtici_hayvanlar_07_cita_savana": ["落日草原猎豹", "在非洲金色草原风口山丘眺望远方的矫健猎豹"],
-  "yirtici_hayvanlar_08_boz_ayi": ["雾河畔的阿拉斯加棕熊", "秋日微光里涉足薄雾山河的强壮阿拉斯加棕熊"],
-  "yirtici_hayvanlar_09_savana_aslanlari": ["稀树草原狮群", "自然绿意中悠然休憩的威风凛凛非洲草原狮群"],
-  "yirtici_hayvanlar_10_karli_kurt": ["雪地独行野狼", "洁白新雪之上眼神敏锐、从容踱步的高贵野狼"],
-  "yirtici_kuslar_01_altin_kartal": ["峰巅金雕", "俯瞰阳光云海的陡峭悬崖上栖息的威武金雕"],
-  "yirtici_kuslar_02_kar_baykusu": ["纷飞雪夜中的雪鸮", "大雪纷飞中睁着金色双眸静静守望的纯白雪鸮"],
-  "yirtici_kuslar_03_gok_dogani": ["峡谷翱翔的游隼", "金色峡谷长空中展翅疾驰滑翔的敏捷游隼"],
-  "yirtici_kuslar_04_orman_puhusu": ["暮色林间雕鸮", "薄雾橡树枝头睁着橙亮双眸凝视远方的威严雕鸮"],
-  "yirtici_kuslar_05_kel_kartal": ["雾湖上空的白头海雕", "薄雾缭绕的高山湖面上方展翅翱翔的雄壮海雕"],
-  "yirtici_kuslar_06_pece_baykusu": ["月夜雪白仓鸮", "静谧夜空中扇动雪白双翼无声滑翔的优雅仓鸮"],
-  "yirtici_kuslar_07_kizil_sahin": ["秋山古杉上的红尾鵟", "红叶山谷古柏枝头眼神如炬的矫健红尾鵟"],
-  "yirtici_kuslar_08_balik_kartali": ["峡湾盘旋的鹗鹰", "碧绿峡湾海面上空滑翔巡猎的敏锐鱼鹰"],
-  "yirtici_kuslar_09_daglarda_suzen_kartal": ["苍山长空雄鹰", "蔚蓝群山连绵之上舒展双翼自在滑翔的巨鹰"],
-  "yirtici_kuslar_10_turuncu_gozlu_baykus": ["橙眸猫头鹰", "明艳橙色眼眸与精致羽纹分明的高贵夜行猫头鹰"],
-  "sevimli_kuslar_01_sinek_kusu": ["翡翠蜂鸟", "清晨日光中在粉色花朵旁悬停飞舞的娇小蜂鸟"],
-  "sevimli_kuslar_02_yalicapkini": ["静塘翠鸟", "静谧森林池塘上方展示亮丽蓝绿羽毛的优雅翠鸟"],
-  "sevimli_kuslar_03_cennet_papaganlari": ["依偎的情侣牡丹鹦鹉", "暖阳春日枝头紧紧靠在一起的色彩绚丽小鹦鹉"],
-  "sevimli_kuslar_04_kizilgerdan_bahar": ["樱枝上的欧亚鸲", "日出微光下歇于洁白樱花枝梢的可爱知更鸟"],
-  "sevimli_kuslar_05_mavi_alkus": ["春芽间的蓝山雀", "清新春芽之间灵动立于枝头的黄蓝羽毛蓝山雀"],
-  "sevimli_kuslar_06_tukan_ormani": ["热带雨林巨嘴鸟", "翡翠绿叶间闪耀明艳巨喙的可爱活力大嘴鸟"],
-  "sevimli_kuslar_07_kardinal_kar": ["雪松枝头的红衣主教鸟", "覆着新雪的青松枝头格外醒目的火红可爱红雀"],
-  "sevimli_kuslar_08_uzun_kuyruk_bastankara": ["雪球银喉长尾山雀", "冬日阳光里立于粉花苞上宛如小雪球的小萌鸟"],
-  "sevimli_kuslar_09_tropik_papagan_ucusu": ["热带森林展翅鹦鹉", "翠绿叶片间展开蓝绿羽毛轻盈飞翔的彩色鹦鹉"],
-  "sevimli_kuslar_10_renkli_bahar_kusu": ["柔美花枝上的蜂鸟", "粉绿梦幻虚化光斑前栖于细枝的小巧亮丽蜂鸟"],
-  "manzara_01_pukaki_golu_zirve": ["普卡基湖与雪峰", "如镜碧蓝高山湖泊清晰映照着皑皑阿尔卑斯雪峰"],
-  "manzara_02_glacier_vadisi_gun_batimi": ["冰川谷金色日落", "深邃冰川湖与山谷在绚烂晚霞云海下泛起金光"],
-  "manzara_03_atesli_bulutlar_golu": ["火烧云与松林湖", "平静高山湖泊和松树倒映着橙红燃烧般的暮色天云"],
-  "manzara_04_yesil_kanyon_selalesi": ["翠绿峡谷大瀑布", "葱郁自然深处沿陡峭崖壁奔涌直下的壮丽群瀑"],
-  "manzara_05_sonbahar_granit_zirveler": ["秋韵花岗岩峰林", "金黄秋树与清澈山溪背后巍然耸立的花岗岩山群"],
-  "manzara_06_buyuk_kanyon_safagi": ["大峡谷黄金日出", "温暖朝霞缓缓洒满无边壮阔的美国大峡谷谷底"],
-  "manzara_07_ayna_golu_gun_batimi": ["镜湖粉彩黄昏", "宽阔平静的大湖犹如镜面映出粉橙蓝渐变晚空"],
-  "manzara_08_altin_kumullar_nehir": ["金色沙丘与山谷长河", "夕阳暖照下闪耀的沙丘与蜿蜒穿梭的山谷河流"],
-  "manzara_09_sisli_fiyort_daglari": ["薄雾峡湾群山", "白色晨雾轻飘于静谧峡湾水面与苍翠群山之间"],
-  "manzara_10_selale_ve_dag_golu": ["青山飞瀑与孤岛湖", "郁郁葱葱山坡倾泻入带小岛静谧湖泊的秀丽飞瀑"],
-  "uzay_01_mavi_mor_galaksi": ["蓝紫旋涡星系", "深邃无垠宇宙中璀璨闪耀的湛蓝紫色旋转星系"],
-  "uzay_02_samanyolu_kusagi": ["银河星带", "横跨墨色夜空的繁密闪耀星辰与壮丽银河星带"],
-  "uzay_03_derin_bulutsu": ["深空瑰丽星云", "由发光星际气体与金色星尘凝聚而成的壮美星云"],
-  "uzay_04_rocky_daglari_samanyolu": ["群峰之上的银河", "漆黑崇山轮廓上方高高升起的绚烂璀璨银河核心"],
-  "uzay_05_kizil_yildiz_bulutu": ["绯红星云团", "幽暗太空深处散发温暖赤红光芒的遥远密集星团"],
-  "uzay_06_parlak_yildiz_denizi": ["无尽星辰大海", "亿万颗闪亮繁星汇成的震撼深邃星空广角奇观"],
-  "uzay_07_daglar_ustunde_samanyolu": ["静谧雪夜与银河", "清澈高悬于静默高山峰峦之上的浩瀚繁星天穹"],
-  "uzay_08_kozmik_toz_galaksi": ["宇宙星尘螺旋", "紫金绚烂色彩铺展延伸的深太空星尘与星云领域"],
-  "uzay_09_gece_gogu_yildizlar": ["晶莹璀璨星空", "澄明夜空中闪烁着清晰万千繁星与淡金银河拱桥"],
-  "uzay_10_renkli_kozmik_gok": ["绚彩深空天际", "青绿、深紫与金色光芒交织绘就的壮丽宇宙深境"],
-  "yanardag_01_izlanda_lav_akintisi": ["冰岛炽热熔岩流", "墨黑火山岩间蜿蜒流动的滚烫橙红沸腾岩浆河"],
-  "yanardag_02_gece_volkan_patlamasi": ["夜色火山爆发", "幽暗黑夜里沿陡峭山坡奔涌流下的炽亮赤红熔岩"],
-  "yanardag_03_okyanusa_akan_lav": ["岩浆入海奇观", "滚烫熔岩倾泻入冰冷海水处骤然升腾的滚滚白雾"],
-  "yanardag_04_kizgin_krater_patlamasi": ["炽烈火山口喷发", "活跃火山口向夜空猛烈喷涌而出的耀眼烈火与熔岩"],
-  "yanardag_05_gunduz_volkan_dumani": ["火山灰云柱", "白昼活跃火山顶峰冲向蓝天的巨大浓密灰烟巨柱"],
-  "yanardag_06_gece_lav_fiskiyesi": ["夜间熔岩喷泉", "星夜之下向黑暗高空直喷的白炽耀眼火热岩浆泉"],
-  "yanardag_07_gun_batimi_volkan": ["暮色火山剪影", "黄昏暮云掩映下泛着炽光与熔岩的雄伟火山剪影"],
-  "yanardag_08_dag_lav_nehri": ["黑岩上的赤红岩浆河", "沿漆黑玄武岩斜坡闪亮奔腾而下的高热熔融岩流"],
-  "yanardag_09_kor_lav_zemini": ["余烬裂纹熔岩地表", "深暗冷却火山岩壳裂缝间透出火红光亮的余烬地表"],
-  "yanardag_10_volkanik_krater_zirvesi": ["火山口巅峰烈焰", "漆黑火山口内部喷涌映红夜空云层的浓烈炽热火海"]
+  "yilbasi_noel_01_somine_ve_agac": [
+    "圣诞树与壁炉",
+    "点亮的松树、石砌壁炉与窗外飘雪相伴的温馨圣诞夜"
+  ],
+  "yilbasi_noel_02_karli_yilbasi_koyu": [
+    "雪中圣诞村",
+    "蓝色暮色下的巨型圣诞树与灯火通明的木屋市集"
+  ],
+  "yilbasi_noel_03_pencereden_kar_ve_isik": [
+    "节日之窗与飘雪",
+    "松枝花环与金色灯光映衬下窗外静谧的冰雪森林"
+  ],
+  "yilbasi_noel_04_kuzey_kutbu_kulubesi": [
+    "北极木屋",
+    "松林深处装饰着金色节日彩灯的雪覆原木小屋"
+  ],
+  "yilbasi_noel_05_altin_yilbasi_sofrasi": [
+    "金色节日灯影",
+    "红金蜡烛、松枝与柔和的圣诞树光斑相映成趣"
+  ],
+  "yilbasi_noel_06_yilbasi_havai_fisek": [
+    "新年烟花之夜",
+    "午夜金色烟花在积雪覆地的湖畔小镇上空绽放"
+  ],
+  "yilbasi_noel_07_isikli_dev_agac": [
+    "璀璨圣诞树",
+    "挂满数百盏温暖金灯的宏伟节日松树闪耀夜空"
+  ],
+  "yilbasi_noel_08_kardan_adam_isiklari": [
+    "雪人与温暖光斑",
+    "在温馨节日灯光前露出灿烂笑容的可爱雪人"
+  ],
+  "yilbasi_noel_09_karli_gece_agaci": [
+    "雪夜公园圣诞树",
+    "积雪覆盖的夜色公园里亮起璀璨灯光的圣诞树"
+  ],
+  "yilbasi_noel_10_suslu_yilbasi_bokeh": [
+    "红球装饰与松枝",
+    "翠绿松枝间闪耀的经典红色圣诞装饰球"
+  ],
+  "warm_fire_01": [
+    "石炉暖火",
+    "木屋山庄里熊熊燃烧的橡木余烬与温暖火焰"
+  ],
+  "warm_fire_02": [
+    "星空篝火",
+    "松林空地上繁星之下噼啪燃烧的宁静篝火"
+  ],
+  "sicak_ve_somine_01_iskandinav_evi": [
+    "北欧壁炉客厅",
+    "冬夜里石砌壁炉火光与烛影照亮的温暖木质客厅"
+  ],
+  "sicak_ve_somine_02_mum_kosesi": [
+    "暖光烛影角落",
+    "质朴木质壁炉旁金色散景与柔和温暖的烛光"
+  ],
+  "sicak_ve_somine_03_col_kamp_atesi": [
+    "沙漠峡谷篝火",
+    "银河之下照亮红砂岩峡谷岩壁的温暖营火"
+  ],
+  "sicak_ve_somine_04_kutuphane_sominesi": [
+    "书房壁炉",
+    "实木书架、皮质沙发与大理石壁炉旁的静谧夜晚"
+  ],
+  "sicak_ve_somine_05_modern_cam_somine": [
+    "现代玻璃壁炉",
+    "雨夜城市灯火前透过玻璃舞动的现代壁炉火焰"
+  ],
+  "sicak_ve_somine_06_alevli_somine": [
+    "跃动壁炉火光",
+    "深色木柴间噼啪作响、欢快跳跃的温暖火焰"
+  ],
+  "sicak_ve_somine_07_orman_kamp_atesi": [
+    "林间篝火",
+    "夜幕降临时在高大林木间平静燃烧的森林营火"
+  ],
+  "sicak_ve_somine_08_ahsap_kulube_soba": [
+    "木屋烧柴火炉",
+    "温暖木屋里透过炉窗映出跳动火光的经典铁炉"
+  ],
+  "winter_snow_01": [
+    "雪山木屋",
+    "蓝色黄昏飘落的雪花与温暖窗户透出的金色灯光"
+  ],
+  "kis_ve_kar_01_kuzey_isiklari": [
+    "极光与冰湖",
+    "雪峰环绕的冰封湖面上倒映着翡翠与紫色北极光"
+  ],
+  "kis_ve_kar_02_pencereden_kar": [
+    "窗外飞雪",
+    "从温暖木屋望向暮色中银装素裹的雪夜森林"
+  ],
+  "kis_ve_kar_03_karli_koy_fenerleri": [
+    "雪林石灯",
+    "积雪覆盖的静谧雪松林小径旁散发暖光的石灯笼"
+  ],
+  "kis_ve_kar_04_buzlu_alp_golu": [
+    "冬日阿尔卑斯湖晨曦",
+    "日出时分如镜冰湖清晰倒映着粉霞雪峰"
+  ],
+  "kis_ve_kar_05_buz_magarasi": [
+    "蓝色冰洞",
+    "冰岛冰川洞穴里半透明的青绿光芒与晶莹冰拱"
+  ],
+  "kis_ve_kar_06_karli_dag_koyu": [
+    "雪山村落黄昏",
+    "暮色降临时雪山脚下亮起温暖灯火的木屋村庄"
+  ],
+  "kis_ve_kar_07_fiyort_alacakaranlik": [
+    "挪威峡湾冬夜",
+    "陡峭雪崖间如镜海水上微微晃动的峡湾灯影"
+  ],
+  "kis_ve_kar_08_gece_parlayan_kulube": [
+    "雪夜发光木屋",
+    "白雪皑皑的夜色林海中散发金光的温馨小屋"
+  ],
+  "kis_ve_kar_09_karli_vadi_koyu": [
+    "雪谷山村",
+    "被覆雪松林与巍峨雪峰环抱的静谧冬日山村"
+  ],
+  "sea_summer_01": [
+    "地中海金色日落",
+    "温暖夕阳的金色光芒轻抚着宁静的岩石海湾"
+  ],
+  "sea_summer_02": [
+    "碧绿热带泻湖",
+    "洁白沙滩、摇曳椰影与清澈透亮的绿松石海水"
+  ],
+  "sea_summer_03": [
+    "月夜海面",
+    "星光夏夜里温柔海浪上泛起的银色月光涟漪"
+  ],
+  "deniz_ve_yaz_01_biyoluminesans_kumsal": [
+    "星夜蓝眼泪海滩",
+    "夏夜星空下闪烁着梦幻蓝色微光的平静海浪"
+  ],
+  "deniz_ve_yaz_02_ege_koyu_terasi": [
+    "爱琴海湾与三角梅",
+    "粉红三角梅环绕的石砌露台俯瞰蔚蓝爱琴海湾"
+  ],
+  "deniz_ve_yaz_03_deniz_feneri_gun_batimi": [
+    "日落灯塔",
+    "夕阳红霞中悬崖尽头向海面投射光芒的白色灯塔"
+  ],
+  "deniz_ve_yaz_04_maldivler_iskelesi": [
+    "热带海上木栈桥",
+    "粉彩清晨中伸向玻璃般平静绿松石泻湖的木桥"
+  ],
+  "deniz_ve_yaz_05_altin_saat_kumsali": [
+    "金色时刻海浪",
+    "在日落余晖的温暖色彩中轻拍岸边的夏日光波"
+  ],
+  "deniz_ve_yaz_06_mor_gok_dalgalar": [
+    "紫霞天际与海岸",
+    "粉紫暮云映照下闪烁柔和微光的宁静海滨沙滩"
+  ],
+  "deniz_ve_yaz_07_palmiye_gun_batimi": [
+    "椰林与热带日落",
+    "热带海滩绚丽晚霞前优雅舒展的棕榈树剪影"
+  ],
+  "spring_nature_01": [
+    "雨后翠绿森林",
+    "晨光穿透青苔林木与林间溪流升起的薄雾"
+  ],
+  "bahar_ve_doga_01_kiraz_cicekleri": [
+    "樱花池塘",
+    "明镜池畔在柔和春日金光中盛开的浪漫樱花树"
+  ],
+  "bahar_ve_doga_02_lavanta_tarlasi": [
+    "普罗旺斯薰衣草日落",
+    "普罗旺斯山丘间伸向金色夕阳的紫色薰衣草田"
+  ],
+  "bahar_ve_doga_03_bambu_ormani": [
+    "薄雾竹林",
+    "金色晨光穿过高耸翠绿竹林洒在青苔小径之上"
+  ],
+  "bahar_ve_doga_04_zumrut_selale": [
+    "翡翠瀑布泻湖",
+    "蕨草春花环绕间飞泻入澄澈绿松石水潭的瀑布"
+  ],
+  "bahar_ve_doga_05_nilufer_goleti": [
+    "睡莲清晨池塘",
+    "垂柳枝下铺满粉色睡莲的静谧春日池塘"
+  ],
+  "bahar_ve_doga_06_cicekli_yayla": [
+    "繁花高山草甸",
+    "薄雾青山脚下铺满五彩野花的生机春日高原"
+  ],
+  "bahar_ve_doga_07_yosunlu_dere": [
+    "青苔森林溪流",
+    "翠绿森林中轻柔流淌过绿苔石块的丝滑春溪"
+  ],
+  "bahar_ve_doga_08_cicek_tarlasi_gun_batimi": [
+    "花田日落",
+    "温暖春夜里被金色夕阳温柔点亮的缤纷花海"
+  ],
+  "bahar_ve_doga_09_lale_bahcesi_sabah": [
+    "晨光郁金香花园",
+    "沐浴在温暖清晨阳光中的娇艳粉色郁金香园"
+  ],
+  "wine_lounge_01": [
+    "红酒与雨夜城市",
+    "雨滴窗旁烛光摇曳的红酒杯与璀璨夜色都市灯火"
+  ],
+  "sarap_ve_lounge_01_toskana_mahzeni": [
+    "托斯卡纳石砌酒窖",
+    "古老石窖内暖琥珀壁灯照耀下的陈年橡木酒桶"
+  ],
+  "sarap_ve_lounge_02_caz_kulubu": [
+    "微醺爵士俱乐部",
+    "丝绒沙发、温暖舞台射灯与静谧优雅的三角钢琴角"
+  ],
+  "sarap_ve_lounge_03_speakeasy_kose": [
+    "琥珀复古酒吧角",
+    "爱迪生暖灯泡、真皮沙发与胡桃木桌上的醒酒器"
+  ],
+  "sarap_ve_lounge_04_bag_evi_aksami": [
+    "酒庄暮色红酒",
+    "夕阳下俯瞰托斯卡纳葡萄园的烛光石头露台"
+  ],
+  "sarap_ve_lounge_05_penthouse_yagmur": [
+    "雨夜顶层酒廊",
+    "雨湿落地窗外城市霓虹与室内摇曳的烛光酒杯"
+  ],
+  "sarap_ve_lounge_06_plak_kosesi": [
+    "黑胶唱片与红酒角",
+    "温暖电子管功放、旋转黑胶唱片与柔和琥珀氛围"
+  ],
+  "sarap_ve_lounge_07_yagmurlu_kafe": [
+    "雨夜街角咖啡馆",
+    "黄铜吊灯映暖的咖啡馆，窗外路灯在雨中微漾"
+  ],
+  "sarap_ve_lounge_08_mese_fici_mahzeni": [
+    "幽暗橡木桶酒窖",
+    "柔和微光下整齐排列的传统木质葡萄酒酿造桶"
+  ],
+  "sarap_ve_lounge_09_mum_isigi_sarap_sofrasi": [
+    "烛光夜宴酒桌",
+    "暮色微光下精致酒杯、水晶醒酒器与跳动烛焰"
+  ],
+  "romantic_01": [
+    "孔明灯与静湖",
+    "暮色天际间数百盏温暖祈愿天灯缓缓升空"
+  ],
+  "romantic_02": [
+    "满月浪漫木栈桥",
+    "宁静高山湖泊映出粉紫晚霞与栈桥一盏暖灯"
+  ],
+  "romantik_01_mum_isigi_balkon": [
+    "烛光海景夜阳台",
+    "轻柔纱帘与烛光露台俯瞰星空点缀的地中海湾"
+  ],
+  "romantik_02_paris_terasi": [
+    "暮色屋顶露台",
+    "温暖串灯、玫瑰与粉紫晚霞相伴的浪漫天台"
+  ],
+  "romantik_03_sahilde_gun_batimi": [
+    "海滩金色黄昏",
+    "平静沙滩上两盏暖灯映照着柔美粉霞天空"
+  ],
+  "romantik_04_yildizli_gol_kayigi": [
+    "星湖夜舟",
+    "银河之下挂着灯笼的小木船缓缓划过如镜湖面"
+  ],
+  "romantik_05_atesbocegi_ormani": [
+    "萤火虫森林",
+    "深蓝夏夜暮色中数百只金色萤火虫翩翩起舞"
+  ],
+  "romantik_06_fenerli_iskele_gecesi": [
+    "灯笼夜色码头",
+    "延伸进平静夜湖的木栈道点亮了一排温暖灯笼"
+  ],
+  "romantik_07_sehir_manzarali_mum_isigi": [
+    "城景烛光夜",
+    "璀璨夜色都市轮廓前温馨烛光点亮的浪漫夜晚"
+  ],
+  "romantik_08_pembe_alacakaranlik_fener": [
+    "粉蓝暮色与双灯",
+    "粉蓝柔美晚霞天际线前静静亮起的两盏路灯"
+  ],
+  "dance_party_01": [
+    "霓虹摩天露台",
+    "赛博都市天际线与炫彩青红霓虹高空露台夜景"
+  ],
+  "dans_ve_parti_01_synthwave_ufuk": [
+    "复古合成波地平线",
+    "80年代霓虹日落网格伴随品红与青绿激光束律动"
+  ],
+  "dans_ve_parti_02_disko_kuresi": [
+    "水晶迪斯科灯球",
+    "午夜舞池上四射出金色、紫色与青色光斑的灯球"
+  ],
+  "dans_ve_parti_03_neon_tokyo_yagmuru": [
+    "雨夜霓虹街道",
+    "雨后湿润地面映照出粉色与电光蓝都市霓虹"
+  ],
+  "dans_ve_parti_04_lazer_kulup": [
+    "激光夜店舞池",
+    "迷雾电子音乐厅中交织穿刺的青紫红酷炫激光束"
+  ],
+  "dans_ve_parti_05_neon_tunel": [
+    "无尽霓虹光隧",
+    "湿润地面上无限倒映的青绿与粉色几何霓虹光环"
+  ],
+  "dans_ve_parti_06_festival_gecesi": [
+    "夏夜音乐节灯光",
+    "星空夏日音乐节舞台射出的金、紫与青色光柱"
+  ],
+  "dans_ve_parti_07_disko_kuresi_isiklari": [
+    "旋转迪斯科光影",
+    "黑暗空间中散射出金色与火红流光的闪耀灯球"
+  ],
+  "dans_ve_parti_08_mavi_lazer_show": [
+    "幽蓝激光光影秀",
+    "舞台中央向四周震撼扇形绽放的电光蓝激光阵"
+  ],
+  "dans_ve_parti_09_neon_lazer_konser": [
+    "蓝绿激光演唱会",
+    "露天夜场演唱会直冲夜空的绚丽蓝绿色激光光束"
+  ],
+  "fantasy_realms_01": [
+    "云端浮空岛",
+    "金色云海之上漂浮的白大理石神殿与飞流瀑布"
+  ],
+  "fantasy_realms_02": [
+    "宇宙星云观象台",
+    "俯瞰青、金、洋红璀璨星云的星空云端古堡"
+  ],
+  "fantasy_realms_03": [
+    "沉没亚特兰蒂斯神庙",
+    "发光珊瑚与蝠鲼环绕的梦幻深海古代遗迹神殿"
+  ],
+  "fantastik_alemler_01_yuzen_kutuphane": [
+    "幽洞悬浮图书馆",
+    "阳光洒入的巨大洞窟内大理石阶梯、飞瀑与浮灯"
+  ],
+  "fantastik_alemler_02_lav_ve_yildizlar": [
+    "熔岩与星辰之境",
+    "银河之下炽热流动的岩浆河与发光幽蓝水晶"
+  ],
+  "fantastik_alemler_03_denizalti_sehri": [
+    "海底玻璃穹顶城",
+    "深海海床之上亮着暖金灯光的玻璃穹顶与海兽"
+  ],
+  "fantastik_alemler_04_ruya_treni": [
+    "云海梦境列车",
+    "金色晚霞云层上沿着水晶轨道滑行的奇幻列车"
+  ],
+  "fantastik_alemler_05_kristal_orman": [
+    "荧光水晶森林",
+    "发光青紫巨型水晶群与萤火虫及梦幻迷雾森林"
+  ],
+  "fantastik_alemler_06_aurora_katedrali": [
+    "极光冰晶大教堂",
+    "极光辉映的冰封峡湾上矗立起的雄伟冰晶圣殿"
+  ],
+  "fantastik_alemler_07_altin_ejderha_vadisi": [
+    "金龙飞瀑峡谷",
+    "金色霞光中巨龙雕像与倾泻进翠绿迷雾的瀑布"
+  ],
+  "fantastik_alemler_08_zaman_saati_kulesi": [
+    "星辰时光钟楼",
+    "星尘之间旋转的巨大金色齿轮与瑰丽彩窗光影"
+  ],
+  "fantastik_alemler_09_dev_mantar_koyu": [
+    "巨型蘑菇精灵村",
+    "萤火飞舞中建在发光巨大蘑菇里的童话光影村落"
+  ],
+  "sevimli_hayvanlar_01_somine_kedi": [
+    "壁炉旁熟睡小猫",
+    "暖暖壁炉火光中在柔软毛毯上香甜入睡的小橘猫"
+  ],
+  "sevimli_hayvanlar_02_golden_yavrusu": [
+    "花丛中的金毛幼犬",
+    "夕阳微光下在春花草丛间悠闲休憩的可爱小金毛"
+  ],
+  "sevimli_hayvanlar_03_tavsan_bahcesi": [
+    "雏菊花丛小兔",
+    "柔和晨光中静静坐在白色雏菊间的毛茸茸小兔"
+  ],
+  "sevimli_hayvanlar_04_kizil_panda": [
+    "竹枝上的小熊猫",
+    "翠绿竹叶间惬意舒展、安详小憩的可爱小熊猫"
+  ],
+  "sevimli_hayvanlar_05_kedi_yavrulari": [
+    "篮中相拥的小奶猫",
+    "晨光里两只挤在藤编篮子中熟睡的软萌小猫"
+  ],
+  "sevimli_hayvanlar_06_corgi_sonbahar": [
+    "秋日微笑柯基犬",
+    "金黄秋叶间开心微笑端坐的呆萌小柯基幼犬"
+  ],
+  "sevimli_hayvanlar_07_su_samuru": [
+    "湖畔牵手小水獭",
+    "静谧森林湖面上合起小爪飘浮休憩的暖心水獭"
+  ],
+  "sevimli_hayvanlar_08_bebek_geyik": [
+    "草地斑点小鹿",
+    "清晨薄雾野花丛间亭亭而立的呆萌斑点幼鹿"
+  ],
+  "sevimli_hayvanlar_09_uyuyan_yavru_kopekler": [
+    "草地相依眠的幼犬",
+    "翠绿草坪上紧密依偎在一起熟睡的三只萌萌小狗"
+  ],
+  "sevimli_hayvanlar_10_cayirda_minik_tavsan": [
+    "绿野棕色小兔",
+    "鲜嫩春草之间安静端坐的毛茸茸软萌小棕兔"
+  ],
+  "yirtici_hayvanlar_01_savana_aslani": [
+    "草原之王雄狮",
+    "金色日落时分遥望广袤非洲大草原的威严雄狮"
+  ],
+  "yirtici_hayvanlar_02_bengal_kaplani": [
+    "密林溪畔孟加拉虎",
+    "翡翠热带雨林溪水旁稳步巡游的雄壮老虎"
+  ],
+  "yirtici_hayvanlar_03_kar_leopari": [
+    "喜马拉雅雪豹",
+    "蓝调暮色中蛰伏于雪山脊线的稀有高冷雪豹"
+  ],
+  "yirtici_hayvanlar_04_gece_kurdu": [
+    "月下北极白狼",
+    "星空冬谷之上立于积雪悬崖的高贵纯白孤狼"
+  ],
+  "yirtici_hayvanlar_05_kara_panter": [
+    "雨林暗夜黑豹",
+    "夜雨树枝间闪烁着锐利绿宝石双眸的优雅黑豹"
+  ],
+  "yirtici_hayvanlar_06_kutup_ayisi": [
+    "极光下的北极熊",
+    "绿色极光映照下稳步走过北极冰原的雄伟北极熊"
+  ],
+  "yirtici_hayvanlar_07_cita_savana": [
+    "落日草原猎豹",
+    "在非洲金色草原风口山丘眺望远方的矫健猎豹"
+  ],
+  "yirtici_hayvanlar_08_boz_ayi": [
+    "雾河畔的阿拉斯加棕熊",
+    "秋日微光里涉足薄雾山河的强壮阿拉斯加棕熊"
+  ],
+  "yirtici_hayvanlar_09_savana_aslanlari": [
+    "稀树草原狮群",
+    "自然绿意中悠然休憩的威风凛凛非洲草原狮群"
+  ],
+  "yirtici_hayvanlar_10_karli_kurt": [
+    "雪地独行野狼",
+    "洁白新雪之上眼神敏锐、从容踱步的高贵野狼"
+  ],
+  "yirtici_kuslar_01_altin_kartal": [
+    "峰巅金雕",
+    "俯瞰阳光云海的陡峭悬崖上栖息的威武金雕"
+  ],
+  "yirtici_kuslar_02_kar_baykusu": [
+    "纷飞雪夜中的雪鸮",
+    "大雪纷飞中睁着金色双眸静静守望的纯白雪鸮"
+  ],
+  "yirtici_kuslar_03_gok_dogani": [
+    "峡谷翱翔的游隼",
+    "金色峡谷长空中展翅疾驰滑翔的敏捷游隼"
+  ],
+  "yirtici_kuslar_04_orman_puhusu": [
+    "暮色林间雕鸮",
+    "薄雾橡树枝头睁着橙亮双眸凝视远方的威严雕鸮"
+  ],
+  "yirtici_kuslar_05_kel_kartal": [
+    "雾湖上空的白头海雕",
+    "薄雾缭绕的高山湖面上方展翅翱翔的雄壮海雕"
+  ],
+  "yirtici_kuslar_06_pece_baykusu": [
+    "月夜雪白仓鸮",
+    "静谧夜空中扇动雪白双翼无声滑翔的优雅仓鸮"
+  ],
+  "yirtici_kuslar_07_kizil_sahin": [
+    "秋山古杉上的红尾鵟",
+    "红叶山谷古柏枝头眼神如炬的矫健红尾鵟"
+  ],
+  "yirtici_kuslar_08_balik_kartali": [
+    "峡湾盘旋的鹗鹰",
+    "碧绿峡湾海面上空滑翔巡猎的敏锐鱼鹰"
+  ],
+  "yirtici_kuslar_09_daglarda_suzen_kartal": [
+    "苍山长空雄鹰",
+    "蔚蓝群山连绵之上舒展双翼自在滑翔的巨鹰"
+  ],
+  "yirtici_kuslar_10_turuncu_gozlu_baykus": [
+    "橙眸猫头鹰",
+    "明艳橙色眼眸与精致羽纹分明的高贵夜行猫头鹰"
+  ],
+  "sevimli_kuslar_01_sinek_kusu": [
+    "翡翠蜂鸟",
+    "清晨日光中在粉色花朵旁悬停飞舞的娇小蜂鸟"
+  ],
+  "sevimli_kuslar_02_yalicapkini": [
+    "静塘翠鸟",
+    "静谧森林池塘上方展示亮丽蓝绿羽毛的优雅翠鸟"
+  ],
+  "sevimli_kuslar_03_cennet_papaganlari": [
+    "依偎的情侣牡丹鹦鹉",
+    "暖阳春日枝头紧紧靠在一起的色彩绚丽小鹦鹉"
+  ],
+  "sevimli_kuslar_04_kizilgerdan_bahar": [
+    "樱枝上的欧亚鸲",
+    "日出微光下歇于洁白樱花枝梢的可爱知更鸟"
+  ],
+  "sevimli_kuslar_05_mavi_alkus": [
+    "春芽间的蓝山雀",
+    "清新春芽之间灵动立于枝头的黄蓝羽毛蓝山雀"
+  ],
+  "sevimli_kuslar_06_tukan_ormani": [
+    "热带雨林巨嘴鸟",
+    "翡翠绿叶间闪耀明艳巨喙的可爱活力大嘴鸟"
+  ],
+  "sevimli_kuslar_07_kardinal_kar": [
+    "雪松枝头的红衣主教鸟",
+    "覆着新雪的青松枝头格外醒目的火红可爱红雀"
+  ],
+  "sevimli_kuslar_08_uzun_kuyruk_bastankara": [
+    "雪球银喉长尾山雀",
+    "冬日阳光里立于粉花苞上宛如小雪球的小萌鸟"
+  ],
+  "sevimli_kuslar_09_tropik_papagan_ucusu": [
+    "热带森林展翅鹦鹉",
+    "翠绿叶片间展开蓝绿羽毛轻盈飞翔的彩色鹦鹉"
+  ],
+  "sevimli_kuslar_10_renkli_bahar_kusu": [
+    "柔美花枝上的蜂鸟",
+    "粉绿梦幻虚化光斑前栖于细枝的小巧亮丽蜂鸟"
+  ],
+  "manzara_01_pukaki_golu_zirve": [
+    "普卡基湖与雪峰",
+    "如镜碧蓝高山湖泊清晰映照着皑皑阿尔卑斯雪峰"
+  ],
+  "manzara_02_glacier_vadisi_gun_batimi": [
+    "冰川谷金色日落",
+    "深邃冰川湖与山谷在绚烂晚霞云海下泛起金光"
+  ],
+  "manzara_03_atesli_bulutlar_golu": [
+    "火烧云与松林湖",
+    "平静高山湖泊和松树倒映着橙红燃烧般的暮色天云"
+  ],
+  "manzara_04_yesil_kanyon_selalesi": [
+    "翠绿峡谷大瀑布",
+    "葱郁自然深处沿陡峭崖壁奔涌直下的壮丽群瀑"
+  ],
+  "manzara_05_sonbahar_granit_zirveler": [
+    "秋韵花岗岩峰林",
+    "金黄秋树与清澈山溪背后巍然耸立的花岗岩山群"
+  ],
+  "manzara_06_buyuk_kanyon_safagi": [
+    "大峡谷黄金日出",
+    "温暖朝霞缓缓洒满无边壮阔的美国大峡谷谷底"
+  ],
+  "manzara_07_ayna_golu_gun_batimi": [
+    "镜湖粉彩黄昏",
+    "宽阔平静的大湖犹如镜面映出粉橙蓝渐变晚空"
+  ],
+  "manzara_08_altin_kumullar_nehir": [
+    "金色沙丘与山谷长河",
+    "夕阳暖照下闪耀的沙丘与蜿蜒穿梭的山谷河流"
+  ],
+  "manzara_09_sisli_fiyort_daglari": [
+    "薄雾峡湾群山",
+    "白色晨雾轻飘于静谧峡湾水面与苍翠群山之间"
+  ],
+  "manzara_10_selale_ve_dag_golu": [
+    "青山飞瀑与孤岛湖",
+    "郁郁葱葱山坡倾泻入带小岛静谧湖泊的秀丽飞瀑"
+  ],
+  "uzay_01_mavi_mor_galaksi": [
+    "蓝紫旋涡星系",
+    "深邃无垠宇宙中璀璨闪耀的湛蓝紫色旋转星系"
+  ],
+  "uzay_02_samanyolu_kusagi": [
+    "银河星带",
+    "横跨墨色夜空的繁密闪耀星辰与壮丽银河星带"
+  ],
+  "uzay_03_derin_bulutsu": [
+    "深空瑰丽星云",
+    "由发光星际气体与金色星尘凝聚而成的壮美星云"
+  ],
+  "uzay_04_rocky_daglari_samanyolu": [
+    "群峰之上的银河",
+    "漆黑崇山轮廓上方高高升起的绚烂璀璨银河核心"
+  ],
+  "uzay_05_kizil_yildiz_bulutu": [
+    "绯红星云团",
+    "幽暗太空深处散发温暖赤红光芒的遥远密集星团"
+  ],
+  "uzay_06_parlak_yildiz_denizi": [
+    "无尽星辰大海",
+    "亿万颗闪亮繁星汇成的震撼深邃星空广角奇观"
+  ],
+  "uzay_07_daglar_ustunde_samanyolu": [
+    "静谧雪夜与银河",
+    "清澈高悬于静默高山峰峦之上的浩瀚繁星天穹"
+  ],
+  "uzay_08_kozmik_toz_galaksi": [
+    "宇宙星尘螺旋",
+    "紫金绚烂色彩铺展延伸的深太空星尘与星云领域"
+  ],
+  "uzay_09_gece_gogu_yildizlar": [
+    "晶莹璀璨星空",
+    "澄明夜空中闪烁着清晰万千繁星与淡金银河拱桥"
+  ],
+  "uzay_10_renkli_kozmik_gok": [
+    "绚彩深空天际",
+    "青绿、深紫与金色光芒交织绘就的壮丽宇宙深境"
+  ],
+  "yanardag_01_izlanda_lav_akintisi": [
+    "冰岛炽热熔岩流",
+    "墨黑火山岩间蜿蜒流动的滚烫橙红沸腾岩浆河"
+  ],
+  "yanardag_02_gece_volkan_patlamasi": [
+    "夜色火山爆发",
+    "幽暗黑夜里沿陡峭山坡奔涌流下的炽亮赤红熔岩"
+  ],
+  "yanardag_03_okyanusa_akan_lav": [
+    "岩浆入海奇观",
+    "滚烫熔岩倾泻入冰冷海水处骤然升腾的滚滚白雾"
+  ],
+  "yanardag_04_kizgin_krater_patlamasi": [
+    "炽烈火山口喷发",
+    "活跃火山口向夜空猛烈喷涌而出的耀眼烈火与熔岩"
+  ],
+  "yanardag_05_gunduz_volkan_dumani": [
+    "火山灰云柱",
+    "白昼活跃火山顶峰冲向蓝天的巨大浓密灰烟巨柱"
+  ],
+  "yanardag_06_gece_lav_fiskiyesi": [
+    "夜间熔岩喷泉",
+    "星夜之下向黑暗高空直喷的白炽耀眼火热岩浆泉"
+  ],
+  "yanardag_07_gun_batimi_volkan": [
+    "暮色火山剪影",
+    "黄昏暮云掩映下泛着炽光与熔岩的雄伟火山剪影"
+  ],
+  "yanardag_08_dag_lav_nehri": [
+    "黑岩上的赤红岩浆河",
+    "沿漆黑玄武岩斜坡闪亮奔腾而下的高热熔融岩流"
+  ],
+  "yanardag_09_kor_lav_zemini": [
+    "余烬裂纹熔岩地表",
+    "深暗冷却火山岩壳裂缝间透出火红光亮的余烬地表"
+  ],
+  "yanardag_10_volkanik_krater_zirvesi": [
+    "火山口巅峰烈焰",
+    "漆黑火山口内部喷涌映红夜空云层的浓烈炽热火海"
+  ],
+  "romantik_09_kapadokya_balonlari": [
+    "卡帕多奇亚日出热气球",
+    "清晨金色天空中缓缓升起的卡帕多奇亚热气球"
+  ],
+  "romantik_10_nevsehir_vadi_balonlari": [
+    "内夫谢希尔峡谷热气球",
+    "阳光照耀下的壮丽岩石峡谷与悠然升空的热气球"
+  ],
+  "sarap_ve_lounge_10_kapadokya_balon_terasi": [
+    "卡帕多奇亚热气球观景露台",
+    "金色晨雾中俯瞰漫天热气球的卡帕多奇亚浪漫露台"
+  ],
+  "sarap_ve_lounge_11_peribacalari_aksami": [
+    "卡帕多奇亚精灵烟囱",
+    "古老火山岩洞居在温暖暮光下的独特魅力"
+  ],
+  "sarap_ve_lounge_12_sirince_bag_sarabi": [
+    "希林杰日落葡萄园",
+    "金黄落日余晖洒满连绵山坡的温暖葡萄园"
+  ],
+  "gun_batimi_01": [
+    "赤红山脊晚霞",
+    "深沉山峦剪影上方舒展的橙红日落云霞"
+  ],
+  "gun_batimi_02": [
+    "玫瑰金色黄昏",
+    "湛蓝暮空中漂浮的绚丽珊瑚粉晚霞"
+  ],
+  "gun_batimi_03": [
+    "烈焰云海与远山",
+    "远方群山之上紫色与金橙交织的壮丽晚霞"
+  ],
+  "gun_batimi_04": [
+    "礁石海湾红霞",
+    "幽深海岸礁石间的水洼倒映着绯红晚霞"
+  ],
+  "gun_batimi_05": [
+    "金色丰收原野",
+    "温暖夕阳洒在金色麦田与草垛上的宁静风景"
+  ],
+  "gun_batimi_06": [
+    "如镜湖泊的金色黄昏",
+    "平静如镜的湖面完美倒映着金黄云彩"
+  ],
+  "gun_batimi_07": [
+    "琥珀天际的山峦剪影",
+    "温暖琥珀色天幕前层层叠叠的深邃山影"
+  ],
+  "gun_batimi_08": [
+    "松林之上的蔚蓝暮色",
+    "宁静的深蓝黄昏缓缓降临林木葱郁的山丘"
+  ],
+  "gun_batimi_09": [
+    "海平面金色落日",
+    "夕阳徐徐沉入古铜色波光粼粼的宁静大洋"
+  ],
+  "gun_batimi_10": [
+    "粉彩海浪与暮色沙滩",
+    "淡粉色晚霞映照下轻拍海岸的柔和浪花"
+  ],
+  "bulutlar_01": [
+    "金色晨曦云海",
+    "琥珀光影与深蓝天空交映的立体云团"
+  ],
+  "bulutlar_02": [
+    "暴风雨后的金色光晕",
+    "深靛蓝厚重云层间透出的绚丽金色光线"
+  ],
+  "bulutlar_03": [
+    "洁白银灰舒卷云",
+    "柔和天空里洁白与银灰交融的丝绸般云层"
+  ],
+  "bulutlar_04": [
+    "宁静海湾上的辽阔云天",
+    "平静海岸与小舟上方悠悠漂浮的壮阔云景"
+  ],
+  "bulutlar_05": [
+    "黑白雕塑感云海",
+    "高对比度黑白色调中如雕塑般翻涌的云层"
+  ],
+  "bulutlar_06": [
+    "蓝天映衬的巍峨积云",
+    "明朗蓝天中涌起的洁白壮丽积云"
+  ],
+  "bulutlar_07": [
+    "夕阳镶边的巨型云塔",
+    "温暖阳光勾勒出巨大积云金色边缘的壮观景象"
+  ],
+  "bulutlar_08": [
+    "沉静浓密的雨云天幕",
+    "深蓝灰色的厚重雨云静静笼罩整片天空"
+  ],
+  "bulutlar_09": [
+    "穿越金色云层的航迹",
+    "夕阳下宛如飞越温暖金橙云海的宁静瞬间"
+  ],
+  "bulutlar_10": [
+    "紫罗兰与银色云海",
+    "柔美紫色与淡粉暮光渲染出的层叠云海"
+  ],
+  "daglar_01": [
+    "秋林雪山倒影",
+    "金秋森林、宁静湖泊与远处积雪皑皑的高山"
+  ],
+  "daglar_02": [
+    "花岗岩峡谷飞瀑",
+    "高耸的花岗岩绝壁、飞流直下的瀑布与葱郁松林山谷"
+  ],
+  "daglar_03": [
+    "银装素裹的高山山脉",
+    "崎岖岩石与纯净白雪交错的雄伟阿尔卑斯山脊"
+  ],
+  "daglar_04": [
+    "野花环绕的高山湖泊",
+    "盛开野花与巍峨群山环抱的清澈高山湖水"
+  ],
+  "daglar_05": [
+    "绿松石色冰川湖",
+    "陡峭石灰岩山峰脚下闪烁着梦幻蓝绿色光芒的湖泊"
+  ],
+  "daglar_06": [
+    "万里无云的雪山与宁静湖岸",
+    "湛蓝晴空下金黄山坡与远方白雪皑皑的群山"
+  ],
+  "daglar_07": [
+    "翠绿山脊间的高山明镜",
+    "青翠草坡环抱中倒映天光云影的宁静高山湖"
+  ],
+  "daglar_08": [
+    "险峻岩峰与翠谷绿湖",
+    "锯齿状壮观石峰下生机勃勃的高山绿谷与碧湖"
+  ],
+  "daglar_09": [
+    "云雾缭绕的壮阔雪峰",
+    "厚重云层下雪线纵横的雄浑岩石山峰"
+  ],
+  "daglar_10": [
+    "俯瞰峡湾湖泊的山巅全景",
+    "站立山脊之巅俯瞰群山与蜿蜒峡湾湖泊的震撼视角"
+  ],
+  "gunes_sistemi_01_gunes": [
+    "太阳与日冕光芒",
+    "NASA SDO 观测到的高清晰度炽热太阳与日冕风暴"
+  ],
+  "gunes_sistemi_02_merkur": [
+    "水星 — 最近太阳的行星",
+    "信使号探测器拍摄的水星环形山增强色彩全景图"
+  ],
+  "gunes_sistemi_03_venus": [
+    "金星 — 金色笼罩之球",
+    "麦哲伦号雷达测绘的散发琥珀光泽的金星全球景象"
+  ],
+  "gunes_sistemi_04_dunya": [
+    "地球 — 蓝色弹珠",
+    "深空中漂浮的高清蓝色地球与白色云层"
+  ],
+  "gunes_sistemi_05_ay": [
+    "月球 — 璀璨满月",
+    "清晰展现古老环形山与月海地貌的高清满月"
+  ],
+  "gunes_sistemi_06_mars": [
+    "火星 — 红色星球",
+    "呈现水手号峡谷壮丽地貌的超高清火星全景图"
+  ],
+  "gunes_sistemi_07_jupiter": [
+    "木星与大红斑",
+    "哈勃望远镜拍摄的木星绚丽云带与标志性大红斑"
+  ],
+  "gunes_sistemi_08_saturn": [
+    "土星与金色光环",
+    "卡西尼号拍摄的自然色彩土星及其壮丽冰晶光环"
+  ],
+  "gunes_sistemi_09_uranus": [
+    "天王星 — 冰巨星",
+    "旅行者二号掠过时拍摄的宁静青蓝色冰巨星天王星"
+  ],
+  "gunes_sistemi_10_neptun": [
+    "海王星 — 深蓝巨星",
+    "旅行者二号拍摄的深邃钴蓝色海王星与高空白色云带"
+  ]
 }

@@ -181,12 +181,12 @@ class RemoteCatalogMergerTest {
 
         val payload = RemoteCatalogParser.parse(manifestFile.readText(Charsets.UTF_8))
         val expectedBaseUrl = "https://pub-f8b15cfc24a440bd84259fa4d3efb6e2.r2.dev"
-        assertTrue("version must be >= 2", payload.version >= 2)
+        assertTrue("version must be >= 4", payload.version >= 4)
         assertEquals(expectedBaseUrl, payload.mediaBaseUrl)
-        assertEquals(160, payload.extraScenes.size)
+        assertEquals(200, payload.extraScenes.size)
 
         val local = loadLocalCatalog()
-        assertEquals(16, local.categories.size)
+        assertEquals(20, local.categories.size)
         val localSceneIds = local.categories.flatMap { cat -> cat.scenes.map { it.id } }.toSet()
         val remoteIds = payload.extraScenes.map { it.scene.id }
         assertEquals("Remote scene IDs must be unique", remoteIds.size, remoteIds.toSet().size)

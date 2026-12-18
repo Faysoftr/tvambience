@@ -1514,6 +1514,84 @@
           "defaultMusicVolume": 0.75,
           "defaultAudioMode": "BOTH",
           "accentHex": "#D9607A"
+        },
+        {
+          "id": "sarap_ve_lounge_10_kapadokya_balon_terasi",
+          "title": "Kapadokya Balonları & Şarap Terası",
+          "subtitle": "Nevşehir gün doğumunda balon manzaralı sıcak Anadolu taş terası atmosferi",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/sarap_ve_lounge_10_kapadokya_balon_terasi.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/sarap_ve_lounge_10_kapadokya_balon_terasi.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+          "ambienceLabel": "Camda Yağmur",
+          "defaultAmbienceVolume": 0.4,
+          "musicTracks": [
+            {
+              "id": "wine_lounge_m",
+              "title": "Akşam Cazı",
+              "assetUri": "asset:///media/audio/music_wine_lounge.m4a"
+            },
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.75,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#D9607A"
+        },
+        {
+          "id": "sarap_ve_lounge_11_peribacalari_aksami",
+          "title": "Peribacaları Taş Vadi",
+          "subtitle": "Kapadokya'nın tarihi taş oyma peribacaları ve sıcak Anadolu akşam ışığı",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/sarap_ve_lounge_11_peribacalari_aksami.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/sarap_ve_lounge_11_peribacalari_aksami.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+          "ambienceLabel": "Camda Yağmur",
+          "defaultAmbienceVolume": 0.4,
+          "musicTracks": [
+            {
+              "id": "wine_lounge_m",
+              "title": "Akşam Cazı",
+              "assetUri": "asset:///media/audio/music_wine_lounge.m4a"
+            },
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.75,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#D9607A"
+        },
+        {
+          "id": "sarap_ve_lounge_12_sirince_bag_sarabi",
+          "title": "Şirince & Gün Batımı Bağları",
+          "subtitle": "Altın güneş ışığında uzanan üzüm bağları ve sıcak şarap akşamı huzuru",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/sarap_ve_lounge_12_sirince_bag_sarabi.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/sarap_ve_lounge_12_sirince_bag_sarabi.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+          "ambienceLabel": "Camda Yağmur",
+          "defaultAmbienceVolume": 0.4,
+          "musicTracks": [
+            {
+              "id": "wine_lounge_m",
+              "title": "Akşam Cazı",
+              "assetUri": "asset:///media/audio/music_wine_lounge.m4a"
+            },
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.75,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#D9607A"
         }
       ]
     },
@@ -1778,6 +1856,58 @@
           "defaultMusicVolume": 0.7,
           "defaultAudioMode": "MUSIC_ONLY",
           "accentHex": "#F58FB0"
+        },
+        {
+          "id": "romantik_09_kapadokya_balonlari",
+          "title": "Kapadokya Gün Doğumu Balonları",
+          "subtitle": "Nevşehir semalarında gün doğumunda süzülen renkli sıcak hava balonları",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/romantik_09_kapadokya_balonlari.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/romantik_09_kapadokya_balonlari.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+          "ambienceLabel": "Sakin Gece",
+          "defaultAmbienceVolume": 0.35,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.7,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#FF80A8"
+        },
+        {
+          "id": "romantik_10_nevsehir_vadi_balonlari",
+          "title": "Nevşehir Vadisinde Balonlar",
+          "subtitle": "Altın vadi kayalıkları üzerinde yükselen romantik Kapadokya balonları",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/romantik_10_nevsehir_vadi_balonlari.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/romantik_10_nevsehir_vadi_balonlari.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+          "ambienceLabel": "Sakin Gece",
+          "defaultAmbienceVolume": 0.35,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.7,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#FF80A8"
         }
       ]
     },
@@ -3986,6 +4116,275 @@
       ]
     },
     {
+      "id": "solar_system",
+      "title": "Güneş Sistemi",
+      "subtitle": "Güneş, Dünya, Ay, Mars, Satürn ve tüm görkemli gezegenler",
+      "iconKey": "SOLAR_SYSTEM",
+      "accentHex": "#F5B041",
+      "scenes": [
+        {
+          "id": "gunes_sistemi_01_gunes",
+          "title": "Güneş & Korona Alevleri",
+          "subtitle": "SDO gözlemevinden yüksek çözünürlüklü parlayan Güneş ve koronal fırtınalar",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/gunes_sistemi_01_gunes.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/gunes_sistemi_01_gunes.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Kozmik Derinlik",
+          "defaultAmbienceVolume": 0.45,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Kozmik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Yıldız Piyanosu",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.65,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#F5B041"
+        },
+        {
+          "id": "gunes_sistemi_02_merkur",
+          "title": "Merkür — Kraterli Gezegen",
+          "subtitle": "NASA MESSENGER verileriyle Güneş'e en yakın gezegen Merkür'ün renkli küresi",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/gunes_sistemi_02_merkur.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/gunes_sistemi_02_merkur.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Kozmik Derinlik",
+          "defaultAmbienceVolume": 0.45,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Kozmik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Yıldız Piyanosu",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.65,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#F5B041"
+        },
+        {
+          "id": "gunes_sistemi_03_venus",
+          "title": "Venüs — Altın Küre",
+          "subtitle": "NASA Magellan radar verileriyle parlayan gizemli Venüs yüzeyi",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/gunes_sistemi_03_venus.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/gunes_sistemi_03_venus.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Kozmik Derinlik",
+          "defaultAmbienceVolume": 0.45,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Kozmik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Yıldız Piyanosu",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.65,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#F5B041"
+        },
+        {
+          "id": "gunes_sistemi_04_dunya",
+          "title": "Dünya — Mavi Bilye",
+          "subtitle": "Uzayın karanlığında mavi okyanusları ve beyaz bulutlarıyla Dünya",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/gunes_sistemi_04_dunya.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/gunes_sistemi_04_dunya.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Kozmik Derinlik",
+          "defaultAmbienceVolume": 0.45,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Kozmik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Yıldız Piyanosu",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.65,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#F5B041"
+        },
+        {
+          "id": "gunes_sistemi_05_ay",
+          "title": "Ay — Dolunay Kraterleri",
+          "subtitle": "NASA Ay Keşif Uydusu'ndan kristal netliğinde dolunay manzarası",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/gunes_sistemi_05_ay.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/gunes_sistemi_05_ay.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Kozmik Derinlik",
+          "defaultAmbienceVolume": 0.45,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Kozmik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Yıldız Piyanosu",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.65,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#F5B041"
+        },
+        {
+          "id": "gunes_sistemi_06_mars",
+          "title": "Mars — Kızıl Gezegen",
+          "subtitle": "Devasa kanyonları ve kızıl çölleriyle Mars'ın yüksek çözünürlüklü küresi",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/gunes_sistemi_06_mars.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/gunes_sistemi_06_mars.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Kozmik Derinlik",
+          "defaultAmbienceVolume": 0.45,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Kozmik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Yıldız Piyanosu",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.65,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#F5B041"
+        },
+        {
+          "id": "gunes_sistemi_07_jupiter",
+          "title": "Jüpiter & Büyük Kırmızı Leke",
+          "subtitle": "Hubble teleskobundan Jüpiter'in renkli fırtına kuşakları ve Kızıl Leke",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/gunes_sistemi_07_jupiter.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/gunes_sistemi_07_jupiter.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Kozmik Derinlik",
+          "defaultAmbienceVolume": 0.45,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Kozmik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Yıldız Piyanosu",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.65,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#F5B041"
+        },
+        {
+          "id": "gunes_sistemi_08_saturn",
+          "title": "Satürn ve Altın Halkaları",
+          "subtitle": "Cassini uzay aracından Satürn ve görkemli buz halkaları",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/gunes_sistemi_08_saturn.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/gunes_sistemi_08_saturn.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Kozmik Derinlik",
+          "defaultAmbienceVolume": 0.45,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Kozmik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Yıldız Piyanosu",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.65,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#F5B041"
+        },
+        {
+          "id": "gunes_sistemi_09_uranus",
+          "title": "Uranüs — Buz Devi",
+          "subtitle": "Voyager 2 uzay aracından dingin camgöbeği rengiyle Uranüs",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/gunes_sistemi_09_uranus.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/gunes_sistemi_09_uranus.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Kozmik Derinlik",
+          "defaultAmbienceVolume": 0.45,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Kozmik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Yıldız Piyanosu",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.65,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#F5B041"
+        },
+        {
+          "id": "gunes_sistemi_10_neptun",
+          "title": "Neptün — Derin Mavi Gezegen",
+          "subtitle": "Voyager 2'nin gözünden kobalt mavisi Neptün ve beyaz fırtına bulutları",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/gunes_sistemi_10_neptun.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/gunes_sistemi_10_neptun.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Kozmik Derinlik",
+          "defaultAmbienceVolume": 0.45,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Kozmik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Yıldız Piyanosu",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.65,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#F5B041"
+        }
+      ]
+    },
+    {
       "id": "volcano",
       "title": "Yanardağ & Lav",
       "subtitle": "Kızgın lav akıntıları, kraterler ve ateşin gücü",
@@ -4251,6 +4650,813 @@
           "defaultMusicVolume": 0.5,
           "defaultAudioMode": "BOTH",
           "accentHex": "#FF7B54"
+        }
+      ]
+    },
+    {
+      "id": "sunset",
+      "title": "Gün Batımı",
+      "subtitle": "Altın ufuklar, kızıl gökyüzü ve huzurlu akşam ışıkları",
+      "iconKey": "SUNSET",
+      "accentHex": "#FF7B54",
+      "scenes": [
+        {
+          "id": "gun_batimi_01",
+          "title": "Kızıl Dağ Ufku",
+          "subtitle": "Karanlık dağ silüeti üzerinde turuncu ve kızıl şeritli sakin gün batımı",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/gun_batimi_01.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/gun_batimi_01.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceLabel": "Kumsal Dalgaları",
+          "defaultAmbienceVolume": 0.45,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.65,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#FF7B54"
+        },
+        {
+          "id": "gun_batimi_02",
+          "title": "Pembe ve Altın Alacakaranlık",
+          "subtitle": "Mavi gökyüzünü yaran alev rengi bulutlar ve dağ silüeti",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/gun_batimi_02.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/gun_batimi_02.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceLabel": "Kumsal Dalgaları",
+          "defaultAmbienceVolume": 0.45,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.65,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#FF7B54"
+        },
+        {
+          "id": "gun_batimi_03",
+          "title": "Ateş Rengi Zirve Bulutları",
+          "subtitle": "Sıradağların gerisinde mor, turuncu ve altın tonlu görkemli akşam göğü",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/gun_batimi_03.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/gun_batimi_03.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceLabel": "Kumsal Dalgaları",
+          "defaultAmbienceVolume": 0.45,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.65,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#FF7B54"
+        },
+        {
+          "id": "gun_batimi_04",
+          "title": "Kayalık Koyda Kızıl Gün Batımı",
+          "subtitle": "Eflatun ve kızıl gökyüzünü yansıtan kayalık okyanus kıyısı",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/gun_batimi_04.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/gun_batimi_04.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceLabel": "Kumsal Dalgaları",
+          "defaultAmbienceVolume": 0.45,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.65,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#FF7B54"
+        },
+        {
+          "id": "gun_batimi_05",
+          "title": "Altın Başak Tarlası",
+          "subtitle": "Hasat balyaları üzerinde altın ışıkla parlayan dingin gün batımı",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/gun_batimi_05.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/gun_batimi_05.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceLabel": "Kumsal Dalgaları",
+          "defaultAmbienceVolume": 0.45,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.65,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#FF7B54"
+        },
+        {
+          "id": "gun_batimi_06",
+          "title": "Ayna Göl & Altın Yansıma",
+          "subtitle": "Cam gibi durgun gölde altın şeritlerin kusursuz gün batımı yansıması",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/gun_batimi_06.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/gun_batimi_06.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceLabel": "Kumsal Dalgaları",
+          "defaultAmbienceVolume": 0.45,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.65,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#FF7B54"
+        },
+        {
+          "id": "gun_batimi_07",
+          "title": "Kehribar Dağ Silüetleri",
+          "subtitle": "Katmanlı tepelerin ardında parlayan saf kehribar ve turuncu ufuk",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/gun_batimi_07.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/gun_batimi_07.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceLabel": "Kumsal Dalgaları",
+          "defaultAmbienceVolume": 0.45,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.65,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#FF7B54"
+        },
+        {
+          "id": "gun_batimi_08",
+          "title": "Orman Üstünde Mavi Akşam",
+          "subtitle": "Mavi alacakaranlıkta çam ormanı tepeleri ve yumuşak ufuk ışığı",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/gun_batimi_08.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/gun_batimi_08.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceLabel": "Kumsal Dalgaları",
+          "defaultAmbienceVolume": 0.45,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.65,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#FF7B54"
+        },
+        {
+          "id": "gun_batimi_09",
+          "title": "Okyanusta Altın Veda",
+          "subtitle": "Ufuk çizgisine dokunan güneş ve bronz parıltılı okyanus dalgaları",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/gun_batimi_09.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/gun_batimi_09.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceLabel": "Kumsal Dalgaları",
+          "defaultAmbienceVolume": 0.45,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.65,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#FF7B54"
+        },
+        {
+          "id": "gun_batimi_10",
+          "title": "Pastel Dalgalar & Kum",
+          "subtitle": "Gül kurusu bulutların altında kıyıya vuran yumuşak akşam dalgaları",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/gun_batimi_10.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/gun_batimi_10.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceLabel": "Kumsal Dalgaları",
+          "defaultAmbienceVolume": 0.45,
+          "musicTracks": [
+            {
+              "id": "romantic_soft",
+              "title": "Romantik Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            },
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.65,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#FF7B54"
+        }
+      ]
+    },
+    {
+      "id": "clouds",
+      "title": "Bulutlar",
+      "subtitle": "Süzülen bulutlar, güneşli gökyüzü ve dingin yükseklikler",
+      "iconKey": "CLOUDS",
+      "accentHex": "#8ECAE6",
+      "scenes": [
+        {
+          "id": "bulutlar_01",
+          "title": "Altın Şafak Bulutları",
+          "subtitle": "Turuncu ve mavi gök arasında ateş gibi parlayan kabarık bulut kümeleri",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/bulutlar_01.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/bulutlar_01.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceLabel": "Gökyüzü Esintisi",
+          "defaultAmbienceVolume": 0.45,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "chill_summer",
+              "title": "Sakin Akustik",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.65,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#8ECAE6"
+        },
+        {
+          "id": "bulutlar_02",
+          "title": "Fırtına Sonrası Altın Işık",
+          "subtitle": "Mor ve lacivert bulutları yaran büyüleyici gün batımı huzmesi",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/bulutlar_02.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/bulutlar_02.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceLabel": "Gökyüzü Esintisi",
+          "defaultAmbienceVolume": 0.45,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "chill_summer",
+              "title": "Sakin Akustik",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.65,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#8ECAE6"
+        },
+        {
+          "id": "bulutlar_03",
+          "title": "Beyaz ve Gümüş Bulutlar",
+          "subtitle": "Yüksek irtifada sakin süzülen beyaz ve gümüş tonlu pamuk bulutlar",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/bulutlar_03.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/bulutlar_03.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceLabel": "Gökyüzü Esintisi",
+          "defaultAmbienceVolume": 0.45,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "chill_summer",
+              "title": "Sakin Akustik",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.65,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#8ECAE6"
+        },
+        {
+          "id": "bulutlar_04",
+          "title": "Kıyı ve Tekne Üzerinde Bulutlar",
+          "subtitle": "Sakin deniz ve tekne üzerinde süzülen geniş sonbahar bulutları",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/bulutlar_04.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/bulutlar_04.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceLabel": "Gökyüzü Esintisi",
+          "defaultAmbienceVolume": 0.45,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "chill_summer",
+              "title": "Sakin Akustik",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.65,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#8ECAE6"
+        },
+        {
+          "id": "bulutlar_05",
+          "title": "Siyah Beyaz Dramatik Bulutlar",
+          "subtitle": "Gökyüzünde heykel gibi şekillenen derin kontrastlı fırtına bulutları",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/bulutlar_05.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/bulutlar_05.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceLabel": "Gökyüzü Esintisi",
+          "defaultAmbienceVolume": 0.45,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "chill_summer",
+              "title": "Sakin Akustik",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.65,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#8ECAE6"
+        },
+        {
+          "id": "bulutlar_06",
+          "title": "Yükselen Gümüş Kümülüs",
+          "subtitle": "Gök mavisinde görkemle kabaran beyaz kümülüs bulut kuleleri",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/bulutlar_06.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/bulutlar_06.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceLabel": "Gökyüzü Esintisi",
+          "defaultAmbienceVolume": 0.45,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "chill_summer",
+              "title": "Sakin Akustik",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.65,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#8ECAE6"
+        },
+        {
+          "id": "bulutlar_07",
+          "title": "Güneşin Aydınlattığı Dev Bulut",
+          "subtitle": "Sıcak akşam ışığını bir kenarından yansıtan dev pamuk bulut",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/bulutlar_07.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/bulutlar_07.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceLabel": "Gökyüzü Esintisi",
+          "defaultAmbienceVolume": 0.45,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "chill_summer",
+              "title": "Sakin Akustik",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.65,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#8ECAE6"
+        },
+        {
+          "id": "bulutlar_08",
+          "title": "Derin Yağmur Bulutları",
+          "subtitle": "Gökyüzünü kaplayan yumuşak, koyu mavi ve gri yağmur bulutları",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/bulutlar_08.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/bulutlar_08.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceLabel": "Gökyüzü Esintisi",
+          "defaultAmbienceVolume": 0.45,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "chill_summer",
+              "title": "Sakin Akustik",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.65,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#8ECAE6"
+        },
+        {
+          "id": "bulutlar_09",
+          "title": "Altın Gökyüzü Süzülüşü",
+          "subtitle": "Gün batımı bulutları arasında süzülen zarif uçak silüeti",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/bulutlar_09.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/bulutlar_09.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceLabel": "Gökyüzü Esintisi",
+          "defaultAmbienceVolume": 0.45,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "chill_summer",
+              "title": "Sakin Akustik",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.65,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#8ECAE6"
+        },
+        {
+          "id": "bulutlar_10",
+          "title": "Eflatun Bulut Denizi",
+          "subtitle": "Mor ve gümüş tonlu katmanlı bulutların üzerinde huzurlu gökyüzü",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/bulutlar_10.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/bulutlar_10.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceLabel": "Gökyüzü Esintisi",
+          "defaultAmbienceVolume": 0.45,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "chill_summer",
+              "title": "Sakin Akustik",
+              "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.65,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#8ECAE6"
+        }
+      ]
+    },
+    {
+      "id": "mountains",
+      "title": "Dağlar",
+      "subtitle": "Görkemli zirveler, alp vadileri ve nefes kesen dağ manzaraları",
+      "iconKey": "MOUNTAINS",
+      "accentHex": "#60A5FA",
+      "scenes": [
+        {
+          "id": "daglar_01",
+          "title": "Kızıl Orman & Karlı Zirveler",
+          "subtitle": "Kabarık bulutların altında altın orman ve karlı alp dağları",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/daglar_01.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/daglar_01.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Zirve Rüzgarı",
+          "defaultAmbienceVolume": 0.55,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "romantic_soft",
+              "title": "Sakin Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.6,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#60A5FA"
+        },
+        {
+          "id": "daglar_02",
+          "title": "Yosemite Granit Kayalıkları",
+          "subtitle": "Gür çam vadisi, görkemli granit duvarlar ve yüksek dağ şelalesi",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/daglar_02.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/daglar_02.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Zirve Rüzgarı",
+          "defaultAmbienceVolume": 0.55,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "romantic_soft",
+              "title": "Sakin Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.6,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#60A5FA"
+        },
+        {
+          "id": "daglar_03",
+          "title": "Buzlu Sıradağ Zirveleri",
+          "subtitle": "Sert kaya dokusu ve taze kar örtüsüyle heybetli alp sıradağları",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/daglar_03.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/daglar_03.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Zirve Rüzgarı",
+          "defaultAmbienceVolume": 0.55,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "romantic_soft",
+              "title": "Sakin Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.6,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#60A5FA"
+        },
+        {
+          "id": "daglar_04",
+          "title": "Kır Çiçekli Dağ Gölü",
+          "subtitle": "Yabani kır çiçekleri ve sarp kaya duvarlarıyla çevrili berrak yayla gölü",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/daglar_04.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/daglar_04.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Zirve Rüzgarı",
+          "defaultAmbienceVolume": 0.55,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "romantic_soft",
+              "title": "Sakin Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.6,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#60A5FA"
+        },
+        {
+          "id": "daglar_05",
+          "title": "Turkuaz Buzul Gölü",
+          "subtitle": "Zümrüt-turkuaz suyuyla dik kireçtaşı zirvelerinin eteğindeki dağ gölü",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/daglar_05.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/daglar_05.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Zirve Rüzgarı",
+          "defaultAmbienceVolume": 0.55,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "romantic_soft",
+              "title": "Sakin Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.6,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#60A5FA"
+        },
+        {
+          "id": "daglar_06",
+          "title": "Berrak Mavi Gökte Zirveler",
+          "subtitle": "Saf gök mavisinin altında sakin dağ gölüne uzanan karlı sıra dağlar",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/daglar_06.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/daglar_06.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Zirve Rüzgarı",
+          "defaultAmbienceVolume": 0.55,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "romantic_soft",
+              "title": "Sakin Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.6,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#60A5FA"
+        },
+        {
+          "id": "daglar_07",
+          "title": "Zümrüt Vadi & Krater Gölü",
+          "subtitle": "Yeşil yaylaların kucağında bulutları yansıtan dingin yüksek dağ gölü",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/daglar_07.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/daglar_07.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Zirve Rüzgarı",
+          "defaultAmbienceVolume": 0.55,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "romantic_soft",
+              "title": "Sakin Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.6,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#60A5FA"
+        },
+        {
+          "id": "daglar_08",
+          "title": "Sarp Kayalık & Yeşil Vadi",
+          "subtitle": "Yüksek kireçtaşı kayalıkların eteğinde yemyeşil alp çayırlığı ve göl",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/daglar_08.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/daglar_08.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Zirve Rüzgarı",
+          "defaultAmbienceVolume": 0.55,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "romantic_soft",
+              "title": "Sakin Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.6,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#60A5FA"
+        },
+        {
+          "id": "daglar_09",
+          "title": "Sisli Siyah Kaya Zirveleri",
+          "subtitle": "Dramatik bulut örtüsü altında kar benekli görkemli dağ duvarları",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/daglar_09.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/daglar_09.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Zirve Rüzgarı",
+          "defaultAmbienceVolume": 0.55,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "romantic_soft",
+              "title": "Sakin Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.6,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#60A5FA"
+        },
+        {
+          "id": "daglar_10",
+          "title": "Göklerin Üstünde Zirve Yürüyüşü",
+          "subtitle": "Fiyort göllerine bakan kar serpmeli bıçak sırtı dağ manzarası",
+          "visualType": "IMAGE",
+          "visualUri": "file:///android_asset/media/image/daglar_10.jpg",
+          "thumbnailUri": "file:///android_asset/media/thumbs/daglar_10.jpg",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceLabel": "Zirve Rüzgarı",
+          "defaultAmbienceVolume": 0.55,
+          "musicTracks": [
+            {
+              "id": "warm_piano",
+              "title": "Sıcak Piyano",
+              "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+            },
+            {
+              "id": "romantic_soft",
+              "title": "Sakin Melodi",
+              "assetUri": "asset:///media/audio/music_romantic.m4a"
+            }
+          ],
+          "defaultMusicVolume": 0.6,
+          "defaultAudioMode": "BOTH",
+          "accentHex": "#60A5FA"
         }
       ]
     }

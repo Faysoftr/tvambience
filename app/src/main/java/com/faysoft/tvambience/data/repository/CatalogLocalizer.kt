@@ -24,7 +24,11 @@ object CatalogLocalizer {
         "cute_birds" to (R.string.cat_cute_birds_title to R.string.cat_cute_birds_subtitle),
         "landscapes" to (R.string.cat_landscapes_title to R.string.cat_landscapes_subtitle),
         "space" to (R.string.cat_space_title to R.string.cat_space_subtitle),
-        "volcano" to (R.string.cat_volcano_title to R.string.cat_volcano_subtitle)
+        "solar_system" to (R.string.cat_solar_system_title to R.string.cat_solar_system_subtitle),
+        "volcano" to (R.string.cat_volcano_title to R.string.cat_volcano_subtitle),
+        "sunset" to (R.string.cat_sunset_title to R.string.cat_sunset_subtitle),
+        "clouds" to (R.string.cat_clouds_title to R.string.cat_clouds_subtitle),
+        "mountains" to (R.string.cat_mountains_title to R.string.cat_mountains_subtitle)
     )
 
     private val ambienceLabelMap: Map<String, Int> = mapOf(

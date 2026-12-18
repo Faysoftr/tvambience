@@ -2,11 +2,18 @@ package com.faysoft.tvambience.ui
 
 import android.app.Activity
 import android.view.WindowManager
+import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
+import androidx.compose.animation.scaleIn
+import androidx.compose.animation.scaleOut
 import androidx.compose.animation.togetherWith
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.DisposableEffect
@@ -15,6 +22,9 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalLayoutDirection
@@ -29,10 +39,12 @@ import com.faysoft.tvambience.R
 import com.faysoft.tvambience.data.preferences.AppLanguage
 import com.faysoft.tvambience.player.AmbienceViewModel
 import com.faysoft.tvambience.player.PlayerUiState
+import com.faysoft.tvambience.ui.home.HomeDonateModal
 import com.faysoft.tvambience.ui.home.HomeScreen
 import com.faysoft.tvambience.ui.locale.LocaleHelper
 import com.faysoft.tvambience.ui.player.PlayerScreen
 import com.faysoft.tvambience.ui.theme.TvAmbienceTheme
+import com.faysoft.tvambience.ui.theme.parseHexColor
 
 @Composable
 fun TvAmbienceApp(
@@ -44,6 +56,7 @@ fun TvAmbienceApp(
     val selectedMood by viewModel.selectedMood.collectAsStateWithLifecycle()
     val lastHomeSelection by viewModel.lastHomeSelection.collectAsStateWithLifecycle()
     val donationUiState by viewModel.donationUiState.collectAsStateWithLifecycle()
+    val showAutoDonateModal by viewModel.showAutoDonateModal.collectAsStateWithLifecycle()
 
     val lifecycleOwner = LocalLifecycleOwner.current
     val activityContext = LocalContext.current
@@ -111,7 +124,13 @@ fun TvAmbienceApp(
         val effectOffToast = stringResource(R.string.player_effect_off_toast)
 
         TvAmbienceTheme {
-            AnimatedContent(
+            val activeAccentHex = uiState.currentScene?.accentHex
+                ?: catalog.categories.firstOrNull { it.id == lastHomeSelection.categoryId }?.accentHex
+                ?: "#FF9A4A"
+            val modalAccent = parseHexColor(activeAccentHex)
+
+            Box(modifier = Modifier.fillMaxSize()) {
+                AnimatedContent(
                 targetState = uiState.currentScene != null,
                 transitionSpec = {
                     fadeIn(tween(durationMillis = 400)) togetherWith
@@ -195,6 +214,40 @@ fun TvAmbienceApp(
                             )
                         }
                     )
+                }
+            }
+
+                AnimatedVisibility(
+                    visible = showAutoDonateModal,
+                    enter = fadeIn(tween(220)),
+                    exit = fadeOut(tween(180)),
+                    modifier = Modifier.fillMaxSize()
+                ) {
+                    BackHandler(enabled = true) {
+                        viewModel.dismissAutoDonateModal()
+                    }
+                    Box(
+                        modifier = Modifier
+                            .fillMaxSize()
+                            .background(Color(0xA604060A)),
+                        contentAlignment = Alignment.Center
+                    ) {
+                        AnimatedVisibility(
+                            visible = showAutoDonateModal,
+                            enter = fadeIn(tween(220)) + scaleIn(tween(240), initialScale = 0.94f),
+                            exit = fadeOut(tween(180)) + scaleOut(tween(180), targetScale = 0.96f)
+                        ) {
+                            HomeDonateModal(
+                                donationUiState = donationUiState,
+                                accent = modalAccent,
+                                onSelectTier = { tier ->
+                                    (activityContext as? Activity)?.let { activity ->
+                                        viewModel.launchDonation(activity, tier)
+                                    }
+                                }
+                            )
+                        }
+                    }
                 }
             }
         }

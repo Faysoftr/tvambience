@@ -107,7 +107,7 @@ class LocalizationTest {
         val assetsDir = File(mainDir, "assets")
         val catalog = CatalogParser.parse(File(assetsDir, "catalog.json").readText(Charsets.UTF_8))
         val expectedSceneIds = catalog.categories.flatMap { it.scenes }.map { it.id }.toSet()
-        assertTrue(expectedSceneIds.size >= 162)
+        assertTrue(expectedSceneIds.size >= 207)
 
         val sceneLanguages = listOf("en", "es", "zh", "hi", "ar", "fr", "pt", "ru", "de", "ja")
         for (lang in sceneLanguages) {

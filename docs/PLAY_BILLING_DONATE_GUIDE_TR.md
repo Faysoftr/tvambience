@@ -1,6 +1,6 @@
 # OmniAtmos — Google Play Bağış (In-App Tip) Kurulum Rehberi
 
-Bu rehber, uygulamaya eklenen **Google Play Billing 7.1.1** destekli gönüllü bağış modalının Play Console'da nasıl aktif edileceğini özetler.
+Bu rehber, uygulamaya eklenen **Google Play Billing 8.3.0** destekli gönüllü bağış modalının Play Console'da nasıl aktif edileceğini özetler.
 
 ---
 

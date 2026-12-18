@@ -36,6 +36,7 @@
     <string name="home_drawer_donate_subtitle">ساعدنا في إضافة مشاهد 4K جديدة</string>
     <string name="donate_modal_title">ادعم OmniAtmos</string>
     <string name="donate_modal_subtitle">دعمك الطوعي يساعد في إنتاج مشاهد 4K جديدة وموسيقى هادئة</string>
+    <string name="donate_free_app_message">تطبيقنا مجاني بالكامل؛ تبرعاتكم ومساهماتكم مهمة جداً لتطوير OmniAtmos واستمراره. شكراً جزيلاً لكم مقدماً!</string>
     <string name="donate_popular_badge">الأكثر شيوعاً</string>
     <string name="donate_tier_small_title">قهوة دافئة</string>
     <string name="donate_tier_small_desc">لفتة بسيطة تحافظ على استمرار الاستوديو</string>
@@ -167,8 +168,16 @@
     <string name="cat_landscapes_subtitle">جبال وبحيرات وشلالات حقيقية بدقة 2K</string>
     <string name="cat_space_title">الفضاء والكون</string>
     <string name="cat_space_subtitle">مجرات وسدم ودرب التبانة وأعماق الفضاء</string>
+    <string name="cat_solar_system_title">المجموعة الشمسية</string>
+    <string name="cat_solar_system_subtitle">الشمس والأرض والقمر والمريخ وزحل وجميع الكواكب الرائعة</string>
     <string name="cat_volcano_title">البراكين والحمم</string>
     <string name="cat_volcano_subtitle">أنهار الحمم المتوهجة والفوهات وقوة النار</string>
+    <string name="cat_sunset_title">غروب الشمس</string>
+    <string name="cat_sunset_subtitle">آفاق ذهبية وسماء قرمزية وأمسيات هادئة</string>
+    <string name="cat_clouds_title">الغيوم والسماء</string>
+    <string name="cat_clouds_subtitle">سحب عابرة وأشعة شمس وسكينة في الأعالي</string>
+    <string name="cat_mountains_title">الجبال</string>
+    <string name="cat_mountains_subtitle">قمم شاهقة ووديان ألبية ومشاهد طبيعية خلابة</string>
 
     <!-- Ambience Sound Labels -->
     <string name="amb_fire_crackle">طقطقة النار</string>

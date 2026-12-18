@@ -36,6 +36,7 @@
     <string name="home_drawer_donate_subtitle">Yeni 4K sahneler için katkı sağla</string>
     <string name="donate_modal_title">OmniAtmos\'a Destek Ol</string>
     <string name="donate_modal_subtitle">Gönüllü desteğin yeni 4K sahneler, akıcı döngüler ve müzikler üretmemize güç verir</string>
+    <string name="donate_free_app_message">Uygulamamız tamamen ücretsizdir; bağışlarınız ve katkılarınız uygulamamızın geliştirilmesi için çok önemlidir. Şimdiden teşekkür ederiz.</string>
     <string name="donate_popular_badge">Popüler</string>
     <string name="donate_tier_small_title">Sıcak Bir Kahve</string>
     <string name="donate_tier_small_desc">Stüdyomuzun sıcak kalmasına küçük ve tatlı bir katkı</string>
@@ -167,8 +168,16 @@
     <string name="cat_landscapes_subtitle">Gerçek 2K dağ, göl, şelale ve doğa manzaraları</string>
     <string name="cat_space_title">Uzay &amp; Kozmos</string>
     <string name="cat_space_subtitle">Galaksiler, bulutsular, Samanyolu ve derin uzay</string>
+    <string name="cat_solar_system_title">Güneş Sistemi</string>
+    <string name="cat_solar_system_subtitle">Güneş, Dünya, Ay, Mars, Satürn ve tüm görkemli gezegenler</string>
     <string name="cat_volcano_title">Yanardağ &amp; Lav</string>
     <string name="cat_volcano_subtitle">Kızgın lav akıntıları, kraterler ve ateşin gücü</string>
+    <string name="cat_sunset_title">Gün Batımı</string>
+    <string name="cat_sunset_subtitle">Altın ufuklar, kızıl gökyüzü ve huzurlu akşam ışıkları</string>
+    <string name="cat_clouds_title">Bulutlar</string>
+    <string name="cat_clouds_subtitle">Süzülen bulutlar, güneşli gökyüzü ve dingin yükseklikler</string>
+    <string name="cat_mountains_title">Dağlar</string>
+    <string name="cat_mountains_subtitle">Görkemli zirveler, alp vadileri ve nefes kesen dağ manzaraları</string>
 
     <!-- Ambience Sound Labels -->
     <string name="amb_fire_crackle">Ateş Çıtırtısı</string>

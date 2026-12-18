@@ -1,164 +1,830 @@
 {
-  "yilbasi_noel_01_somine_ve_agac": ["Weihnachtsbaum & Kamin", "Gemütliche Festnacht mit beleuchteter Tanne, Steinkamin und leisem Schnee draußen"],
-  "yilbasi_noel_02_karli_yilbasi_koyu": ["Verschneites Weihnachtsdorf", "Riesiger Weihnachtsbaum und leuchtende Holzbuden in der blauen Dämmerung"],
-  "yilbasi_noel_03_pencereden_kar_ve_isik": ["Weihnachtsfenster & Schnee", "Warmer Blick durch Tannengirlanden und goldene Lichter in den Winterwald"],
-  "yilbasi_noel_04_kuzey_kutbu_kulubesi": ["Nordpol-Blockhütte", "Verschneite Holzhütte im Tannenwald, geschmückt mit goldenen Lichterketten"],
-  "yilbasi_noel_05_altin_yilbasi_sofrasi": ["Goldene Festlichter", "Rot-goldene Kerzen, Tannenzweige und weiches Weihnachtsbaum-Bokeh"],
-  "yilbasi_noel_06_yilbasi_havai_fisek": ["Silvester-Feuerwerk am See", "Goldenes Mitternachtsfeuerwerk über einer verschneiten Kleinstadt am See"],
-  "yilbasi_noel_07_isikli_dev_agac": ["Funkelnder Weihnachtsbaum", "Prächtige Tanne, erstrahlt von hunderten warmen goldenen Lichtern"],
-  "yilbasi_noel_08_kardan_adam_isiklari": ["Schneemann & Warmes Bokeh", "Freundlich lächelnder Schneemann vor festlich leuchtenden Lichtern"],
-  "yilbasi_noel_09_karli_gece_agaci": ["Weihnachtsbaum im Schneepark", "Festlich beleuchteter Baum in einem nächtlichen Park voller Schnee"],
-  "yilbasi_noel_10_suslu_yilbasi_bokeh": ["Rote Kugeln & Tannenzweig", "Klassische glänzende rote Christbaumkugeln zwischen frischem Tannengrün"],
-  "warm_fire_01": ["Steinkamin-Feuer", "Glühende Eichenscheite und warme Flammen in einer Berghütte aus Holz"],
-  "warm_fire_02": ["Lagerfeuer unterm Sternenhimmel", "Knisterndes Lagerfeuer unter klaren Sternen auf einer Waldlichtung"],
-  "sicak_ve_somine_01_iskandinav_evi": ["Nordisches Kaminzimmer", "Warmes Holzzimmer im Schein von Steinkamin und Kerzen in der Winternacht"],
-  "sicak_ve_somine_02_mum_kosesi": ["Warme Kerzenecke", "Goldenes Bokeh und sanfter Kerzenschein neben einem rustikalen Holzkamin"],
-  "sicak_ve_somine_03_col_kamp_atesi": ["Wüstencanyon-Lagerfeuer", "Warmes Lagerfeuer, das rote Sandsteinfelsen unter der Milchstraße erhellt"],
-  "sicak_ve_somine_04_kutuphane_sominesi": ["Bibliotheks-Kamin", "Abendliche Behaglichkeit bei Bücherregalen, Ledersesseln und Marmorkamin"],
-  "sicak_ve_somine_05_modern_cam_somine": ["Moderner Glaskamin", "Zeitgemäße Glas-Kaminflammen vor verregneten Lichtern der Großstadt"],
-  "sicak_ve_somine_06_alevli_somine": ["Lebendige Kaminflammen", "Warme Flammen, die fröhlich über dunkle Holzscheite knisternd tanzen"],
-  "sicak_ve_somine_07_orman_kamp_atesi": ["Waldlichtung-Lagerfeuer", "Friedliches Lagerfeuer im Abenddunkel zwischen hohen Waldbäumen"],
-  "sicak_ve_somine_08_ahsap_kulube_soba": ["Holzhütten-Kaminofen", "Klassischer Ofen mit sichtbaren Flammen in einer gemütlichen Berghütte"],
-  "winter_snow_01": ["Verschneite Berghütte", "Leiser Schneefall in der blauen Dämmerung und goldene Fensterlichter"],
-  "kis_ve_kar_01_kuzey_isiklari": ["Nordlichter & Gefrorener See", "Smaragdgrüne und violette Polarlichter gespiegelt auf vereistem Bergsee"],
-  "kis_ve_kar_02_pencereden_kar": ["Schneefall durchs Fenster", "Blick aus warmer Holzhütte in den verschneiten Wald bei Dämmerung"],
-  "kis_ve_kar_03_karli_koy_fenerleri": ["Laternen im Schneewald", "Warme Steinlaternen entlang eines stillen Zedernpfads im Winterschnee"],
-  "kis_ve_kar_04_buzlu_alp_golu": ["Alpensee im Wintermorgen", "Spiegelglatter gefrorener See mit pastellrosa Berggipfeln bei Sonnenaufgang"],
-  "kis_ve_kar_05_buz_magarasi": ["Blaue Eishöhle", "Durchscheinendes türkises Licht und Kristallbögen in isländischem Gletscher"],
-  "kis_ve_kar_06_karli_dag_koyu": ["Alpendorf in der Abenddämmerung", "Warm beleuchtete Chalets am Fuße verschneiter Berggipfel"],
-  "kis_ve_kar_07_fiyort_alacakaranlik": ["Norwegischer Fjord bei Nacht", "Fjordlichter auf ruhigem Wasser zwischen steilen verschneiten Felsen"],
-  "kis_ve_kar_08_gece_parlayan_kulube": ["Leuchtende Waldhütte im Schnee", "Zauberhafte Hütte voller goldenem Schein inmitten der Winternacht"],
-  "kis_ve_kar_09_karli_vadi_koyu": ["Verschneites Gebirgsdorf", "Winterdorf eingebettet zwischen schneebedeckten Tannen und hohen Gipfeln"],
-  "sea_summer_01": ["Goldener Mittelmeer-Sonnenuntergang", "Warmes goldenes Abendlicht über einer ruhigen felsigen Mittelmeerbucht"],
-  "sea_summer_02": ["Türkise Tropenlagune", "Weißer Sandstrand, Palmenschatten und kristallklares türkises Wasser"],
-  "sea_summer_03": ["Nachtmeer im Mondlicht", "Silbriges Mondlicht über sanften Wellen in einer sternklaren Sommernacht"],
-  "deniz_ve_yaz_01_biyoluminesans_kumsal": ["Biolumineszenter Nachtstrand", "Ruhige tropische Wellen im sanften blauen Meeresleuchten unterm Sternenzelt"],
-  "deniz_ve_yaz_02_ege_koyu_terasi": ["Ägäis-Bucht & Bougainvillea", "Steinterrasse mit rosa Blüten mit Blick über eine türkise Ägäisbucht"],
-  "deniz_ve_yaz_03_deniz_feneri_gun_batimi": ["Leuchtturm im Abendrot", "Weißer Leuchtturm auf felsigem Kap strahlt im tiefroten Sonnenuntergang"],
-  "deniz_ve_yaz_04_maldivler_iskelesi": ["Tropischer Ozeansteg", "Holzsteg über spiegelglatter türkiser Lagune im pastellfarbenen Morgenrot"],
-  "deniz_ve_yaz_05_altin_saat_kumsali": ["Wellen der Goldenen Stunde", "Sanfte türkise Sommerwellen rollen im warmen Abendlicht an den Strand"],
-  "deniz_ve_yaz_06_mor_gok_dalgalar": ["Violetter Himmel & Küste", "Friedliche Meeresküste im sanften Schein rosa und violetter Wolken"],
-  "deniz_ve_yaz_07_palmiye_gun_batimi": ["Palme & Tropischer Sonnenuntergang", "Elegante Palmensilhouette vor farbenprächtigem Tropenhimmel"],
-  "spring_nature_01": ["Smaragdwald nach dem Regen", "Morgenlicht filtert durch moosige Bäume und leichten Bachnebel"],
-  "bahar_ve_doga_01_kiraz_cicekleri": ["Kirschblüten-Teich", "Blühende Sakurabäume im goldenen Frühlingslicht am spiegelglatten Teich"],
-  "bahar_ve_doga_02_lavanta_tarlasi": ["Lavendelfelder bei Sonnenuntergang", "Endlose violette Lavendelreihen unter warmer Abendsonne der Provence"],
-  "bahar_ve_doga_03_bambu_ormani": ["Nebliger Bambuswald", "Goldene Morgenstrahlen durch hohe grüne Bambushalme über Moospfad"],
-  "bahar_ve_doga_04_zumrut_selale": ["Smaragd-Wasserfall-Lagune", "Wasserfall stürzt zwischen Farnen und Blüten in eine klare Lagune"],
-  "bahar_ve_doga_05_nilufer_goleti": ["Seerosenteich am Morgen", "Stiller Teich voller rosa Seerosen unter hängenden Weidenzweigen"],
-  "bahar_ve_doga_06_cicekli_yayla": ["Blühende Bergwiese", "Frühlingshochland voller bunter Wildblumen vor nebeligen grünen Hügeln"],
-  "bahar_ve_doga_07_yosunlu_dere": ["Moosiger Waldbach", "Seidiger Frühlingsbach plätschert über moosbedeckte Steine im Wald"],
-  "bahar_ve_doga_08_cicek_tarlasi_gun_batimi": ["Blumenfeld im Abendlicht", "Buntes Frühlingsfeld erleuchtet vom warmen Glanz der Abendsonne"],
-  "bahar_ve_doga_09_lale_bahcesi_sabah": ["Tulpengarten im Morgenlicht", "Leuchtender rosa Tulpengarten gebadet in weichem Morgenlicht"],
-  "wine_lounge_01": ["Wein & Verregnete Stadtlichter", "Weingläser im Kerzenschein am regennassen Fenster vor Nachtlichtern"],
-  "sarap_ve_lounge_01_toskana_mahzeni": ["Toskanischer Stein-Weinkeller", "Gereifte Eichenfässer im warmen Bernsteinlicht eines alten Steinkellers"],
-  "sarap_ve_lounge_02_caz_kulubu": ["Schummriger Jazzclub", "Samtsessel, warmes Bühnenlicht und ein gemütlicher Konzertflügel"],
-  "sarap_ve_lounge_03_speakeasy_kose": ["Amber-Speakeasy-Ecke", "Edison-Lampen, Ledersessel und Weinkaraffe auf Walnusstisch"],
-  "sarap_ve_lounge_04_bag_evi_aksami": ["Weinberg-Abendwein", "Kerzenlicht auf Steinterrasse mit Blick auf toskanische Weinberge"],
-  "sarap_ve_lounge_05_penthouse_yagmur": ["Regnerische Penthouse-Lounge", "Stadtlichter hinter Regentropfen neben Weingläsern und Kerzen"],
-  "sarap_ve_lounge_06_plak_kosesi": ["Vintage Vinyl & Wein-Ecke", "Warmer Röhrenverstärker, drehende Schallplatte und sanftes Bernsteinlicht"],
-  "sarap_ve_lounge_07_yagmurlu_kafe": ["Regnerisches Nachtcafé", "Gemütliches Café mit Messingleuchter gegenüber nasser Straßenlaternen"],
-  "sarap_ve_lounge_08_mese_fici_mahzeni": ["Dunkler Eichenfass-Keller", "Reihen traditioneller Weinfässer ruhen im gedämpften Kellerlicht"],
-  "sarap_ve_lounge_09_mum_isigi_sarap_sofrasi": ["Kerzenlicht-Weintafel", "Edle Weingläser, Karaffe und flackernde Kerzen in abendlicher Ruhe"],
-  "romantic_01": ["Himmelslaternen & See", "Hunderte leuchtende Wunsch-Laternen steigen über ruhigem Wasser auf"],
-  "romantic_02": ["Romantischer Steg im Vollmond", "Stiller Bergsee spiegelt rosa-violette Wolken am beleuchteten Holzsteg"],
-  "romantik_01_mum_isigi_balkon": ["Nachtbalkon im Kerzenschein", "Leichte Vorhänge und Kerzenterrasse über sternklarer Mittelmeerbucht"],
-  "romantik_02_paris_terasi": ["Dachterrasse in der Dämmerung", "Lichterketten, Rosen und pastellvioletter Sonnenuntergang über der Stadt"],
-  "romantik_03_sahilde_gun_batimi": ["Goldener Strand-Sonnenuntergang", "Zwei warme Laternen auf stillem Sandstrand vor rosa Abendhimmel"],
-  "romantik_04_yildizli_gol_kayigi": ["Nachtboot auf dem Sternensee", "Holzboot mit Laterne gleitet über Spiegelwasser unter der Milchstraße"],
-  "romantik_05_atesbocegi_ormani": ["Glühwürmchen-Wald", "Hunderte goldene Glühwürmchen tanzen in tiefblauer Sommerdämmerung"],
-  "romantik_06_fenerli_iskele_gecesi": ["Laternen-Nachtsteg", "Holzsteg beleuchtet von warmen Laternen über ruhigem Nachtsee"],
-  "romantik_07_sehir_manzarali_mum_isigi": ["Kerzenschein über der Stadt", "Romantischer Abend im Kerzenlicht vor schimmernder Skyline"],
-  "romantik_08_pembe_alacakaranlik_fener": ["Rosa Himmel & Zwillingslaternen", "Zwei warme Straßenlaternen vor sanftem rosa-blauem Abendhimmel"],
-  "dance_party_01": ["Neon-Wolkenkratzer-Terrasse", "Cyber-Skyline im leuchtenden Cyan- und Magenta-Neonlicht"],
-  "dans_ve_parti_01_synthwave_ufuk": ["Retro Synthwave Horizont", "80er-Neon-Sonnenuntergangsgitter mit magenta und türkisen Lasern"],
-  "dans_ve_parti_02_disko_kuresi": ["Kristall-Diskokugel-Lichter", "Tanzfläche erstrahlt in goldenen, violetten und cyanfarbenen Reflexen"],
-  "dans_ve_parti_03_neon_tokyo_yagmuru": ["Neonstraße im Regen", "Pinke und elektrische blaue Neonlichter spiegeln sich im nassen Asphalt"],
-  "dans_ve_parti_04_lazer_kulup": ["Laserlicht-Nachtclub", "Nebliger Club erfüllt von intensiven Cyan-, Violett- und Magenta-Lasern"],
-  "dans_ve_parti_05_neon_tunel": ["Unendlicher Neontunnel", "Geometrische türkise und pinke Lichtringe auf spiegelndem Boden"],
-  "dans_ve_parti_06_festival_gecesi": ["Nacht-Festival-Lichter", "Goldene, magenta und cyan Bühnenstrahler unter dem Sommersternenhimmel"],
-  "dans_ve_parti_07_disko_kuresi_isiklari": ["Drehende Diskokugel-Strahlen", "Glänzende Kugel wirft goldene und rote Lichtspuren in die Dunkelheit"],
-  "dans_ve_parti_08_mavi_lazer_show": ["Blaue Laser-Lichtshow", "Intensive elektrisch-blaue Laserstrahlen fächern sich von der Bühne auf"],
-  "dans_ve_parti_09_neon_lazer_konser": ["Blau-Grünes Laserkonzert", "Leuchtende blaue und grüne Strahlen steigen beim Open-Air-Konzert auf"],
-  "fantasy_realms_01": ["Schwebende Himmelsinseln", "Weiße Marmortempel und Wasserfälle über einem goldenen Wolkenmeer"],
-  "fantasy_realms_02": ["Kosmisches Nebel-Observatorium", "Sternenzitadelle mit Blick auf türkise, goldene und magenta Nebel"],
-  "fantasy_realms_03": ["Versunkener Tempel von Atlantis", "Tiefseetempel zwischen leuchtenden Korallen und schwebenden Mantas"],
-  "fantastik_alemler_01_yuzen_kutuphane": ["Schwebende Höhlenbibliothek", "Marmortreppen, Wasserfälle und Laternen in lichtdurchfluteter Grotte"],
-  "fantastik_alemler_02_lav_ve_yildizlar": ["Reich aus Lava & Sternen", "Glühende Lavaflüsse und biolumineszente Kristalle unter der Milchstraße"],
-  "fantastik_alemler_03_denizalti_sehri": ["Unterwasserstadt aus Glaskuppeln", "Gold beleuchtete Glaskuppeln und Meerestiere am tiefen Meeresgrund"],
-  "fantastik_alemler_04_ruya_treni": ["Traumzug über Wolkenmeer", "Verzauberter Zug gleitet auf Kristallschienen über Abendwolken"],
-  "fantastik_alemler_05_kristal_orman": ["Biolumineszenter Kristallwald", "Leuchtende türkise und violette Riesenkristalle im Zaubernebel"],
-  "fantastik_alemler_06_aurora_katedrali": ["Polarlicht-Eiskathedrale", "Majestätische Eiskathedrale über gefrorenem Fjord unterm Nordlicht"],
-  "fantastik_alemler_07_altin_ejderha_vadisi": ["Tal des Goldenen Drachen", "Monumentale Drachenstatuen und Wasserfälle im smaragdgrünen Dunst"],
-  "fantastik_alemler_08_zaman_saati_kulesi": ["Uhrenturm der Sterne", "Goldene Zahnräder drehen zwischen Sternenstaub und buntem Glaslicht"],
-  "fantastik_alemler_09_dev_mantar_koyu": ["Dorf der Riesenpilze", "Leuchtendes Märchendorf unter riesigen Pilzen und Glühwürmchen"],
-  "sevimli_hayvanlar_01_somine_kedi": ["Schlafende Katze am Kamin", "Süße rote Katze schläft auf weicher Decke im warmen Kaminschein"],
-  "sevimli_hayvanlar_02_golden_yavrusu": ["Golden-Welpe zwischen Blumen", "Entzückender Welpe ruht im Abendlicht auf einer blühenden Frühlingswiese"],
-  "sevimli_hayvanlar_03_tavsan_bahcesi": ["Gartenhäschen im Gänseblümchenfeld", "Flauschiges Kaninchen sitzt friedlich im Morgenlicht voller Gänseblümchen"],
-  "sevimli_hayvanlar_04_kizil_panda": ["Roter Panda im Bambus", "Liebenswerter roter Panda entspannt ruhig zwischen grünen Bambusblättern"],
-  "sevimli_hayvanlar_05_kedi_yavrulari": ["Kätzchen schlafen im Korb", "Zwei winzige Kätzchen kuscheln sich morgens im Weidenkörbchen"],
-  "sevimli_hayvanlar_06_corgi_sonbahar": ["Fröhlicher Herbst-Corgi", "Lächelnder Corgi-Welpe sitzt zufrieden mitten im goldenen Herbstlaub"],
-  "sevimli_hayvanlar_07_su_samuru": ["Süßer Seeotter am Ufer", "Treuer Otter treibt mit zusammengehaltenen Pfötchen auf ruhigem Waldsee"],
-  "sevimli_hayvanlar_08_bebek_geyik": ["Geflecktes Rehkitz auf Wiese", "Zartes Rehkitz steht zwischen Wildblumen im leichten Morgennebel"],
-  "sevimli_hayvanlar_09_uyuyan_yavru_kopekler": ["Welpen schlafen im Gras", "Drei niedliche Welpen schlafen eng aneinander im frischen Grün"],
-  "sevimli_hayvanlar_10_cayirda_minik_tavsan": ["Kleiner Hase auf grüner Wiese", "Plüschiger brauner Hase sitzt ruhig im frischen Frühlingsgras"],
-  "yirtici_hayvanlar_01_savana_aslani": ["König der Savanne", "Majestätischer Löwe blickt im Abendgold über die afrikanische Savanne"],
-  "yirtici_hayvanlar_02_bengal_kaplani": ["Bengal-Tiger am Dschungelfluss", "Mächtiger Tiger schreitet am klaren Bach im smaragdgrünen Regenwald"],
-  "yirtici_hayvanlar_03_kar_leopari": ["Himalaja-Schneeleopard", "Seltener Schneeleopard wacht auf verschneitem Grat in der Dämmerung"],
-  "yirtici_hayvanlar_04_gece_kurdu": ["Polarwolf im Mondlicht", "Edler weißer Wolf auf verschneiter Klippe über einem sternklaren Tal"],
-  "yirtici_hayvanlar_05_kara_panter": ["Schwarzer Panther im Regenwald", "Eleganter Panther mit smaragdgrünen Augen auf Ast im Nachtregen"],
-  "yirtici_hayvanlar_06_kutup_ayisi": ["Eisbär unterm Polarlicht", "Starker Eisbär wandert über Packeis unter grünen Nordlichtern"],
-  "yirtici_hayvanlar_07_cita_savana": ["Gepard in der Abendsonne", "Anmutiger Gepard blickt vom windigen Hügel über die goldene Steppe"],
-  "yirtici_hayvanlar_08_boz_ayi": ["Grizzlybär am Gebirgsfluss", "Kräftiger Alaska-Grizzly im nebligen Fluss im warmen Herbstlicht"],
-  "yirtici_hayvanlar_09_savana_aslanlari": ["Löwenrudel der Savanne", "Stattliche Löwen ruhen friedlich inmitten grüner Savannenlandschaft"],
-  "yirtici_hayvanlar_10_karli_kurt": ["Wilder Wolf im Tiefschnee", "Wachsamer Wolf schreitet gelassen über frisch gefallenen weißen Schnee"],
-  "yirtici_kuslar_01_altin_kartal": ["Steinadler auf dem Gipfel", "Prächtiger Steinadler thront auf steilem Fels über sonnigem Wolkenmeer"],
-  "yirtici_kuslar_02_kar_baykusu": ["Schneeeule im Schneetreiben", "Schneeweiße Eule mit goldenen Augen blickt ruhig durch Schneeflocken"],
-  "yirtici_kuslar_03_gok_dogani": ["Wanderfalke im Canyon", "Schneller Wanderfalke gleitet majestätisch durch goldene Schluchten"],
-  "yirtici_kuslar_04_orman_puhusu": ["Uhu in der Walddämmerung", "Eindrucksvoller Uhu auf nebligem Eichenast mit leuchtend orangen Augen"],
-  "yirtici_kuslar_05_kel_kartal": ["Weißkopfseeadler über See", "Majestätischer Adler zieht seine Kreise über nebligem Bergsee"],
-  "yirtici_kuslar_06_pece_baykusu": ["Schleiereule im Mondlicht", "Anmutige Schleiereule gleitet lautlos auf weißen Schwingen durch die Nacht"],
-  "yirtici_kuslar_07_kizil_sahin": ["Rotschwanzbussard im Herbst", "Scharfsichtiger Bussard auf altem Zedernast über buntem Herbsttal"],
-  "yirtici_kuslar_08_balik_kartali": ["Fischadler über dem Fjord", "Wachsamer Fischadler gleitet elegant über türkises Fjordwasser"],
-  "yirtici_kuslar_09_daglarda_suzen_kartal": ["Adler über Blauen Bergen", "Großer Adler segelt mühelos über ferne blaue Gebirgszüge"],
-  "yirtici_kuslar_10_turuncu_gozlu_baykus": ["Nachteule mit Bernsteinaugen", "Stattliche Eule mit strahlend orangen Augen und feinem Gefieder"],
-  "sevimli_kuslar_01_sinek_kusu": ["Smaragd-Kolibri", "Winziger Kolibri schwebt im Morgenlicht neben rosafarbenen Blüten"],
-  "sevimli_kuslar_02_yalicapkini": ["Eisvogel am Waldteich", "Zierlicher türkisblauer Eisvogel sitzt ruhig am stillen Waldweiher"],
-  "sevimli_kuslar_03_cennet_papaganlari": ["Bunte Unzertrennliche", "Zwei farbenfrohe Zwergpapageien kuscheln sich auf einem Frühlingsast"],
-  "sevimli_kuslar_04_kizilgerdan_bahar": ["Rotkehlchen in Kirschblüten", "Niedliches Rotkehlchen auf weißem Kirschblütenzweig bei Sonnenaufgang"],
-  "sevimli_kuslar_05_mavi_alkus": ["Blaumeise im Frühlingszweig", "Blau-gelbe Meise sitzt fröhlich zwischen frischen Frühlingsknospen"],
-  "sevimli_kuslar_06_tukan_ormani": ["Tukan im Tropenwald", "Lebhafter Tukan mit buntem Schnabel zwischen sattgrünem Urwaldlaub"],
-  "sevimli_kuslar_07_kardinal_kar": ["Rotkardinal auf Schnee-Tanne", "Leuchtend roter Kardinal setzt klaren Kontrast auf verschneitem Ast"],
-  "sevimli_kuslar_08_uzun_kuyruk_bastankara": ["Schneebällchen-Schwanzmeise", "Flauschige weiße Meise ruht wie ein Wattebausch auf rosa Winterknospe"],
-  "sevimli_kuslar_09_tropik_papagan_ucusu": ["Tropenpapagei im Flug", "Farbenprächtiger Papagei breitet türkise Flügel im grünen Laub aus"],
-  "sevimli_kuslar_10_renkli_bahar_kusu": ["Bunter Kolibri auf Zweig", "Schillernder Kolibri vor weichem rosa-grünem Pastell-Bokeh"],
-  "manzara_01_pukaki_golu_zirve": ["Lake Pukaki & Alpengipfel", "Schneebedeckte Gipfel spiegeln sich im kristallklaren türkisen See"],
-  "manzara_02_glacier_vadisi_gun_batimi": ["Gletschertal im Abendgold", "Tiefer Gletschersee und weites Tal leuchten unter purpurnen Abendwolken"],
-  "manzara_03_atesli_bulutlar_golu": ["Feurige Wolken & Kiefernsee", "Stiller Bergsee spiegelt glühend orange Abendwolken und hohe Kiefern"],
-  "manzara_04_yesil_kanyon_selalesi": ["Smaragd-Canyon-Wasserfälle", "Mächtige Wasserfälle stürzen über steile grüne Felswände hinab"],
-  "manzara_05_sonbahar_granit_zirveler": ["Granitgipfel im Herbst", "Goldene Herbstbäume und klarer Gebirgsbach vor steilen Granitwänden"],
-  "manzara_06_buyuk_kanyon_safagi": ["Sonnenaufgang am Grand Canyon", "Warmes Morgenlicht steigt über der endlosen Schlucht des Grand Canyon auf"],
-  "manzara_07_ayna_golu_gun_batimi": ["Spiegelsee im Pastell-Abendrot", "Weiter ruhiger See spiegelt rosa, orange und blaue Himmelstöne"],
-  "manzara_08_altin_kumullar_nehir": ["Goldene Dünen & Talfluss", "Sonnenbeschienene Sanddünen glänzen neben gewundenem Talfluss"],
-  "manzara_09_sisli_fiyort_daglari": ["Nebelige Fjordberge", "Weiße Nebelschwaden ziehen ruhig über stilles Fjordwasser und Berge"],
-  "manzara_10_selale_ve_dag_golu": ["Wasserfall & Bergsee", "Grüner Gebirgshang mit Wasserfall in einen ruhigen Inselsee"],
-  "uzay_01_mavi_mor_galaksi": ["Blau-Violette Galaxie", "Strahlende Spiralgalaxie in Blau und Violett inmitten der Unendlichkeit"],
-  "uzay_02_samanyolu_kusagi": ["Band der Milchstraße", "Dichtes Sternenband der Milchstraße zieht quer über den dunklen Nachthimmel"],
-  "uzay_03_derin_bulutsu": ["Tiefraum-Nebel", "Majestätische kosmische Wolken aus leuchtendem Gas und Sternenstaub"],
-  "uzay_04_rocky_daglari_samanyolu": ["Milchstraße über Berggipfeln", "Helles Zentrum der Milchstraße erhebt sich über dunklen Bergsilhouetten"],
-  "uzay_05_kizil_yildiz_bulutu": ["Karmesinrote Sternenwolke", "Ferner Sternhaufen verbreitet tiefroten Glanz im dunklen Weltraum"],
-  "uzay_06_parlak_yildiz_denizi": ["Endloses Sternenmeer", "Atemberaubender Tiefblick in den Himmel voller Millionen funkelnder Sterne"],
-  "uzay_07_daglar_ustunde_samanyolu": ["Bergnacht & Milchstraße", "Klarer Sternenhimmel leuchtet still über ruhigen Alpengipfeln"],
-  "uzay_08_kozmik_toz_galaksi": ["Kosmische Sternenspirale", "Wirbelnder Sternenstaub und Nebel in reichen Violett- und Goldtönen"],
-  "uzay_09_gece_gogu_yildizlar": ["Kristallklare Sternennacht", "Tausende scharfe Sterne und die Milchstraße über nächtlicher Landschaft"],
-  "uzay_10_renkli_kozmik_gok": ["Farbenfroher Kosmos", "Weites Universum voller türkiser, violetter und goldener Lichtschleier"],
-  "yanardag_01_izlanda_lav_akintisi": ["Isländischer Lavastrom", "Glühender Fluss aus geschmolzener Lava windet sich über dunkles Basaltgestein"],
-  "yanardag_02_gece_volkan_patlamasi": ["Nächtlicher Vulkanausbruch", "Helle rote Lavaströme fließen bei Nacht einen dunklen Vulkanhang hinab"],
-  "yanardag_03_okyanusa_akan_lav": ["Lava fließt ins Meer", "Mächtige Dampfwolken steigen auf, wo glühende Lava den Ozean berührt"],
-  "yanardag_04_kizgin_krater_patlamasi": ["Feurige Kratereruption", "Helle Fontänen aus Feuer und Lava schießen aus aktivem Vulkankrater"],
-  "yanardag_05_gunduz_volkan_dumani": ["Vulkanische Aschewolke", "Riesige Säule aus Asche und Rauch steigt vom Vulkangipfel empor"],
-  "yanardag_06_gece_lav_fiskiyesi": ["Nächtliche Lavafontäne", "Weißglühender Lavastrahl schießt in den sternklaren Nachthimmel hinauf"],
-  "yanardag_07_gun_batimi_volkan": ["Vulkan bei Sonnenuntergang", "Dunkle Vulkansilhouette und glühende Lava unter Dämmerungswolken"],
-  "yanardag_08_dag_lav_nehri": ["Magmafluss auf schwarzem Fels", "Leuchtende Magmaströme bahnen sich Wege über schwarze Basalthänge"],
-  "yanardag_09_kor_lav_zemini": ["Glühende Lava-Kruste", "Dunkles Vulkangestein durchzogen von feurig leuchtenden Magmarissen"],
-  "yanardag_10_volkanik_krater_zirvesi": ["Kratergipfel-Flammen", "Intensiver Lavabrand erhellt den Nachthimmel direkt über dem Krater"]
+  "yilbasi_noel_01_somine_ve_agac": [
+    "Weihnachtsbaum & Kamin",
+    "Gemütliche Festnacht mit beleuchteter Tanne, Steinkamin und leisem Schnee draußen"
+  ],
+  "yilbasi_noel_02_karli_yilbasi_koyu": [
+    "Verschneites Weihnachtsdorf",
+    "Riesiger Weihnachtsbaum und leuchtende Holzbuden in der blauen Dämmerung"
+  ],
+  "yilbasi_noel_03_pencereden_kar_ve_isik": [
+    "Weihnachtsfenster & Schnee",
+    "Warmer Blick durch Tannengirlanden und goldene Lichter in den Winterwald"
+  ],
+  "yilbasi_noel_04_kuzey_kutbu_kulubesi": [
+    "Nordpol-Blockhütte",
+    "Verschneite Holzhütte im Tannenwald, geschmückt mit goldenen Lichterketten"
+  ],
+  "yilbasi_noel_05_altin_yilbasi_sofrasi": [
+    "Goldene Festlichter",
+    "Rot-goldene Kerzen, Tannenzweige und weiches Weihnachtsbaum-Bokeh"
+  ],
+  "yilbasi_noel_06_yilbasi_havai_fisek": [
+    "Silvester-Feuerwerk am See",
+    "Goldenes Mitternachtsfeuerwerk über einer verschneiten Kleinstadt am See"
+  ],
+  "yilbasi_noel_07_isikli_dev_agac": [
+    "Funkelnder Weihnachtsbaum",
+    "Prächtige Tanne, erstrahlt von hunderten warmen goldenen Lichtern"
+  ],
+  "yilbasi_noel_08_kardan_adam_isiklari": [
+    "Schneemann & Warmes Bokeh",
+    "Freundlich lächelnder Schneemann vor festlich leuchtenden Lichtern"
+  ],
+  "yilbasi_noel_09_karli_gece_agaci": [
+    "Weihnachtsbaum im Schneepark",
+    "Festlich beleuchteter Baum in einem nächtlichen Park voller Schnee"
+  ],
+  "yilbasi_noel_10_suslu_yilbasi_bokeh": [
+    "Rote Kugeln & Tannenzweig",
+    "Klassische glänzende rote Christbaumkugeln zwischen frischem Tannengrün"
+  ],
+  "warm_fire_01": [
+    "Steinkamin-Feuer",
+    "Glühende Eichenscheite und warme Flammen in einer Berghütte aus Holz"
+  ],
+  "warm_fire_02": [
+    "Lagerfeuer unterm Sternenhimmel",
+    "Knisterndes Lagerfeuer unter klaren Sternen auf einer Waldlichtung"
+  ],
+  "sicak_ve_somine_01_iskandinav_evi": [
+    "Nordisches Kaminzimmer",
+    "Warmes Holzzimmer im Schein von Steinkamin und Kerzen in der Winternacht"
+  ],
+  "sicak_ve_somine_02_mum_kosesi": [
+    "Warme Kerzenecke",
+    "Goldenes Bokeh und sanfter Kerzenschein neben einem rustikalen Holzkamin"
+  ],
+  "sicak_ve_somine_03_col_kamp_atesi": [
+    "Wüstencanyon-Lagerfeuer",
+    "Warmes Lagerfeuer, das rote Sandsteinfelsen unter der Milchstraße erhellt"
+  ],
+  "sicak_ve_somine_04_kutuphane_sominesi": [
+    "Bibliotheks-Kamin",
+    "Abendliche Behaglichkeit bei Bücherregalen, Ledersesseln und Marmorkamin"
+  ],
+  "sicak_ve_somine_05_modern_cam_somine": [
+    "Moderner Glaskamin",
+    "Zeitgemäße Glas-Kaminflammen vor verregneten Lichtern der Großstadt"
+  ],
+  "sicak_ve_somine_06_alevli_somine": [
+    "Lebendige Kaminflammen",
+    "Warme Flammen, die fröhlich über dunkle Holzscheite knisternd tanzen"
+  ],
+  "sicak_ve_somine_07_orman_kamp_atesi": [
+    "Waldlichtung-Lagerfeuer",
+    "Friedliches Lagerfeuer im Abenddunkel zwischen hohen Waldbäumen"
+  ],
+  "sicak_ve_somine_08_ahsap_kulube_soba": [
+    "Holzhütten-Kaminofen",
+    "Klassischer Ofen mit sichtbaren Flammen in einer gemütlichen Berghütte"
+  ],
+  "winter_snow_01": [
+    "Verschneite Berghütte",
+    "Leiser Schneefall in der blauen Dämmerung und goldene Fensterlichter"
+  ],
+  "kis_ve_kar_01_kuzey_isiklari": [
+    "Nordlichter & Gefrorener See",
+    "Smaragdgrüne und violette Polarlichter gespiegelt auf vereistem Bergsee"
+  ],
+  "kis_ve_kar_02_pencereden_kar": [
+    "Schneefall durchs Fenster",
+    "Blick aus warmer Holzhütte in den verschneiten Wald bei Dämmerung"
+  ],
+  "kis_ve_kar_03_karli_koy_fenerleri": [
+    "Laternen im Schneewald",
+    "Warme Steinlaternen entlang eines stillen Zedernpfads im Winterschnee"
+  ],
+  "kis_ve_kar_04_buzlu_alp_golu": [
+    "Alpensee im Wintermorgen",
+    "Spiegelglatter gefrorener See mit pastellrosa Berggipfeln bei Sonnenaufgang"
+  ],
+  "kis_ve_kar_05_buz_magarasi": [
+    "Blaue Eishöhle",
+    "Durchscheinendes türkises Licht und Kristallbögen in isländischem Gletscher"
+  ],
+  "kis_ve_kar_06_karli_dag_koyu": [
+    "Alpendorf in der Abenddämmerung",
+    "Warm beleuchtete Chalets am Fuße verschneiter Berggipfel"
+  ],
+  "kis_ve_kar_07_fiyort_alacakaranlik": [
+    "Norwegischer Fjord bei Nacht",
+    "Fjordlichter auf ruhigem Wasser zwischen steilen verschneiten Felsen"
+  ],
+  "kis_ve_kar_08_gece_parlayan_kulube": [
+    "Leuchtende Waldhütte im Schnee",
+    "Zauberhafte Hütte voller goldenem Schein inmitten der Winternacht"
+  ],
+  "kis_ve_kar_09_karli_vadi_koyu": [
+    "Verschneites Gebirgsdorf",
+    "Winterdorf eingebettet zwischen schneebedeckten Tannen und hohen Gipfeln"
+  ],
+  "sea_summer_01": [
+    "Goldener Mittelmeer-Sonnenuntergang",
+    "Warmes goldenes Abendlicht über einer ruhigen felsigen Mittelmeerbucht"
+  ],
+  "sea_summer_02": [
+    "Türkise Tropenlagune",
+    "Weißer Sandstrand, Palmenschatten und kristallklares türkises Wasser"
+  ],
+  "sea_summer_03": [
+    "Nachtmeer im Mondlicht",
+    "Silbriges Mondlicht über sanften Wellen in einer sternklaren Sommernacht"
+  ],
+  "deniz_ve_yaz_01_biyoluminesans_kumsal": [
+    "Biolumineszenter Nachtstrand",
+    "Ruhige tropische Wellen im sanften blauen Meeresleuchten unterm Sternenzelt"
+  ],
+  "deniz_ve_yaz_02_ege_koyu_terasi": [
+    "Ägäis-Bucht & Bougainvillea",
+    "Steinterrasse mit rosa Blüten mit Blick über eine türkise Ägäisbucht"
+  ],
+  "deniz_ve_yaz_03_deniz_feneri_gun_batimi": [
+    "Leuchtturm im Abendrot",
+    "Weißer Leuchtturm auf felsigem Kap strahlt im tiefroten Sonnenuntergang"
+  ],
+  "deniz_ve_yaz_04_maldivler_iskelesi": [
+    "Tropischer Ozeansteg",
+    "Holzsteg über spiegelglatter türkiser Lagune im pastellfarbenen Morgenrot"
+  ],
+  "deniz_ve_yaz_05_altin_saat_kumsali": [
+    "Wellen der Goldenen Stunde",
+    "Sanfte türkise Sommerwellen rollen im warmen Abendlicht an den Strand"
+  ],
+  "deniz_ve_yaz_06_mor_gok_dalgalar": [
+    "Violetter Himmel & Küste",
+    "Friedliche Meeresküste im sanften Schein rosa und violetter Wolken"
+  ],
+  "deniz_ve_yaz_07_palmiye_gun_batimi": [
+    "Palme & Tropischer Sonnenuntergang",
+    "Elegante Palmensilhouette vor farbenprächtigem Tropenhimmel"
+  ],
+  "spring_nature_01": [
+    "Smaragdwald nach dem Regen",
+    "Morgenlicht filtert durch moosige Bäume und leichten Bachnebel"
+  ],
+  "bahar_ve_doga_01_kiraz_cicekleri": [
+    "Kirschblüten-Teich",
+    "Blühende Sakurabäume im goldenen Frühlingslicht am spiegelglatten Teich"
+  ],
+  "bahar_ve_doga_02_lavanta_tarlasi": [
+    "Lavendelfelder bei Sonnenuntergang",
+    "Endlose violette Lavendelreihen unter warmer Abendsonne der Provence"
+  ],
+  "bahar_ve_doga_03_bambu_ormani": [
+    "Nebliger Bambuswald",
+    "Goldene Morgenstrahlen durch hohe grüne Bambushalme über Moospfad"
+  ],
+  "bahar_ve_doga_04_zumrut_selale": [
+    "Smaragd-Wasserfall-Lagune",
+    "Wasserfall stürzt zwischen Farnen und Blüten in eine klare Lagune"
+  ],
+  "bahar_ve_doga_05_nilufer_goleti": [
+    "Seerosenteich am Morgen",
+    "Stiller Teich voller rosa Seerosen unter hängenden Weidenzweigen"
+  ],
+  "bahar_ve_doga_06_cicekli_yayla": [
+    "Blühende Bergwiese",
+    "Frühlingshochland voller bunter Wildblumen vor nebeligen grünen Hügeln"
+  ],
+  "bahar_ve_doga_07_yosunlu_dere": [
+    "Moosiger Waldbach",
+    "Seidiger Frühlingsbach plätschert über moosbedeckte Steine im Wald"
+  ],
+  "bahar_ve_doga_08_cicek_tarlasi_gun_batimi": [
+    "Blumenfeld im Abendlicht",
+    "Buntes Frühlingsfeld erleuchtet vom warmen Glanz der Abendsonne"
+  ],
+  "bahar_ve_doga_09_lale_bahcesi_sabah": [
+    "Tulpengarten im Morgenlicht",
+    "Leuchtender rosa Tulpengarten gebadet in weichem Morgenlicht"
+  ],
+  "wine_lounge_01": [
+    "Wein & Verregnete Stadtlichter",
+    "Weingläser im Kerzenschein am regennassen Fenster vor Nachtlichtern"
+  ],
+  "sarap_ve_lounge_01_toskana_mahzeni": [
+    "Toskanischer Stein-Weinkeller",
+    "Gereifte Eichenfässer im warmen Bernsteinlicht eines alten Steinkellers"
+  ],
+  "sarap_ve_lounge_02_caz_kulubu": [
+    "Schummriger Jazzclub",
+    "Samtsessel, warmes Bühnenlicht und ein gemütlicher Konzertflügel"
+  ],
+  "sarap_ve_lounge_03_speakeasy_kose": [
+    "Amber-Speakeasy-Ecke",
+    "Edison-Lampen, Ledersessel und Weinkaraffe auf Walnusstisch"
+  ],
+  "sarap_ve_lounge_04_bag_evi_aksami": [
+    "Weinberg-Abendwein",
+    "Kerzenlicht auf Steinterrasse mit Blick auf toskanische Weinberge"
+  ],
+  "sarap_ve_lounge_05_penthouse_yagmur": [
+    "Regnerische Penthouse-Lounge",
+    "Stadtlichter hinter Regentropfen neben Weingläsern und Kerzen"
+  ],
+  "sarap_ve_lounge_06_plak_kosesi": [
+    "Vintage Vinyl & Wein-Ecke",
+    "Warmer Röhrenverstärker, drehende Schallplatte und sanftes Bernsteinlicht"
+  ],
+  "sarap_ve_lounge_07_yagmurlu_kafe": [
+    "Regnerisches Nachtcafé",
+    "Gemütliches Café mit Messingleuchter gegenüber nasser Straßenlaternen"
+  ],
+  "sarap_ve_lounge_08_mese_fici_mahzeni": [
+    "Dunkler Eichenfass-Keller",
+    "Reihen traditioneller Weinfässer ruhen im gedämpften Kellerlicht"
+  ],
+  "sarap_ve_lounge_09_mum_isigi_sarap_sofrasi": [
+    "Kerzenlicht-Weintafel",
+    "Edle Weingläser, Karaffe und flackernde Kerzen in abendlicher Ruhe"
+  ],
+  "romantic_01": [
+    "Himmelslaternen & See",
+    "Hunderte leuchtende Wunsch-Laternen steigen über ruhigem Wasser auf"
+  ],
+  "romantic_02": [
+    "Romantischer Steg im Vollmond",
+    "Stiller Bergsee spiegelt rosa-violette Wolken am beleuchteten Holzsteg"
+  ],
+  "romantik_01_mum_isigi_balkon": [
+    "Nachtbalkon im Kerzenschein",
+    "Leichte Vorhänge und Kerzenterrasse über sternklarer Mittelmeerbucht"
+  ],
+  "romantik_02_paris_terasi": [
+    "Dachterrasse in der Dämmerung",
+    "Lichterketten, Rosen und pastellvioletter Sonnenuntergang über der Stadt"
+  ],
+  "romantik_03_sahilde_gun_batimi": [
+    "Goldener Strand-Sonnenuntergang",
+    "Zwei warme Laternen auf stillem Sandstrand vor rosa Abendhimmel"
+  ],
+  "romantik_04_yildizli_gol_kayigi": [
+    "Nachtboot auf dem Sternensee",
+    "Holzboot mit Laterne gleitet über Spiegelwasser unter der Milchstraße"
+  ],
+  "romantik_05_atesbocegi_ormani": [
+    "Glühwürmchen-Wald",
+    "Hunderte goldene Glühwürmchen tanzen in tiefblauer Sommerdämmerung"
+  ],
+  "romantik_06_fenerli_iskele_gecesi": [
+    "Laternen-Nachtsteg",
+    "Holzsteg beleuchtet von warmen Laternen über ruhigem Nachtsee"
+  ],
+  "romantik_07_sehir_manzarali_mum_isigi": [
+    "Kerzenschein über der Stadt",
+    "Romantischer Abend im Kerzenlicht vor schimmernder Skyline"
+  ],
+  "romantik_08_pembe_alacakaranlik_fener": [
+    "Rosa Himmel & Zwillingslaternen",
+    "Zwei warme Straßenlaternen vor sanftem rosa-blauem Abendhimmel"
+  ],
+  "dance_party_01": [
+    "Neon-Wolkenkratzer-Terrasse",
+    "Cyber-Skyline im leuchtenden Cyan- und Magenta-Neonlicht"
+  ],
+  "dans_ve_parti_01_synthwave_ufuk": [
+    "Retro Synthwave Horizont",
+    "80er-Neon-Sonnenuntergangsgitter mit magenta und türkisen Lasern"
+  ],
+  "dans_ve_parti_02_disko_kuresi": [
+    "Kristall-Diskokugel-Lichter",
+    "Tanzfläche erstrahlt in goldenen, violetten und cyanfarbenen Reflexen"
+  ],
+  "dans_ve_parti_03_neon_tokyo_yagmuru": [
+    "Neonstraße im Regen",
+    "Pinke und elektrische blaue Neonlichter spiegeln sich im nassen Asphalt"
+  ],
+  "dans_ve_parti_04_lazer_kulup": [
+    "Laserlicht-Nachtclub",
+    "Nebliger Club erfüllt von intensiven Cyan-, Violett- und Magenta-Lasern"
+  ],
+  "dans_ve_parti_05_neon_tunel": [
+    "Unendlicher Neontunnel",
+    "Geometrische türkise und pinke Lichtringe auf spiegelndem Boden"
+  ],
+  "dans_ve_parti_06_festival_gecesi": [
+    "Nacht-Festival-Lichter",
+    "Goldene, magenta und cyan Bühnenstrahler unter dem Sommersternenhimmel"
+  ],
+  "dans_ve_parti_07_disko_kuresi_isiklari": [
+    "Drehende Diskokugel-Strahlen",
+    "Glänzende Kugel wirft goldene und rote Lichtspuren in die Dunkelheit"
+  ],
+  "dans_ve_parti_08_mavi_lazer_show": [
+    "Blaue Laser-Lichtshow",
+    "Intensive elektrisch-blaue Laserstrahlen fächern sich von der Bühne auf"
+  ],
+  "dans_ve_parti_09_neon_lazer_konser": [
+    "Blau-Grünes Laserkonzert",
+    "Leuchtende blaue und grüne Strahlen steigen beim Open-Air-Konzert auf"
+  ],
+  "fantasy_realms_01": [
+    "Schwebende Himmelsinseln",
+    "Weiße Marmortempel und Wasserfälle über einem goldenen Wolkenmeer"
+  ],
+  "fantasy_realms_02": [
+    "Kosmisches Nebel-Observatorium",
+    "Sternenzitadelle mit Blick auf türkise, goldene und magenta Nebel"
+  ],
+  "fantasy_realms_03": [
+    "Versunkener Tempel von Atlantis",
+    "Tiefseetempel zwischen leuchtenden Korallen und schwebenden Mantas"
+  ],
+  "fantastik_alemler_01_yuzen_kutuphane": [
+    "Schwebende Höhlenbibliothek",
+    "Marmortreppen, Wasserfälle und Laternen in lichtdurchfluteter Grotte"
+  ],
+  "fantastik_alemler_02_lav_ve_yildizlar": [
+    "Reich aus Lava & Sternen",
+    "Glühende Lavaflüsse und biolumineszente Kristalle unter der Milchstraße"
+  ],
+  "fantastik_alemler_03_denizalti_sehri": [
+    "Unterwasserstadt aus Glaskuppeln",
+    "Gold beleuchtete Glaskuppeln und Meerestiere am tiefen Meeresgrund"
+  ],
+  "fantastik_alemler_04_ruya_treni": [
+    "Traumzug über Wolkenmeer",
+    "Verzauberter Zug gleitet auf Kristallschienen über Abendwolken"
+  ],
+  "fantastik_alemler_05_kristal_orman": [
+    "Biolumineszenter Kristallwald",
+    "Leuchtende türkise und violette Riesenkristalle im Zaubernebel"
+  ],
+  "fantastik_alemler_06_aurora_katedrali": [
+    "Polarlicht-Eiskathedrale",
+    "Majestätische Eiskathedrale über gefrorenem Fjord unterm Nordlicht"
+  ],
+  "fantastik_alemler_07_altin_ejderha_vadisi": [
+    "Tal des Goldenen Drachen",
+    "Monumentale Drachenstatuen und Wasserfälle im smaragdgrünen Dunst"
+  ],
+  "fantastik_alemler_08_zaman_saati_kulesi": [
+    "Uhrenturm der Sterne",
+    "Goldene Zahnräder drehen zwischen Sternenstaub und buntem Glaslicht"
+  ],
+  "fantastik_alemler_09_dev_mantar_koyu": [
+    "Dorf der Riesenpilze",
+    "Leuchtendes Märchendorf unter riesigen Pilzen und Glühwürmchen"
+  ],
+  "sevimli_hayvanlar_01_somine_kedi": [
+    "Schlafende Katze am Kamin",
+    "Süße rote Katze schläft auf weicher Decke im warmen Kaminschein"
+  ],
+  "sevimli_hayvanlar_02_golden_yavrusu": [
+    "Golden-Welpe zwischen Blumen",
+    "Entzückender Welpe ruht im Abendlicht auf einer blühenden Frühlingswiese"
+  ],
+  "sevimli_hayvanlar_03_tavsan_bahcesi": [
+    "Gartenhäschen im Gänseblümchenfeld",
+    "Flauschiges Kaninchen sitzt friedlich im Morgenlicht voller Gänseblümchen"
+  ],
+  "sevimli_hayvanlar_04_kizil_panda": [
+    "Roter Panda im Bambus",
+    "Liebenswerter roter Panda entspannt ruhig zwischen grünen Bambusblättern"
+  ],
+  "sevimli_hayvanlar_05_kedi_yavrulari": [
+    "Kätzchen schlafen im Korb",
+    "Zwei winzige Kätzchen kuscheln sich morgens im Weidenkörbchen"
+  ],
+  "sevimli_hayvanlar_06_corgi_sonbahar": [
+    "Fröhlicher Herbst-Corgi",
+    "Lächelnder Corgi-Welpe sitzt zufrieden mitten im goldenen Herbstlaub"
+  ],
+  "sevimli_hayvanlar_07_su_samuru": [
+    "Süßer Seeotter am Ufer",
+    "Treuer Otter treibt mit zusammengehaltenen Pfötchen auf ruhigem Waldsee"
+  ],
+  "sevimli_hayvanlar_08_bebek_geyik": [
+    "Geflecktes Rehkitz auf Wiese",
+    "Zartes Rehkitz steht zwischen Wildblumen im leichten Morgennebel"
+  ],
+  "sevimli_hayvanlar_09_uyuyan_yavru_kopekler": [
+    "Welpen schlafen im Gras",
+    "Drei niedliche Welpen schlafen eng aneinander im frischen Grün"
+  ],
+  "sevimli_hayvanlar_10_cayirda_minik_tavsan": [
+    "Kleiner Hase auf grüner Wiese",
+    "Plüschiger brauner Hase sitzt ruhig im frischen Frühlingsgras"
+  ],
+  "yirtici_hayvanlar_01_savana_aslani": [
+    "König der Savanne",
+    "Majestätischer Löwe blickt im Abendgold über die afrikanische Savanne"
+  ],
+  "yirtici_hayvanlar_02_bengal_kaplani": [
+    "Bengal-Tiger am Dschungelfluss",
+    "Mächtiger Tiger schreitet am klaren Bach im smaragdgrünen Regenwald"
+  ],
+  "yirtici_hayvanlar_03_kar_leopari": [
+    "Himalaja-Schneeleopard",
+    "Seltener Schneeleopard wacht auf verschneitem Grat in der Dämmerung"
+  ],
+  "yirtici_hayvanlar_04_gece_kurdu": [
+    "Polarwolf im Mondlicht",
+    "Edler weißer Wolf auf verschneiter Klippe über einem sternklaren Tal"
+  ],
+  "yirtici_hayvanlar_05_kara_panter": [
+    "Schwarzer Panther im Regenwald",
+    "Eleganter Panther mit smaragdgrünen Augen auf Ast im Nachtregen"
+  ],
+  "yirtici_hayvanlar_06_kutup_ayisi": [
+    "Eisbär unterm Polarlicht",
+    "Starker Eisbär wandert über Packeis unter grünen Nordlichtern"
+  ],
+  "yirtici_hayvanlar_07_cita_savana": [
+    "Gepard in der Abendsonne",
+    "Anmutiger Gepard blickt vom windigen Hügel über die goldene Steppe"
+  ],
+  "yirtici_hayvanlar_08_boz_ayi": [
+    "Grizzlybär am Gebirgsfluss",
+    "Kräftiger Alaska-Grizzly im nebligen Fluss im warmen Herbstlicht"
+  ],
+  "yirtici_hayvanlar_09_savana_aslanlari": [
+    "Löwenrudel der Savanne",
+    "Stattliche Löwen ruhen friedlich inmitten grüner Savannenlandschaft"
+  ],
+  "yirtici_hayvanlar_10_karli_kurt": [
+    "Wilder Wolf im Tiefschnee",
+    "Wachsamer Wolf schreitet gelassen über frisch gefallenen weißen Schnee"
+  ],
+  "yirtici_kuslar_01_altin_kartal": [
+    "Steinadler auf dem Gipfel",
+    "Prächtiger Steinadler thront auf steilem Fels über sonnigem Wolkenmeer"
+  ],
+  "yirtici_kuslar_02_kar_baykusu": [
+    "Schneeeule im Schneetreiben",
+    "Schneeweiße Eule mit goldenen Augen blickt ruhig durch Schneeflocken"
+  ],
+  "yirtici_kuslar_03_gok_dogani": [
+    "Wanderfalke im Canyon",
+    "Schneller Wanderfalke gleitet majestätisch durch goldene Schluchten"
+  ],
+  "yirtici_kuslar_04_orman_puhusu": [
+    "Uhu in der Walddämmerung",
+    "Eindrucksvoller Uhu auf nebligem Eichenast mit leuchtend orangen Augen"
+  ],
+  "yirtici_kuslar_05_kel_kartal": [
+    "Weißkopfseeadler über See",
+    "Majestätischer Adler zieht seine Kreise über nebligem Bergsee"
+  ],
+  "yirtici_kuslar_06_pece_baykusu": [
+    "Schleiereule im Mondlicht",
+    "Anmutige Schleiereule gleitet lautlos auf weißen Schwingen durch die Nacht"
+  ],
+  "yirtici_kuslar_07_kizil_sahin": [
+    "Rotschwanzbussard im Herbst",
+    "Scharfsichtiger Bussard auf altem Zedernast über buntem Herbsttal"
+  ],
+  "yirtici_kuslar_08_balik_kartali": [
+    "Fischadler über dem Fjord",
+    "Wachsamer Fischadler gleitet elegant über türkises Fjordwasser"
+  ],
+  "yirtici_kuslar_09_daglarda_suzen_kartal": [
+    "Adler über Blauen Bergen",
+    "Großer Adler segelt mühelos über ferne blaue Gebirgszüge"
+  ],
+  "yirtici_kuslar_10_turuncu_gozlu_baykus": [
+    "Nachteule mit Bernsteinaugen",
+    "Stattliche Eule mit strahlend orangen Augen und feinem Gefieder"
+  ],
+  "sevimli_kuslar_01_sinek_kusu": [
+    "Smaragd-Kolibri",
+    "Winziger Kolibri schwebt im Morgenlicht neben rosafarbenen Blüten"
+  ],
+  "sevimli_kuslar_02_yalicapkini": [
+    "Eisvogel am Waldteich",
+    "Zierlicher türkisblauer Eisvogel sitzt ruhig am stillen Waldweiher"
+  ],
+  "sevimli_kuslar_03_cennet_papaganlari": [
+    "Bunte Unzertrennliche",
+    "Zwei farbenfrohe Zwergpapageien kuscheln sich auf einem Frühlingsast"
+  ],
+  "sevimli_kuslar_04_kizilgerdan_bahar": [
+    "Rotkehlchen in Kirschblüten",
+    "Niedliches Rotkehlchen auf weißem Kirschblütenzweig bei Sonnenaufgang"
+  ],
+  "sevimli_kuslar_05_mavi_alkus": [
+    "Blaumeise im Frühlingszweig",
+    "Blau-gelbe Meise sitzt fröhlich zwischen frischen Frühlingsknospen"
+  ],
+  "sevimli_kuslar_06_tukan_ormani": [
+    "Tukan im Tropenwald",
+    "Lebhafter Tukan mit buntem Schnabel zwischen sattgrünem Urwaldlaub"
+  ],
+  "sevimli_kuslar_07_kardinal_kar": [
+    "Rotkardinal auf Schnee-Tanne",
+    "Leuchtend roter Kardinal setzt klaren Kontrast auf verschneitem Ast"
+  ],
+  "sevimli_kuslar_08_uzun_kuyruk_bastankara": [
+    "Schneebällchen-Schwanzmeise",
+    "Flauschige weiße Meise ruht wie ein Wattebausch auf rosa Winterknospe"
+  ],
+  "sevimli_kuslar_09_tropik_papagan_ucusu": [
+    "Tropenpapagei im Flug",
+    "Farbenprächtiger Papagei breitet türkise Flügel im grünen Laub aus"
+  ],
+  "sevimli_kuslar_10_renkli_bahar_kusu": [
+    "Bunter Kolibri auf Zweig",
+    "Schillernder Kolibri vor weichem rosa-grünem Pastell-Bokeh"
+  ],
+  "manzara_01_pukaki_golu_zirve": [
+    "Lake Pukaki & Alpengipfel",
+    "Schneebedeckte Gipfel spiegeln sich im kristallklaren türkisen See"
+  ],
+  "manzara_02_glacier_vadisi_gun_batimi": [
+    "Gletschertal im Abendgold",
+    "Tiefer Gletschersee und weites Tal leuchten unter purpurnen Abendwolken"
+  ],
+  "manzara_03_atesli_bulutlar_golu": [
+    "Feurige Wolken & Kiefernsee",
+    "Stiller Bergsee spiegelt glühend orange Abendwolken und hohe Kiefern"
+  ],
+  "manzara_04_yesil_kanyon_selalesi": [
+    "Smaragd-Canyon-Wasserfälle",
+    "Mächtige Wasserfälle stürzen über steile grüne Felswände hinab"
+  ],
+  "manzara_05_sonbahar_granit_zirveler": [
+    "Granitgipfel im Herbst",
+    "Goldene Herbstbäume und klarer Gebirgsbach vor steilen Granitwänden"
+  ],
+  "manzara_06_buyuk_kanyon_safagi": [
+    "Sonnenaufgang am Grand Canyon",
+    "Warmes Morgenlicht steigt über der endlosen Schlucht des Grand Canyon auf"
+  ],
+  "manzara_07_ayna_golu_gun_batimi": [
+    "Spiegelsee im Pastell-Abendrot",
+    "Weiter ruhiger See spiegelt rosa, orange und blaue Himmelstöne"
+  ],
+  "manzara_08_altin_kumullar_nehir": [
+    "Goldene Dünen & Talfluss",
+    "Sonnenbeschienene Sanddünen glänzen neben gewundenem Talfluss"
+  ],
+  "manzara_09_sisli_fiyort_daglari": [
+    "Nebelige Fjordberge",
+    "Weiße Nebelschwaden ziehen ruhig über stilles Fjordwasser und Berge"
+  ],
+  "manzara_10_selale_ve_dag_golu": [
+    "Wasserfall & Bergsee",
+    "Grüner Gebirgshang mit Wasserfall in einen ruhigen Inselsee"
+  ],
+  "uzay_01_mavi_mor_galaksi": [
+    "Blau-Violette Galaxie",
+    "Strahlende Spiralgalaxie in Blau und Violett inmitten der Unendlichkeit"
+  ],
+  "uzay_02_samanyolu_kusagi": [
+    "Band der Milchstraße",
+    "Dichtes Sternenband der Milchstraße zieht quer über den dunklen Nachthimmel"
+  ],
+  "uzay_03_derin_bulutsu": [
+    "Tiefraum-Nebel",
+    "Majestätische kosmische Wolken aus leuchtendem Gas und Sternenstaub"
+  ],
+  "uzay_04_rocky_daglari_samanyolu": [
+    "Milchstraße über Berggipfeln",
+    "Helles Zentrum der Milchstraße erhebt sich über dunklen Bergsilhouetten"
+  ],
+  "uzay_05_kizil_yildiz_bulutu": [
+    "Karmesinrote Sternenwolke",
+    "Ferner Sternhaufen verbreitet tiefroten Glanz im dunklen Weltraum"
+  ],
+  "uzay_06_parlak_yildiz_denizi": [
+    "Endloses Sternenmeer",
+    "Atemberaubender Tiefblick in den Himmel voller Millionen funkelnder Sterne"
+  ],
+  "uzay_07_daglar_ustunde_samanyolu": [
+    "Bergnacht & Milchstraße",
+    "Klarer Sternenhimmel leuchtet still über ruhigen Alpengipfeln"
+  ],
+  "uzay_08_kozmik_toz_galaksi": [
+    "Kosmische Sternenspirale",
+    "Wirbelnder Sternenstaub und Nebel in reichen Violett- und Goldtönen"
+  ],
+  "uzay_09_gece_gogu_yildizlar": [
+    "Kristallklare Sternennacht",
+    "Tausende scharfe Sterne und die Milchstraße über nächtlicher Landschaft"
+  ],
+  "uzay_10_renkli_kozmik_gok": [
+    "Farbenfroher Kosmos",
+    "Weites Universum voller türkiser, violetter und goldener Lichtschleier"
+  ],
+  "yanardag_01_izlanda_lav_akintisi": [
+    "Isländischer Lavastrom",
+    "Glühender Fluss aus geschmolzener Lava windet sich über dunkles Basaltgestein"
+  ],
+  "yanardag_02_gece_volkan_patlamasi": [
+    "Nächtlicher Vulkanausbruch",
+    "Helle rote Lavaströme fließen bei Nacht einen dunklen Vulkanhang hinab"
+  ],
+  "yanardag_03_okyanusa_akan_lav": [
+    "Lava fließt ins Meer",
+    "Mächtige Dampfwolken steigen auf, wo glühende Lava den Ozean berührt"
+  ],
+  "yanardag_04_kizgin_krater_patlamasi": [
+    "Feurige Kratereruption",
+    "Helle Fontänen aus Feuer und Lava schießen aus aktivem Vulkankrater"
+  ],
+  "yanardag_05_gunduz_volkan_dumani": [
+    "Vulkanische Aschewolke",
+    "Riesige Säule aus Asche und Rauch steigt vom Vulkangipfel empor"
+  ],
+  "yanardag_06_gece_lav_fiskiyesi": [
+    "Nächtliche Lavafontäne",
+    "Weißglühender Lavastrahl schießt in den sternklaren Nachthimmel hinauf"
+  ],
+  "yanardag_07_gun_batimi_volkan": [
+    "Vulkan bei Sonnenuntergang",
+    "Dunkle Vulkansilhouette und glühende Lava unter Dämmerungswolken"
+  ],
+  "yanardag_08_dag_lav_nehri": [
+    "Magmafluss auf schwarzem Fels",
+    "Leuchtende Magmaströme bahnen sich Wege über schwarze Basalthänge"
+  ],
+  "yanardag_09_kor_lav_zemini": [
+    "Glühende Lava-Kruste",
+    "Dunkles Vulkangestein durchzogen von feurig leuchtenden Magmarissen"
+  ],
+  "yanardag_10_volkanik_krater_zirvesi": [
+    "Kratergipfel-Flammen",
+    "Intensiver Lavabrand erhellt den Nachthimmel direkt über dem Krater"
+  ],
+  "romantik_09_kapadokya_balonlari": [
+    "Heißluftballons in Kappadokien",
+    "Bunte Ballons schweben im goldenen Morgenlicht über den Tälern"
+  ],
+  "romantik_10_nevsehir_vadi_balonlari": [
+    "Ballons über dem Nevşehir-Tal",
+    "Heißluftballons über den sonnenbeschienenen Felsformationen Kappadokiens"
+  ],
+  "sarap_ve_lounge_10_kapadokya_balon_terasi": [
+    "Kappadokien Ballon-Terrasse",
+    "Goldener Morgenblick auf schwebende Heißluftballons in Nevşehir"
+  ],
+  "sarap_ve_lounge_11_peribacalari_aksami": [
+    "Feenkamine von Kappadokien",
+    "Jahrtausendealte Felswohnungen im warmen Licht Anatoliens"
+  ],
+  "sarap_ve_lounge_12_sirince_bag_sarabi": [
+    "Weinberge bei Sonnenuntergang",
+    "Goldenes Abendlicht über den sonnenverwöhnten Weinbergen"
+  ],
+  "gun_batimi_01": [
+    "Purpurner Berghorizont",
+    "Warme orange-rote Abendwolken über einer dunklen Bergsilhouette"
+  ],
+  "gun_batimi_02": [
+    "Rosa-goldene Dämmerung",
+    "Leuchtende Korallenwolken am klaren blauen Abendhimmel"
+  ],
+  "gun_batimi_03": [
+    "Feurige Gipfelwolken",
+    "Dramatischer Abendhimmel in Violett und Gold über fernen Gipfeln"
+  ],
+  "gun_batimi_04": [
+    "Felsige Bucht bei Sonnenuntergang",
+    "Küstenfelsen spiegeln den tiefroten Abendhimmel im ruhigen Wasser"
+  ],
+  "gun_batimi_05": [
+    "Goldenes Erntefeld",
+    "Weites Feld mit Heuballen im warmen goldenen Abendlicht"
+  ],
+  "gun_batimi_06": [
+    "Spiegelnder See im Abendgold",
+    "Spiegelglattes Wasser reflektiert die goldenen Abendwolken"
+  ],
+  "gun_batimi_07": [
+    "Bergsilhouetten im Bernsteinlicht",
+    "Gestaffelte Bergrücken vor einem leuchtenden Bernsteinhimmel"
+  ],
+  "gun_batimi_08": [
+    "Blaue Dämmerung über Tannen",
+    "Ruhige tiefblaue Abenddämmerung über bewaldeten Hügeln"
+  ],
+  "gun_batimi_09": [
+    "Goldener Sonnenuntergang am Meer",
+    "Die Sonne sinkt sanft in den glitzernden Horizont des Ozeans"
+  ],
+  "gun_batimi_10": [
+    "Pastellwellen am Abendstrand",
+    "Sanfte Wellen rollen unter zartrosa Abendwolken an den Strand"
+  ],
+  "bulutlar_01": [
+    "Goldene Morgenwolken",
+    "Plastische Wolkenformationen im warmen Bernsteinlicht"
+  ],
+  "bulutlar_02": [
+    "Goldenes Licht in Gewitterwolken",
+    "Warme Sonnenstrahlen streifen tiefe indigoblaue Wolkenbänke"
+  ],
+  "bulutlar_03": [
+    "Weiße und silberne Wolken",
+    "Ruhiger Himmel voller sanfter weißer und silbriger Wolken"
+  ],
+  "bulutlar_04": [
+    "Wolken über ruhiger Küste",
+    "Weite Wolkenformationen über einem stillen Boot am Strand"
+  ],
+  "bulutlar_05": [
+    "Dramatische Schwarz-Weiß-Wolken",
+    "Kontrastreiche Wolkengebirge in ruhigem Schwarz-Weiß"
+  ],
+  "bulutlar_06": [
+    "Majestätische Kumuluswolken",
+    "Mächtige weiße Wolkenberge im Sonnenlicht vor blauem Himmel"
+  ],
+  "bulutlar_07": [
+    "Sonnenbeschienene Riesenwolke",
+    "Warmes Sonnenlicht beleuchtet den Kamm einer gewaltigen Wolke"
+  ],
+  "bulutlar_08": [
+    "Dichte Regenwolken-Decke",
+    "Tiefe schieferblaue Regenwolken ziehen ruhig über den Himmel"
+  ],
+  "bulutlar_09": [
+    "Flug durch goldene Wolken",
+    "Ruhiger Flug hoch über einer golden leuchtenden Wolkendecke"
+  ],
+  "bulutlar_10": [
+    "Violett-silbernes Wolkenmeer",
+    "Sanfte Wolkenschichten in zarten Violett- und Rosatönen"
+  ],
+  "daglar_01": [
+    "Herbstwald & Schneegipfel",
+    "Schneebedeckte Gipfel über einem goldenen Herbstwald am See"
+  ],
+  "daglar_02": [
+    "Granitfelsen & Wasserfall",
+    "Steile Granitwände und ein Wasserfall über einem grünen Tal"
+  ],
+  "daglar_03": [
+    "Schneebedecktes Gebirge",
+    "Markante Felsgrate mit frischem Schnee im Hochgebirge"
+  ],
+  "daglar_04": [
+    "Bergsee mit Wildblumen",
+    "Klarer Gebirgssee umgeben von Bergblumen und steilen Gipfeln"
+  ],
+  "daglar_05": [
+    "Türkisblauer Gletschersee",
+    "Leuchtend türkises Wasser am Fuß schroffer Kalksteinwände"
+  ],
+  "daglar_06": [
+    "Klarer Himmel über Berggipfeln",
+    "Schneegipfel und goldene Almwiesen über einem stillen See"
+  ],
+  "daglar_07": [
+    "Smaragdgrüne Berghänge & See",
+    "Sattgrüne Almwiesen rund um einen ruhigen Hochgebirgssee"
+  ],
+  "daglar_08": [
+    "Schroffe Gipfel & Grünes Tal",
+    "Zackige Felswände erheben sich über ein grünes Hochtal mit See"
+  ],
+  "daglar_09": [
+    "Wolkenverhangene Felsenwand",
+    "Dramatische schneegezeichnete Gipfel über dunklem Bergwasser"
+  ],
+  "daglar_10": [
+    "Gipfelblick über Fjorde & Seen",
+    "Atemberaubender Gratblick über tief unterhalb liegende Bergseen"
+  ],
+  "gunes_sistemi_01_gunes": [
+    "Die Sonne & Sonnenkorona",
+    "Hochauflösende Aufnahme der glühenden Sonne und ihrer Korona"
+  ],
+  "gunes_sistemi_02_merkur": [
+    "Merkur — Der innerste Planet",
+    "Farbverstärkte Gesamtansicht des kraterreichen Merkurs (MESSENGER)"
+  ],
+  "gunes_sistemi_03_venus": [
+    "Venus — Die goldene Kugel",
+    "Leuchtende globale Ansicht der Venus nach Daten der Magellan-Sonde"
+  ],
+  "gunes_sistemi_04_dunya": [
+    "Erde — Die Blaue Murmel",
+    "Unsere Erde mit blauen Ozeanen und weißen Wolken im tiefen All"
+  ],
+  "gunes_sistemi_05_ay": [
+    "Der Mond — Vollmond",
+    "Gestochen scharfer Vollmond mit Kratern und Mondmeeren"
+  ],
+  "gunes_sistemi_06_mars": [
+    "Mars — Der Rote Planet",
+    "Hochauflösende Gesamtansicht des Mars mit dem Valles Marineris"
+  ],
+  "gunes_sistemi_07_jupiter": [
+    "Jupiter & Großer Roter Fleck",
+    "Lebhafte Wolkenbänder und der Große Rote Fleck (Hubble)"
+  ],
+  "gunes_sistemi_08_saturn": [
+    "Saturn & Goldene Ringe",
+    "Majestätisches Porträt des Saturns und seiner Eisringe (Cassini)"
+  ],
+  "gunes_sistemi_09_uranus": [
+    "Uranus — Der Eisriese",
+    "Der ruhige türkisblaue Eisriese Uranus aufgenommen von Voyager 2"
+  ],
+  "gunes_sistemi_10_neptun": [
+    "Neptun — Tiefblauer Riese",
+    "Tiefblauer Neptun mit hellen Wolkenstreifen von Voyager 2"
+  ]
 }

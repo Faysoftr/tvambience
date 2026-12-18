@@ -72,11 +72,11 @@ class SeasonalVisibilityTest {
         val catalog = CatalogParser.parse(file.readText(Charsets.UTF_8))
 
         val december = SeasonalVisibilityFilter.filterVisible(catalog, 12, 16)
-        assertEquals(16, december.categories.size)
+        assertEquals(20, december.categories.size)
         assertTrue(december.categories.any { it.id == "christmas" })
 
         val jan3 = SeasonalVisibilityFilter.filterVisible(catalog, 1, 3)
-        assertEquals(15, jan3.categories.size)
+        assertEquals(19, jan3.categories.size)
         assertFalse(jan3.categories.any { it.id == "christmas" })
     }
 }

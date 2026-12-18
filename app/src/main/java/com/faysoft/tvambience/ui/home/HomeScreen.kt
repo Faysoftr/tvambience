@@ -49,7 +49,9 @@ import androidx.compose.material.icons.rounded.Air
 import androidx.compose.material.icons.rounded.Audiotrack
 import androidx.compose.material.icons.rounded.AutoAwesome
 import androidx.compose.material.icons.rounded.AutoAwesomeMotion
+import androidx.compose.material.icons.rounded.Brightness7
 import androidx.compose.material.icons.rounded.Celebration
+import androidx.compose.material.icons.rounded.Cloud
 import androidx.compose.material.icons.rounded.EmojiNature
 import androidx.compose.material.icons.rounded.Favorite
 import androidx.compose.material.icons.rounded.FilterHdr
@@ -65,9 +67,11 @@ import androidx.compose.material.icons.rounded.Pets
 import androidx.compose.material.icons.rounded.PlayArrow
 import androidx.compose.material.icons.rounded.Public
 import androidx.compose.material.icons.rounded.Settings
+import androidx.compose.material.icons.rounded.Terrain
 import androidx.compose.material.icons.rounded.Videocam
 import androidx.compose.material.icons.rounded.VolunteerActivism
 import androidx.compose.material.icons.rounded.Waves
+import androidx.compose.material.icons.rounded.WbTwilight
 import androidx.compose.material.icons.rounded.Whatshot
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
@@ -1485,12 +1489,16 @@ private fun categoryIcon(key: String): ImageVector = when (key.uppercase()) {
     "FANTASY" -> Icons.Rounded.AutoAwesome
     "LANDSCAPE" -> Icons.Rounded.Landscape
     "SPACE" -> Icons.Rounded.Public
+    "SOLAR_SYSTEM" -> Icons.Rounded.Brightness7
     "VOLCANO" -> Icons.Rounded.Whatshot
     "CHRISTMAS" -> Icons.Rounded.Celebration
     "PETS" -> Icons.Rounded.Pets
     "PREDATOR" -> Icons.Rounded.FilterHdr
     "EAGLE" -> Icons.Rounded.Air
     "SONGBIRD" -> Icons.Rounded.EmojiNature
+    "SUNSET" -> Icons.Rounded.WbTwilight
+    "CLOUDS" -> Icons.Rounded.Cloud
+    "MOUNTAINS" -> Icons.Rounded.Terrain
     "CLOCK" -> Icons.Rounded.History
     else -> Icons.Rounded.Fireplace
 }

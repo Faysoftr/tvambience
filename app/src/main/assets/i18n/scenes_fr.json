@@ -1,164 +1,830 @@
 {
-  "yilbasi_noel_01_somine_ve_agac": ["Sapin de Noël & Cheminée", "Douce veillée près du sapin illuminé, cheminée en pierre et neige dehors"],
-  "yilbasi_noel_02_karli_yilbasi_koyu": ["Village de Noël Enneigé", "Grand sapin illuminé et chalets en bois au crépuscule bleu d'hiver"],
-  "yilbasi_noel_03_pencereden_kar_ve_isik": ["Fenêtre de Noël & Neige", "Vue chaleureuse sur la forêt enneigée entre guirlandes et lumières dorées"],
-  "yilbasi_noel_04_kuzey_kutbu_kulubesi": ["Chalet du Pôle Nord", "Chalet en rondins enneigé décoré de lumières dorées au cœur des sapins"],
-  "yilbasi_noel_05_altin_yilbasi_sofrasi": ["Lumières Dorées de Noël", "Bougies rouges et or, branches de pin et doux bokeh festif"],
-  "yilbasi_noel_06_yilbasi_havai_fisek": ["Feux d'Artifice du Nouvel An", "Feux dorés de minuit illuminant un village enneigé au bord du lac"],
-  "yilbasi_noel_07_isikli_dev_agac": ["Sapin Étincelant", "Majestueux sapin scintillant de centaines de lumières dorées chaleureuses"],
-  "yilbasi_noel_08_kardan_adam_isiklari": ["Bonhomme de Neige & Bokeh", "Joyeux bonhomme de neige souriant devant des lumières festives dorées"],
-  "yilbasi_noel_09_karli_gece_agaci": ["Sapin au Parc Enneigé", "Arbre de Noël illuminé rayonnant dans un parc nocturne couvert de neige"],
-  "yilbasi_noel_10_suslu_yilbasi_bokeh": ["Boules Rouges & Sapin", "Boules rouges classiques scintillant parmi les branches vertes de pin"],
-  "warm_fire_01": ["Feu de Cheminée en Pierre", "Braises de chêne rougeoyantes et flammes douces dans un chalet alpin"],
-  "warm_fire_02": ["Feu de Camp sous les Étoiles", "Feu crépitant sous le ciel étoilé au milieu d'une clairière de pins"],
-  "sicak_ve_somine_01_iskandinav_evi": ["Salon Nordique & Cheminée", "Salon chaleureux en bois éclairé par le foyer et les bougies d'hiver"],
-  "sicak_ve_somine_02_mum_kosesi": ["Coin Bougies Chaleureux", "Bokeh doré et douce lueur de bougies près d'une cheminée rustique"],
-  "sicak_ve_somine_03_col_kamp_atesi": ["Feu de Camp dans le Canyon", "Feu chaleureux éclairant le grès rouge sous la Voie lactée"],
-  "sicak_ve_somine_04_kutuphane_sominesi": ["Cheminée de Bibliothèque", "Soirée paisible près des bibliothèques en bois et du foyer en marbre"],
-  "sicak_ve_somine_05_modern_cam_somine": ["Cheminée Vitrée Moderne", "Flammes contemporaines face aux lumières urbaines sous la pluie"],
-  "sicak_ve_somine_06_alevli_somine": ["Flammes Vives au Foyer", "Flammes chaleureuses crépitant gaiement sur de sombres bûches de chêne"],
-  "sicak_ve_somine_07_orman_kamp_atesi": ["Feu de Camp en Forêt", "Feu paisible brûlant doucement entre les grands arbres au crépuscule"],
-  "sicak_ve_somine_08_ahsap_kulube_soba": ["Poêle à Bois en Chalet", "Poêle classique aux flammes visibles dans un chalet en bois douillet"],
-  "winter_snow_01": ["Chalet Alpin Enneigé", "Douce neige au crépuscule bleu et lumière dorée brillant aux fenêtres"],
-  "kis_ve_kar_01_kuzey_isiklari": ["Aurores & Lac Gelé", "Aurores boréales émeraude et pourpres reflétées sur un lac glacé"],
-  "kis_ve_kar_02_pencereden_kar": ["Neige Vue de la Fenêtre", "Vue depuis un chalet chaleureux sur la forêt enneigée au crépuscule"],
-  "kis_ve_kar_03_karli_koy_fenerleri": ["Lanternes en Forêt d'Hiver", "Lanternes de pierre chaudes le long d'un sentier enneigé de cèdres"],
-  "kis_ve_kar_04_buzlu_alp_golu": ["Aube sur Lac Alpin Gelé", "Lac miroir glacé reflétant des sommets rose pastel au lever du jour"],
-  "kis_ve_kar_05_buz_magarasi": ["Grotte de Glace Bleue", "Lumière turquoise translucide et voûtes cristallines en glacier d'Islande"],
-  "kis_ve_kar_06_karli_dag_koyu": ["Village Alpin au Crépuscule", "Chalets chaleureusement éclairés au pied de montagnes enneigées"],
-  "kis_ve_kar_07_fiyort_alacakaranlik": ["Nuit d'Hiver sur Fjord Norvégien", "Lumières reflétées sur l'eau calme entre falaises enneigées abruptes"],
-  "kis_ve_kar_08_gece_parlayan_kulube": ["Chalet Illuminé dans la Neige", "Charmant chalet forestier rayonnant d'une lumière dorée dans la nuit blanche"],
-  "kis_ve_kar_09_karli_vadi_koyu": ["Village Enneigé de la Vallée", "Village d'hiver blotti entre sapins chargés de neige et hauts sommets"],
-  "sea_summer_01": ["Coucher de Soleil Méditerranéen", "Lumière dorée réchauffant l'horizon d'une paisible crique rocheuse"],
-  "sea_summer_02": ["Lagon Tropical Turquoise", "Sable blanc, ombres de palmiers et eaux turquoise cristallines"],
-  "sea_summer_03": ["Mer Nocturne au Clair de Lune", "Reflets argentés de lune sur de douces vagues par nuit étoilée"],
-  "deniz_ve_yaz_01_biyoluminesans_kumsal": ["Plage Bioluminescente Nocturne", "Vagues tropicales douces brillant d'une lueur bleue sous les étoiles"],
-  "deniz_ve_yaz_02_ege_koyu_terasi": ["Crique Égéenne & Bougainvilliers", "Terrasse en pierre fleurie dominant une baie turquoise de mer Égée"],
-  "deniz_ve_yaz_03_deniz_feneri_gun_batimi": ["Phare au Soleil Couchant", "Phare blanc éclairant l'océan depuis un cap rocheux au crépuscule"],
-  "deniz_ve_yaz_04_maldivler_iskelesi": ["Ponton Océanique Tropical", "Jetée en bois sur un lagon turquoise miroir à l'aube pastel"],
-  "deniz_ve_yaz_05_altin_saat_kumsali": ["Vagues à l'Heure Dorée", "Paisibles vagues turquoise caressant le rivage sous l'éclat doré"],
-  "deniz_ve_yaz_06_mor_gok_dalgalar": ["Ciel Pourpre & Rivage Marin", "Côte paisible scintillant sous des nuages roses et violets du soir"],
-  "deniz_ve_yaz_07_palmiye_gun_batimi": ["Palmier & Crépuscule Tropical", "Silhouette de palmier sur un ciel flamboyant de plage tropicale"],
-  "spring_nature_01": ["Forêt Émeraude après la Pluie", "Soleil matinal filtrant à travers la mousse et la brume du ruisseau"],
-  "bahar_ve_doga_01_kiraz_cicekleri": ["Étang aux Cerisiers en Fleur", "Sakuras dorés s'épanouissant au bord d'un étang miroir printanier"],
-  "bahar_ve_doga_02_lavanta_tarlasi": ["Champs de Lavande au Soir", "Rangées violettes de lavande s'étirant vers le soleil couchant provençal"],
-  "bahar_ve_doga_03_bambu_ormani": ["Forêt de Bambous Brumeuse", "Rayons dorés perçant les hauts bambous verts au-dessus d'un sentier mousseux"],
-  "bahar_ve_doga_04_zumrut_selale": ["Lagon de Cascade Émeraude", "Cascade tombant entre fougères et fleurs dans un lagon limpide"],
-  "bahar_ve_doga_05_nilufer_goleti": ["Étang aux Nénuphars", "Étang calme couvert de nénuphars roses sous les branches de saule"],
-  "bahar_ve_doga_06_cicekli_yayla": ["Prairie Alpine Fleurie", "Alpage printanier tapissé de fleurs sauvages sous des collines brumeuses"],
-  "bahar_ve_doga_07_yosunlu_dere": ["Ruisseau Mousseux en Forêt", "Clair ruisseau printanier glissant sur des pierres moussues sous bois"],
-  "bahar_ve_doga_08_cicek_tarlasi_gun_batimi": ["Champ de Fleurs au Soir", "Prairie fleurie colorée illuminée par la douce lumière du couchant"],
-  "bahar_ve_doga_09_lale_bahcesi_sabah": ["Jardin de Tulipes Matinal", "Jardin éclatant de tulipes roses baigné par le soleil du matin"],
-  "wine_lounge_01": ["Vin & Lumières sous la Pluie", "Verres à la bougie devant les lumières de la ville par temps pluvieux"],
-  "sarap_ve_lounge_01_toskana_mahzeni": ["Cave en Pierre de Toscane", "Tonneaux de chêne vieillis sous une lueur ambrée en cave historique"],
-  "sarap_ve_lounge_02_caz_kulubu": ["Club de Jazz Tamisé", "Fauteuils en velours, projecteurs chauds et piano à queue intime"],
-  "sarap_ve_lounge_03_speakeasy_kose": ["Coin Speakeasy Ambré", "Ampoules Edison, cuir capitonné et carafe sur table en noyer"],
-  "sarap_ve_lounge_04_bag_evi_aksami": ["Vin du Soir au Vignoble", "Terrasse en pierre aux chandelles face aux vignes toscanes au soir"],
-  "sarap_ve_lounge_05_penthouse_yagmur": ["Penthouse Lounge sous Pluie", "Lumières nocturnes derrière vitre mouillée et verres de vin chauds"],
-  "sarap_ve_lounge_06_plak_kosesi": ["Coin Vinyle & Vin Vintage", "Ampli à lampes chaleureux, disque tournant et lumière douce ambrée"],
-  "sarap_ve_lounge_07_yagmurlu_kafe": ["Café Nocturne sous la Pluie", "Café chaleureux aux lustres en laiton face aux lampadaires humides"],
-  "sarap_ve_lounge_08_mese_fici_mahzeni": ["Cave Tamisée aux Fûts", "Rangées de fûts de chêne traditionnels reposant dans la pénombre"],
-  "sarap_ve_lounge_09_mum_isigi_sarap_sofrasi": ["Table aux Chandelles & Vin", "Verres élégants, carafe et flammes vacillantes dans le calme du soir"],
-  "romantic_01": ["Lanternes Célestes & Lac", "Des centaines de lanternes dorées s'élevant dans le ciel crépusculaire"],
-  "romantic_02": ["Ponton Romantique Pleine Lune", "Lac alpin reflétant des nuages rose-violet près d'un ponton éclairé"],
-  "romantik_01_mum_isigi_balkon": ["Balcon Nocturne aux Bougies", "Voilages légers et terrasse éclairée face à une baie étoilée"],
-  "romantik_02_paris_terasi": ["Terrasse sur Toit au Soir", "Guirlandes lumineuses, roses et ciel violet pastel sur les toits"],
-  "romantik_03_sahilde_gun_batimi": ["Coucher de Soleil sur Plage", "Deux lanternes chaleureuses sur le sable doux reflétant le ciel rose"],
-  "romantik_04_yildizli_gol_kayigi": ["Barque sous Lac Étoilé", "Barque en bois à lanterne glissant sur l'eau miroir sous la Voie lactée"],
-  "romantik_05_atesbocegi_ormani": ["Forêt aux Lucioles", "Des centaines de lucioles dorées dansant au crépuscule bleu profond"],
-  "romantik_06_fenerli_iskele_gecesi": ["Ponton Éclairé de Lanternes", "Ponton en bois éclairé par de chaudes lanternes sur un lac paisible"],
-  "romantik_07_sehir_manzarali_mum_isigi": ["Bougies Face à la Ville", "Soirée romantique aux chandelles devant les lumières de la ville"],
-  "romantik_08_pembe_alacakaranlik_fener": ["Ciel Rose & Réverbères", "Deux réverbères chaleureux devant un ciel crépusculaire rose et bleu"],
-  "dance_party_01": ["Terrasse Gratte-Ciel Néon", "Panorama cyberurbain baigné de lumières néon cyan et magenta"],
-  "dans_ve_parti_01_synthwave_ufuk": ["Horizon Rétro Synthwave", "Grille néon des années 80 animée de lasers magenta et turquoise"],
-  "dans_ve_parti_02_disko_kuresi": ["Boule à Facettes Cristal", "Piste nocturne illuminée d'éclats dorés, violets et cyan"],
-  "dans_ve_parti_03_neon_tokyo_yagmuru": ["Rue Néon sous la Pluie", "Enseignes roses et bleu électrique reflétées sur le bitume mouillé"],
-  "dans_ve_parti_04_lazer_kulup": ["Boîte de Nuit Laser", "Brume festive traversée de faisceaux laser cyan, violet et magenta"],
-  "dans_ve_parti_05_neon_tunel": ["Tunnel Néon Infini", "Anneaux lumineux turquoise et roses reflétés à l'infini au sol"],
-  "dans_ve_parti_06_festival_gecesi": ["Lumières de Festival Nocturne", "Faisceaux dorés, magenta et cyan illuminant un festival sous les étoiles"],
-  "dans_ve_parti_07_disko_kuresi_isiklari": ["Éclats de Boule Disco", "Sphère brillante projetant des traînées dorées et rouges dans la nuit"],
-  "dans_ve_parti_08_mavi_lazer_show": ["Spectacle Laser Bleu", "Faisceaux laser bleu électrique intenses jaillissant de la scène"],
-  "dans_ve_parti_09_neon_lazer_konser": ["Concert Laser Bleu & Vert", "Rayons saphir et émeraude s'élançant vers le ciel en plein concert"],
-  "fantasy_realms_01": ["Îles Flottantes dans le Ciel", "Temples de marbre blanc et cascades flottant sur une mer de nuages"],
-  "fantasy_realms_02": ["Observatoire de Nébuleuse", "Citadelle étoilée surplombant de splendides nébuleuses turquoise et or"],
-  "fantasy_realms_03": ["Temple Englouti d'Atlantis", "Sanctuaire sous-marin illuminé de coraux et raies manta planantes"],
-  "fantastik_alemler_01_yuzen_kutuphane": ["Bibliothèque Flottante", "Escaliers en marbre, cascades et lanternes dans une grotte ensoleillée"],
-  "fantastik_alemler_02_lav_ve_yildizlar": ["Terre de Lave & d'Étoiles", "Rivières de lave dorée et cristaux lumineux sous la Voie lactée"],
-  "fantastik_alemler_03_denizalti_sehri": ["Cité Sous-Marine en Dômes", "Dômes de verre dorés et faune abyssale au fond de l'océan"],
-  "fantastik_alemler_04_ruya_treni": ["Train des Rêves sur Nuages", "Train enchanté glissant sur des rails de cristal au-dessus des nuages"],
-  "fantastik_alemler_05_kristal_orman": ["Forêt de Cristaux Lumineux", "Cristaux géants turquoise et pourpres entourés de lucioles magiques"],
-  "fantastik_alemler_06_aurora_katedrali": ["Cathédrale de Glace Boréale", "Cathédrale glaciale dressée sur un fjord gelé sous les aurores"],
-  "fantastik_alemler_07_altin_ejderha_vadisi": ["Vallée du Dragon d'Or", "Statues de dragons géantes et cascades plongeant dans la brume dorée"],
-  "fantastik_alemler_08_zaman_saati_kulesi": ["Tour Astrale de l'Horloge", "Engrenages dorés tournant dans la poussière d'étoiles et vitraux"],
-  "fantastik_alemler_09_dev_mantar_koyu": ["Village des Champignons Géants", "Hameau féerique niché sous des champignons luminescents et lucioles"],
-  "sevimli_hayvanlar_01_somine_kedi": ["Chat Endormi près du Feu", "Doux chat roux endormi sur une couverture à la lueur du foyer"],
-  "sevimli_hayvanlar_02_golden_yavrusu": ["Chiot Golden dans les Fleurs", "Adorable chiot doré se reposant au crépuscule dans un pré fleuri"],
-  "sevimli_hayvanlar_03_tavsan_bahcesi": ["Lapin au Jardin de Pâquerettes", "Petit lapin duveteux assis paisiblement parmi les pâquerettes au soleil"],
-  "sevimli_hayvanlar_04_kizil_panda": ["Panda Roux dans le Bambou", "Charmant panda roux détendu paisiblement parmi le bambou vert"],
-  "sevimli_hayvanlar_05_kedi_yavrulari": ["Chatons Endormis en Panier", "Deux chatons blottis l'un contre l'autre dans un panier en osier"],
-  "sevimli_hayvanlar_06_corgi_sonbahar": ["Corgi Joyeux en Automne", "Chiot Corgi souriant assis parmi les feuilles dorées d'automne"],
-  "sevimli_hayvanlar_07_su_samuru": ["Loutre Douce sur le Lac", "Tendresse d'une loutre flottant pattes jointes sur un lac forestier"],
-  "sevimli_hayvanlar_08_bebek_geyik": ["Faon Tacheté dans le Pré", "Jeune faon tacheté debout parmi les fleurs sauvages dans la brume"],
-  "sevimli_hayvanlar_09_uyuyan_yavru_kopekler": ["Chiots Endormis sur l'Herbe", "Trois adorables chiots dormant blottis ensemble sur l'herbe verte"],
-  "sevimli_hayvanlar_10_cayirda_minik_tavsan": ["Petit Lapin dans l'Herbe", "Doux lapin brun assis tranquillement dans l'herbe fraîche printanière"],
-  "yirtici_hayvanlar_01_savana_aslani": ["Lion Roi de la Savane", "Lion majestueux contemplant la savane africaine dorée au crépuscule"],
-  "yirtici_hayvanlar_02_bengal_kaplani": ["Tigre du Bengale au Ruisseau", "Tigre imposant marchant au bord d'une rivière en forêt émeraude"],
-  "yirtici_hayvanlar_03_kar_leopari": ["Léopard des Neiges Himalayen", "Rare léopard guettant sur une crête enneigée au crépuscule bleu"],
-  "yirtici_hayvanlar_04_gece_kurdu": ["Loup Arctique au Clair de Lune", "Noble loup blanc sur falaise enneigée dominant une vallée étoilée"],
-  "yirtici_hayvanlar_05_kara_panter": ["Panthère Noire sous la Pluie", "Panthère agile aux yeux émeraude perchée sous la pluie nocturne"],
-  "yirtici_hayvanlar_06_kutup_ayisi": ["Ours Polaire sous Aurores", "Puissant ours blanc marchant sur la banquise sous les aurores vertes"],
-  "yirtici_hayvanlar_07_cita_savana": ["Guépard en Savane au Soir", "Guépard élégant scrutant l'horizon depuis une colline dorée"],
-  "yirtici_hayvanlar_08_boz_ayi": ["Grizzli au Bord de Rivière", "Puissant grizzli d'Alaska dans une rivière brumeuse sous lumière d'automne"],
-  "yirtici_hayvanlar_09_savana_aslanlari": ["Lions de la Savane", "Majestueux lions se reposant dans la verdure de leur territoire naturel"],
-  "yirtici_hayvanlar_10_karli_kurt": ["Loup Sauvage dans la Neige", "Noble loup au regard perçant marchant sur la neige fraîche d'hiver"],
-  "yirtici_kuslar_01_altin_kartal": ["Aigle Royal au Sommet", "Superbe aigle royal perché sur des falaises au-dessus des nuages"],
-  "yirtici_kuslar_02_kar_baykusu": ["Harfang des Neiges", "Harfang blanc aux yeux d'or observant calmement sous les flocons"],
-  "yirtici_kuslar_03_gok_dogani": ["Faucon Pèlerin en Canyon", "Rapide faucon planant ailes déployées dans un canyon doré"],
-  "yirtici_kuslar_04_orman_puhusu": ["Grand-Duc au Crépuscule", "Hibou grand-duc perché sur un chêne brumeux aux yeux ambre brillants"],
-  "yirtici_kuslar_05_kel_kartal": ["Pygargue au-dessus du Lac", "Majestueux pygargue à tête blanche planant sur un lac brumeux"],
-  "yirtici_kuslar_06_pece_baykusu": ["Effraie sous la Lune", "Chouette effraie planant sans bruit dans la nuit sur ailes blanches"],
-  "yirtici_kuslar_07_kizil_sahin": ["Buse au Sommet d'Automne", "Buse au regard vif posée sur un vieux cèdre face aux couleurs d'automne"],
-  "yirtici_kuslar_08_balik_kartali": ["Balbuzard au-dessus du Fjord", "Balbuzard pêcheur planant avec grâce au-dessus du fjord turquoise"],
-  "yirtici_kuslar_09_daglarda_suzen_kartal": ["Aigle sur Montagnes Bleues", "Grand aigle planant sans effort au-dessus de lointains monts bleus"],
-  "yirtici_kuslar_10_turuncu_gozlu_baykus": ["Hibou aux Yeux Ambre", "Noble hibou nocturne aux yeux orange perçants et plumage détaillé"],
-  "sevimli_kuslar_01_sinek_kusu": ["Colibri Émeraude", "Minuscule colibri en vol stationnaire près de fleurs roses le matin"],
-  "sevimli_kuslar_02_yalicapkini": ["Martin-Pêcheur au Bassin", "Élégant martin-pêcheur turquoise posé près d'un paisible étang"],
-  "sevimli_kuslar_03_cennet_papaganlari": ["Inséparables Colorés", "Deux inséparables aux vives couleurs blottis sur une branche fleurie"],
-  "sevimli_kuslar_04_kizilgerdan_bahar": ["Rouge-Gorge sur Cerisier", "Adorables rouge-gorge perché sur une branche de cerisier à l'aube"],
-  "sevimli_kuslar_05_mavi_alkus": ["Mésange Bleue au Printemps", "Petite mésange bleu et jaune entourée de jeunes bourgeons printaniers"],
-  "sevimli_kuslar_06_tukan_ormani": ["Toucan en Forêt Tropicale", "Joyeux toucan au bec éclatant entouré de feuillages vert émeraude"],
-  "sevimli_kuslar_07_kardinal_kar": ["Cardinal Rouge sous Neige", "Vif cardinal rouge écarlate posé sur une branche de pin enneigée"],
-  "sevimli_kuslar_08_uzun_kuyruk_bastankara": ["Mésange à Longue Queue", "Petit oiseau blanc comme une boule de coton sur un bouton rose"],
-  "sevimli_kuslar_09_tropik_papagan_ucusu": ["Perroquet Tropical en Vol", "Perroquet déployant ses ailes turquoise au milieu des feuilles vertes"],
-  "sevimli_kuslar_10_renkli_bahar_kusu": ["Colibri sur Rameau Pastel", "Colibri étincelant posé devant un doux bokeh rose et vert pastel"],
-  "manzara_01_pukaki_golu_zirve": ["Lac Pukaki & Sommets Alpins", "Sommets enneigés reflétés dans les eaux turquoise limpides du lac"],
-  "manzara_02_glacier_vadisi_gun_batimi": ["Vallée Glaciaire au Couchant", "Lac glaciaire profond et vallée illuminés sous des nuages pourpres"],
-  "manzara_03_atesli_bulutlar_golu": ["Nuages Ardent & Lac de Pins", "Lac paisible reflétant les nuages orange du crépuscule et les sapins"],
-  "manzara_04_yesil_kanyon_selalesi": ["Cascades du Canyon Émeraude", "Majestueuses cascades dévalant des falaises verdoyantes sauvages"],
-  "manzara_05_sonbahar_granit_zirveler": ["Sommets de Granit en Automne", "Arbres dorés et torrent limpide devant de hautes murailles de granit"],
-  "manzara_06_buyuk_kanyon_safagi": ["Aube sur le Grand Canyon", "Douce lumière dorée matinale illuminant la vaste vallée du canyon"],
-  "manzara_07_ayna_golu_gun_batimi": ["Lac Miroir au Soir Pastel", "Immense lac calme reflétant un ciel pastel rose, orange et bleu"],
-  "manzara_08_altin_kumullar_nehir": ["Dunes Dorées & Rivière", "Dunes de sable dorées luisant au soir près d'une rivière sinueuse"],
-  "manzara_09_sisli_fiyort_daglari": ["Fjords & Montagnes Brumeuses", "Voiles de brume blanche flottant sur l'eau calme et les monts verts"],
-  "manzara_10_selale_ve_dag_golu": ["Cascade & Lac de Montagne", "Versant verdoyant déversant une cascade vers un lac parsemé d'îlots"],
-  "uzay_01_mavi_mor_galaksi": ["Galaxie Bleue & Violette", "Radieuse galaxie spirale bleu saphir et violette dans l'espace infini"],
-  "uzay_02_samanyolu_kusagi": ["Arche de la Voie Lactée", "Dense ruban étoilé de la Voie lactée traversant la nuit profonde"],
-  "uzay_03_derin_bulutsu": ["Nébuleuse du Ciel Profond", "Nuages cosmiques majestueux de gaz lumineux et poussières d'étoiles"],
-  "uzay_04_rocky_daglari_samanyolu": ["Voie Lactée sur les Cimes", "Cœur lumineux de la Voie lactée s'élevant au-dessus des crêtes sombres"],
-  "uzay_05_kizil_yildiz_bulutu": ["Nuage d'Étoiles Pourpre", "Amas stellaire lointain rayonnant d'une lueur carmin dans l'espace"],
-  "uzay_06_parlak_yildiz_denizi": ["Mer Infinie d'Étoiles", "Panorama vertigineux peuplé de millions d'étoiles scintillantes"],
-  "uzay_07_daglar_ustunde_samanyolu": ["Nuit Alpine & Voie Lactée", "Ciel pur constellé brillant calmement au-dessus des sommets silencieux"],
-  "uzay_08_kozmik_toz_galaksi": ["Spirale Stellaire Cosmique", "Poussière d'étoiles et nébuleuse profonde aux tons pourpres et dorés"],
-  "uzay_09_gece_gogu_yildizlar": ["Nuit Étoilée Cristalline", "Des milliers d'étoiles nettes et la Voie lactée par nuit pure"],
-  "uzay_10_renkli_kozmik_gok": ["Ciel Cosmique Multicolore", "Profondeurs de l'univers parées de lumières turquoise, pourpres et or"],
-  "yanardag_01_izlanda_lav_akintisi": ["Coulée de Lave en Islande", "Rivière de lave en fusion serpentant à travers la roche basaltique"],
-  "yanardag_02_gece_volkan_patlamasi": ["Éruption Nocturne de Volcan", "Coulées rouge vif dévalant un versant volcanique dans la nuit noire"],
-  "yanardag_03_okyanusa_akan_lav": ["Lave Plongeant dans l'Océan", "Panaches spectaculaires de vapeur où la lave brûlante touche la mer"],
-  "yanardag_04_kizgin_krater_patlamasi": ["Éruption Ardente du Cratère", "Jets éclatants de feu et lave jaillissant d'un cratère actif"],
-  "yanardag_05_gunduz_volkan_dumani": ["Panache de Cendres Volcaniques", "Immense colonne de cendres et fumée s'élevant d'un cône volcanique"],
-  "yanardag_06_gece_lav_fiskiyesi": ["Fontaine de Lave Nocturne", "Geyser incandescent de lave s'élevant vers la voûte céleste étoilée"],
-  "yanardag_07_gun_batimi_volkan": ["Volcan au Soleil Couchant", "Silhouette du volcan et lave rougeoyante sous les nuages du soir"],
-  "yanardag_08_dag_lav_nehri": ["Rivière de Magma sur Basalte", "Torrents lumineux de magma dévalant les pentes de roche noire"],
-  "yanardag_09_kor_lav_zemini": ["Croûte de Lave Incandescente", "Roche volcanique sombre fissurée de braises de magma rougeoyantes"],
-  "yanardag_10_volkanik_krater_zirvesi": ["Flammes au Sommet du Cratère", "Brasier intense de lave illuminant le ciel au bord du cratère"]
+  "yilbasi_noel_01_somine_ve_agac": [
+    "Sapin de Noël & Cheminée",
+    "Douce veillée près du sapin illuminé, cheminée en pierre et neige dehors"
+  ],
+  "yilbasi_noel_02_karli_yilbasi_koyu": [
+    "Village de Noël Enneigé",
+    "Grand sapin illuminé et chalets en bois au crépuscule bleu d'hiver"
+  ],
+  "yilbasi_noel_03_pencereden_kar_ve_isik": [
+    "Fenêtre de Noël & Neige",
+    "Vue chaleureuse sur la forêt enneigée entre guirlandes et lumières dorées"
+  ],
+  "yilbasi_noel_04_kuzey_kutbu_kulubesi": [
+    "Chalet du Pôle Nord",
+    "Chalet en rondins enneigé décoré de lumières dorées au cœur des sapins"
+  ],
+  "yilbasi_noel_05_altin_yilbasi_sofrasi": [
+    "Lumières Dorées de Noël",
+    "Bougies rouges et or, branches de pin et doux bokeh festif"
+  ],
+  "yilbasi_noel_06_yilbasi_havai_fisek": [
+    "Feux d'Artifice du Nouvel An",
+    "Feux dorés de minuit illuminant un village enneigé au bord du lac"
+  ],
+  "yilbasi_noel_07_isikli_dev_agac": [
+    "Sapin Étincelant",
+    "Majestueux sapin scintillant de centaines de lumières dorées chaleureuses"
+  ],
+  "yilbasi_noel_08_kardan_adam_isiklari": [
+    "Bonhomme de Neige & Bokeh",
+    "Joyeux bonhomme de neige souriant devant des lumières festives dorées"
+  ],
+  "yilbasi_noel_09_karli_gece_agaci": [
+    "Sapin au Parc Enneigé",
+    "Arbre de Noël illuminé rayonnant dans un parc nocturne couvert de neige"
+  ],
+  "yilbasi_noel_10_suslu_yilbasi_bokeh": [
+    "Boules Rouges & Sapin",
+    "Boules rouges classiques scintillant parmi les branches vertes de pin"
+  ],
+  "warm_fire_01": [
+    "Feu de Cheminée en Pierre",
+    "Braises de chêne rougeoyantes et flammes douces dans un chalet alpin"
+  ],
+  "warm_fire_02": [
+    "Feu de Camp sous les Étoiles",
+    "Feu crépitant sous le ciel étoilé au milieu d'une clairière de pins"
+  ],
+  "sicak_ve_somine_01_iskandinav_evi": [
+    "Salon Nordique & Cheminée",
+    "Salon chaleureux en bois éclairé par le foyer et les bougies d'hiver"
+  ],
+  "sicak_ve_somine_02_mum_kosesi": [
+    "Coin Bougies Chaleureux",
+    "Bokeh doré et douce lueur de bougies près d'une cheminée rustique"
+  ],
+  "sicak_ve_somine_03_col_kamp_atesi": [
+    "Feu de Camp dans le Canyon",
+    "Feu chaleureux éclairant le grès rouge sous la Voie lactée"
+  ],
+  "sicak_ve_somine_04_kutuphane_sominesi": [
+    "Cheminée de Bibliothèque",
+    "Soirée paisible près des bibliothèques en bois et du foyer en marbre"
+  ],
+  "sicak_ve_somine_05_modern_cam_somine": [
+    "Cheminée Vitrée Moderne",
+    "Flammes contemporaines face aux lumières urbaines sous la pluie"
+  ],
+  "sicak_ve_somine_06_alevli_somine": [
+    "Flammes Vives au Foyer",
+    "Flammes chaleureuses crépitant gaiement sur de sombres bûches de chêne"
+  ],
+  "sicak_ve_somine_07_orman_kamp_atesi": [
+    "Feu de Camp en Forêt",
+    "Feu paisible brûlant doucement entre les grands arbres au crépuscule"
+  ],
+  "sicak_ve_somine_08_ahsap_kulube_soba": [
+    "Poêle à Bois en Chalet",
+    "Poêle classique aux flammes visibles dans un chalet en bois douillet"
+  ],
+  "winter_snow_01": [
+    "Chalet Alpin Enneigé",
+    "Douce neige au crépuscule bleu et lumière dorée brillant aux fenêtres"
+  ],
+  "kis_ve_kar_01_kuzey_isiklari": [
+    "Aurores & Lac Gelé",
+    "Aurores boréales émeraude et pourpres reflétées sur un lac glacé"
+  ],
+  "kis_ve_kar_02_pencereden_kar": [
+    "Neige Vue de la Fenêtre",
+    "Vue depuis un chalet chaleureux sur la forêt enneigée au crépuscule"
+  ],
+  "kis_ve_kar_03_karli_koy_fenerleri": [
+    "Lanternes en Forêt d'Hiver",
+    "Lanternes de pierre chaudes le long d'un sentier enneigé de cèdres"
+  ],
+  "kis_ve_kar_04_buzlu_alp_golu": [
+    "Aube sur Lac Alpin Gelé",
+    "Lac miroir glacé reflétant des sommets rose pastel au lever du jour"
+  ],
+  "kis_ve_kar_05_buz_magarasi": [
+    "Grotte de Glace Bleue",
+    "Lumière turquoise translucide et voûtes cristallines en glacier d'Islande"
+  ],
+  "kis_ve_kar_06_karli_dag_koyu": [
+    "Village Alpin au Crépuscule",
+    "Chalets chaleureusement éclairés au pied de montagnes enneigées"
+  ],
+  "kis_ve_kar_07_fiyort_alacakaranlik": [
+    "Nuit d'Hiver sur Fjord Norvégien",
+    "Lumières reflétées sur l'eau calme entre falaises enneigées abruptes"
+  ],
+  "kis_ve_kar_08_gece_parlayan_kulube": [
+    "Chalet Illuminé dans la Neige",
+    "Charmant chalet forestier rayonnant d'une lumière dorée dans la nuit blanche"
+  ],
+  "kis_ve_kar_09_karli_vadi_koyu": [
+    "Village Enneigé de la Vallée",
+    "Village d'hiver blotti entre sapins chargés de neige et hauts sommets"
+  ],
+  "sea_summer_01": [
+    "Coucher de Soleil Méditerranéen",
+    "Lumière dorée réchauffant l'horizon d'une paisible crique rocheuse"
+  ],
+  "sea_summer_02": [
+    "Lagon Tropical Turquoise",
+    "Sable blanc, ombres de palmiers et eaux turquoise cristallines"
+  ],
+  "sea_summer_03": [
+    "Mer Nocturne au Clair de Lune",
+    "Reflets argentés de lune sur de douces vagues par nuit étoilée"
+  ],
+  "deniz_ve_yaz_01_biyoluminesans_kumsal": [
+    "Plage Bioluminescente Nocturne",
+    "Vagues tropicales douces brillant d'une lueur bleue sous les étoiles"
+  ],
+  "deniz_ve_yaz_02_ege_koyu_terasi": [
+    "Crique Égéenne & Bougainvilliers",
+    "Terrasse en pierre fleurie dominant une baie turquoise de mer Égée"
+  ],
+  "deniz_ve_yaz_03_deniz_feneri_gun_batimi": [
+    "Phare au Soleil Couchant",
+    "Phare blanc éclairant l'océan depuis un cap rocheux au crépuscule"
+  ],
+  "deniz_ve_yaz_04_maldivler_iskelesi": [
+    "Ponton Océanique Tropical",
+    "Jetée en bois sur un lagon turquoise miroir à l'aube pastel"
+  ],
+  "deniz_ve_yaz_05_altin_saat_kumsali": [
+    "Vagues à l'Heure Dorée",
+    "Paisibles vagues turquoise caressant le rivage sous l'éclat doré"
+  ],
+  "deniz_ve_yaz_06_mor_gok_dalgalar": [
+    "Ciel Pourpre & Rivage Marin",
+    "Côte paisible scintillant sous des nuages roses et violets du soir"
+  ],
+  "deniz_ve_yaz_07_palmiye_gun_batimi": [
+    "Palmier & Crépuscule Tropical",
+    "Silhouette de palmier sur un ciel flamboyant de plage tropicale"
+  ],
+  "spring_nature_01": [
+    "Forêt Émeraude après la Pluie",
+    "Soleil matinal filtrant à travers la mousse et la brume du ruisseau"
+  ],
+  "bahar_ve_doga_01_kiraz_cicekleri": [
+    "Étang aux Cerisiers en Fleur",
+    "Sakuras dorés s'épanouissant au bord d'un étang miroir printanier"
+  ],
+  "bahar_ve_doga_02_lavanta_tarlasi": [
+    "Champs de Lavande au Soir",
+    "Rangées violettes de lavande s'étirant vers le soleil couchant provençal"
+  ],
+  "bahar_ve_doga_03_bambu_ormani": [
+    "Forêt de Bambous Brumeuse",
+    "Rayons dorés perçant les hauts bambous verts au-dessus d'un sentier mousseux"
+  ],
+  "bahar_ve_doga_04_zumrut_selale": [
+    "Lagon de Cascade Émeraude",
+    "Cascade tombant entre fougères et fleurs dans un lagon limpide"
+  ],
+  "bahar_ve_doga_05_nilufer_goleti": [
+    "Étang aux Nénuphars",
+    "Étang calme couvert de nénuphars roses sous les branches de saule"
+  ],
+  "bahar_ve_doga_06_cicekli_yayla": [
+    "Prairie Alpine Fleurie",
+    "Alpage printanier tapissé de fleurs sauvages sous des collines brumeuses"
+  ],
+  "bahar_ve_doga_07_yosunlu_dere": [
+    "Ruisseau Mousseux en Forêt",
+    "Clair ruisseau printanier glissant sur des pierres moussues sous bois"
+  ],
+  "bahar_ve_doga_08_cicek_tarlasi_gun_batimi": [
+    "Champ de Fleurs au Soir",
+    "Prairie fleurie colorée illuminée par la douce lumière du couchant"
+  ],
+  "bahar_ve_doga_09_lale_bahcesi_sabah": [
+    "Jardin de Tulipes Matinal",
+    "Jardin éclatant de tulipes roses baigné par le soleil du matin"
+  ],
+  "wine_lounge_01": [
+    "Vin & Lumières sous la Pluie",
+    "Verres à la bougie devant les lumières de la ville par temps pluvieux"
+  ],
+  "sarap_ve_lounge_01_toskana_mahzeni": [
+    "Cave en Pierre de Toscane",
+    "Tonneaux de chêne vieillis sous une lueur ambrée en cave historique"
+  ],
+  "sarap_ve_lounge_02_caz_kulubu": [
+    "Club de Jazz Tamisé",
+    "Fauteuils en velours, projecteurs chauds et piano à queue intime"
+  ],
+  "sarap_ve_lounge_03_speakeasy_kose": [
+    "Coin Speakeasy Ambré",
+    "Ampoules Edison, cuir capitonné et carafe sur table en noyer"
+  ],
+  "sarap_ve_lounge_04_bag_evi_aksami": [
+    "Vin du Soir au Vignoble",
+    "Terrasse en pierre aux chandelles face aux vignes toscanes au soir"
+  ],
+  "sarap_ve_lounge_05_penthouse_yagmur": [
+    "Penthouse Lounge sous Pluie",
+    "Lumières nocturnes derrière vitre mouillée et verres de vin chauds"
+  ],
+  "sarap_ve_lounge_06_plak_kosesi": [
+    "Coin Vinyle & Vin Vintage",
+    "Ampli à lampes chaleureux, disque tournant et lumière douce ambrée"
+  ],
+  "sarap_ve_lounge_07_yagmurlu_kafe": [
+    "Café Nocturne sous la Pluie",
+    "Café chaleureux aux lustres en laiton face aux lampadaires humides"
+  ],
+  "sarap_ve_lounge_08_mese_fici_mahzeni": [
+    "Cave Tamisée aux Fûts",
+    "Rangées de fûts de chêne traditionnels reposant dans la pénombre"
+  ],
+  "sarap_ve_lounge_09_mum_isigi_sarap_sofrasi": [
+    "Table aux Chandelles & Vin",
+    "Verres élégants, carafe et flammes vacillantes dans le calme du soir"
+  ],
+  "romantic_01": [
+    "Lanternes Célestes & Lac",
+    "Des centaines de lanternes dorées s'élevant dans le ciel crépusculaire"
+  ],
+  "romantic_02": [
+    "Ponton Romantique Pleine Lune",
+    "Lac alpin reflétant des nuages rose-violet près d'un ponton éclairé"
+  ],
+  "romantik_01_mum_isigi_balkon": [
+    "Balcon Nocturne aux Bougies",
+    "Voilages légers et terrasse éclairée face à une baie étoilée"
+  ],
+  "romantik_02_paris_terasi": [
+    "Terrasse sur Toit au Soir",
+    "Guirlandes lumineuses, roses et ciel violet pastel sur les toits"
+  ],
+  "romantik_03_sahilde_gun_batimi": [
+    "Coucher de Soleil sur Plage",
+    "Deux lanternes chaleureuses sur le sable doux reflétant le ciel rose"
+  ],
+  "romantik_04_yildizli_gol_kayigi": [
+    "Barque sous Lac Étoilé",
+    "Barque en bois à lanterne glissant sur l'eau miroir sous la Voie lactée"
+  ],
+  "romantik_05_atesbocegi_ormani": [
+    "Forêt aux Lucioles",
+    "Des centaines de lucioles dorées dansant au crépuscule bleu profond"
+  ],
+  "romantik_06_fenerli_iskele_gecesi": [
+    "Ponton Éclairé de Lanternes",
+    "Ponton en bois éclairé par de chaudes lanternes sur un lac paisible"
+  ],
+  "romantik_07_sehir_manzarali_mum_isigi": [
+    "Bougies Face à la Ville",
+    "Soirée romantique aux chandelles devant les lumières de la ville"
+  ],
+  "romantik_08_pembe_alacakaranlik_fener": [
+    "Ciel Rose & Réverbères",
+    "Deux réverbères chaleureux devant un ciel crépusculaire rose et bleu"
+  ],
+  "dance_party_01": [
+    "Terrasse Gratte-Ciel Néon",
+    "Panorama cyberurbain baigné de lumières néon cyan et magenta"
+  ],
+  "dans_ve_parti_01_synthwave_ufuk": [
+    "Horizon Rétro Synthwave",
+    "Grille néon des années 80 animée de lasers magenta et turquoise"
+  ],
+  "dans_ve_parti_02_disko_kuresi": [
+    "Boule à Facettes Cristal",
+    "Piste nocturne illuminée d'éclats dorés, violets et cyan"
+  ],
+  "dans_ve_parti_03_neon_tokyo_yagmuru": [
+    "Rue Néon sous la Pluie",
+    "Enseignes roses et bleu électrique reflétées sur le bitume mouillé"
+  ],
+  "dans_ve_parti_04_lazer_kulup": [
+    "Boîte de Nuit Laser",
+    "Brume festive traversée de faisceaux laser cyan, violet et magenta"
+  ],
+  "dans_ve_parti_05_neon_tunel": [
+    "Tunnel Néon Infini",
+    "Anneaux lumineux turquoise et roses reflétés à l'infini au sol"
+  ],
+  "dans_ve_parti_06_festival_gecesi": [
+    "Lumières de Festival Nocturne",
+    "Faisceaux dorés, magenta et cyan illuminant un festival sous les étoiles"
+  ],
+  "dans_ve_parti_07_disko_kuresi_isiklari": [
+    "Éclats de Boule Disco",
+    "Sphère brillante projetant des traînées dorées et rouges dans la nuit"
+  ],
+  "dans_ve_parti_08_mavi_lazer_show": [
+    "Spectacle Laser Bleu",
+    "Faisceaux laser bleu électrique intenses jaillissant de la scène"
+  ],
+  "dans_ve_parti_09_neon_lazer_konser": [
+    "Concert Laser Bleu & Vert",
+    "Rayons saphir et émeraude s'élançant vers le ciel en plein concert"
+  ],
+  "fantasy_realms_01": [
+    "Îles Flottantes dans le Ciel",
+    "Temples de marbre blanc et cascades flottant sur une mer de nuages"
+  ],
+  "fantasy_realms_02": [
+    "Observatoire de Nébuleuse",
+    "Citadelle étoilée surplombant de splendides nébuleuses turquoise et or"
+  ],
+  "fantasy_realms_03": [
+    "Temple Englouti d'Atlantis",
+    "Sanctuaire sous-marin illuminé de coraux et raies manta planantes"
+  ],
+  "fantastik_alemler_01_yuzen_kutuphane": [
+    "Bibliothèque Flottante",
+    "Escaliers en marbre, cascades et lanternes dans une grotte ensoleillée"
+  ],
+  "fantastik_alemler_02_lav_ve_yildizlar": [
+    "Terre de Lave & d'Étoiles",
+    "Rivières de lave dorée et cristaux lumineux sous la Voie lactée"
+  ],
+  "fantastik_alemler_03_denizalti_sehri": [
+    "Cité Sous-Marine en Dômes",
+    "Dômes de verre dorés et faune abyssale au fond de l'océan"
+  ],
+  "fantastik_alemler_04_ruya_treni": [
+    "Train des Rêves sur Nuages",
+    "Train enchanté glissant sur des rails de cristal au-dessus des nuages"
+  ],
+  "fantastik_alemler_05_kristal_orman": [
+    "Forêt de Cristaux Lumineux",
+    "Cristaux géants turquoise et pourpres entourés de lucioles magiques"
+  ],
+  "fantastik_alemler_06_aurora_katedrali": [
+    "Cathédrale de Glace Boréale",
+    "Cathédrale glaciale dressée sur un fjord gelé sous les aurores"
+  ],
+  "fantastik_alemler_07_altin_ejderha_vadisi": [
+    "Vallée du Dragon d'Or",
+    "Statues de dragons géantes et cascades plongeant dans la brume dorée"
+  ],
+  "fantastik_alemler_08_zaman_saati_kulesi": [
+    "Tour Astrale de l'Horloge",
+    "Engrenages dorés tournant dans la poussière d'étoiles et vitraux"
+  ],
+  "fantastik_alemler_09_dev_mantar_koyu": [
+    "Village des Champignons Géants",
+    "Hameau féerique niché sous des champignons luminescents et lucioles"
+  ],
+  "sevimli_hayvanlar_01_somine_kedi": [
+    "Chat Endormi près du Feu",
+    "Doux chat roux endormi sur une couverture à la lueur du foyer"
+  ],
+  "sevimli_hayvanlar_02_golden_yavrusu": [
+    "Chiot Golden dans les Fleurs",
+    "Adorable chiot doré se reposant au crépuscule dans un pré fleuri"
+  ],
+  "sevimli_hayvanlar_03_tavsan_bahcesi": [
+    "Lapin au Jardin de Pâquerettes",
+    "Petit lapin duveteux assis paisiblement parmi les pâquerettes au soleil"
+  ],
+  "sevimli_hayvanlar_04_kizil_panda": [
+    "Panda Roux dans le Bambou",
+    "Charmant panda roux détendu paisiblement parmi le bambou vert"
+  ],
+  "sevimli_hayvanlar_05_kedi_yavrulari": [
+    "Chatons Endormis en Panier",
+    "Deux chatons blottis l'un contre l'autre dans un panier en osier"
+  ],
+  "sevimli_hayvanlar_06_corgi_sonbahar": [
+    "Corgi Joyeux en Automne",
+    "Chiot Corgi souriant assis parmi les feuilles dorées d'automne"
+  ],
+  "sevimli_hayvanlar_07_su_samuru": [
+    "Loutre Douce sur le Lac",
+    "Tendresse d'une loutre flottant pattes jointes sur un lac forestier"
+  ],
+  "sevimli_hayvanlar_08_bebek_geyik": [
+    "Faon Tacheté dans le Pré",
+    "Jeune faon tacheté debout parmi les fleurs sauvages dans la brume"
+  ],
+  "sevimli_hayvanlar_09_uyuyan_yavru_kopekler": [
+    "Chiots Endormis sur l'Herbe",
+    "Trois adorables chiots dormant blottis ensemble sur l'herbe verte"
+  ],
+  "sevimli_hayvanlar_10_cayirda_minik_tavsan": [
+    "Petit Lapin dans l'Herbe",
+    "Doux lapin brun assis tranquillement dans l'herbe fraîche printanière"
+  ],
+  "yirtici_hayvanlar_01_savana_aslani": [
+    "Lion Roi de la Savane",
+    "Lion majestueux contemplant la savane africaine dorée au crépuscule"
+  ],
+  "yirtici_hayvanlar_02_bengal_kaplani": [
+    "Tigre du Bengale au Ruisseau",
+    "Tigre imposant marchant au bord d'une rivière en forêt émeraude"
+  ],
+  "yirtici_hayvanlar_03_kar_leopari": [
+    "Léopard des Neiges Himalayen",
+    "Rare léopard guettant sur une crête enneigée au crépuscule bleu"
+  ],
+  "yirtici_hayvanlar_04_gece_kurdu": [
+    "Loup Arctique au Clair de Lune",
+    "Noble loup blanc sur falaise enneigée dominant une vallée étoilée"
+  ],
+  "yirtici_hayvanlar_05_kara_panter": [
+    "Panthère Noire sous la Pluie",
+    "Panthère agile aux yeux émeraude perchée sous la pluie nocturne"
+  ],
+  "yirtici_hayvanlar_06_kutup_ayisi": [
+    "Ours Polaire sous Aurores",
+    "Puissant ours blanc marchant sur la banquise sous les aurores vertes"
+  ],
+  "yirtici_hayvanlar_07_cita_savana": [
+    "Guépard en Savane au Soir",
+    "Guépard élégant scrutant l'horizon depuis une colline dorée"
+  ],
+  "yirtici_hayvanlar_08_boz_ayi": [
+    "Grizzli au Bord de Rivière",
+    "Puissant grizzli d'Alaska dans une rivière brumeuse sous lumière d'automne"
+  ],
+  "yirtici_hayvanlar_09_savana_aslanlari": [
+    "Lions de la Savane",
+    "Majestueux lions se reposant dans la verdure de leur territoire naturel"
+  ],
+  "yirtici_hayvanlar_10_karli_kurt": [
+    "Loup Sauvage dans la Neige",
+    "Noble loup au regard perçant marchant sur la neige fraîche d'hiver"
+  ],
+  "yirtici_kuslar_01_altin_kartal": [
+    "Aigle Royal au Sommet",
+    "Superbe aigle royal perché sur des falaises au-dessus des nuages"
+  ],
+  "yirtici_kuslar_02_kar_baykusu": [
+    "Harfang des Neiges",
+    "Harfang blanc aux yeux d'or observant calmement sous les flocons"
+  ],
+  "yirtici_kuslar_03_gok_dogani": [
+    "Faucon Pèlerin en Canyon",
+    "Rapide faucon planant ailes déployées dans un canyon doré"
+  ],
+  "yirtici_kuslar_04_orman_puhusu": [
+    "Grand-Duc au Crépuscule",
+    "Hibou grand-duc perché sur un chêne brumeux aux yeux ambre brillants"
+  ],
+  "yirtici_kuslar_05_kel_kartal": [
+    "Pygargue au-dessus du Lac",
+    "Majestueux pygargue à tête blanche planant sur un lac brumeux"
+  ],
+  "yirtici_kuslar_06_pece_baykusu": [
+    "Effraie sous la Lune",
+    "Chouette effraie planant sans bruit dans la nuit sur ailes blanches"
+  ],
+  "yirtici_kuslar_07_kizil_sahin": [
+    "Buse au Sommet d'Automne",
+    "Buse au regard vif posée sur un vieux cèdre face aux couleurs d'automne"
+  ],
+  "yirtici_kuslar_08_balik_kartali": [
+    "Balbuzard au-dessus du Fjord",
+    "Balbuzard pêcheur planant avec grâce au-dessus du fjord turquoise"
+  ],
+  "yirtici_kuslar_09_daglarda_suzen_kartal": [
+    "Aigle sur Montagnes Bleues",
+    "Grand aigle planant sans effort au-dessus de lointains monts bleus"
+  ],
+  "yirtici_kuslar_10_turuncu_gozlu_baykus": [
+    "Hibou aux Yeux Ambre",
+    "Noble hibou nocturne aux yeux orange perçants et plumage détaillé"
+  ],
+  "sevimli_kuslar_01_sinek_kusu": [
+    "Colibri Émeraude",
+    "Minuscule colibri en vol stationnaire près de fleurs roses le matin"
+  ],
+  "sevimli_kuslar_02_yalicapkini": [
+    "Martin-Pêcheur au Bassin",
+    "Élégant martin-pêcheur turquoise posé près d'un paisible étang"
+  ],
+  "sevimli_kuslar_03_cennet_papaganlari": [
+    "Inséparables Colorés",
+    "Deux inséparables aux vives couleurs blottis sur une branche fleurie"
+  ],
+  "sevimli_kuslar_04_kizilgerdan_bahar": [
+    "Rouge-Gorge sur Cerisier",
+    "Adorables rouge-gorge perché sur une branche de cerisier à l'aube"
+  ],
+  "sevimli_kuslar_05_mavi_alkus": [
+    "Mésange Bleue au Printemps",
+    "Petite mésange bleu et jaune entourée de jeunes bourgeons printaniers"
+  ],
+  "sevimli_kuslar_06_tukan_ormani": [
+    "Toucan en Forêt Tropicale",
+    "Joyeux toucan au bec éclatant entouré de feuillages vert émeraude"
+  ],
+  "sevimli_kuslar_07_kardinal_kar": [
+    "Cardinal Rouge sous Neige",
+    "Vif cardinal rouge écarlate posé sur une branche de pin enneigée"
+  ],
+  "sevimli_kuslar_08_uzun_kuyruk_bastankara": [
+    "Mésange à Longue Queue",
+    "Petit oiseau blanc comme une boule de coton sur un bouton rose"
+  ],
+  "sevimli_kuslar_09_tropik_papagan_ucusu": [
+    "Perroquet Tropical en Vol",
+    "Perroquet déployant ses ailes turquoise au milieu des feuilles vertes"
+  ],
+  "sevimli_kuslar_10_renkli_bahar_kusu": [
+    "Colibri sur Rameau Pastel",
+    "Colibri étincelant posé devant un doux bokeh rose et vert pastel"
+  ],
+  "manzara_01_pukaki_golu_zirve": [
+    "Lac Pukaki & Sommets Alpins",
+    "Sommets enneigés reflétés dans les eaux turquoise limpides du lac"
+  ],
+  "manzara_02_glacier_vadisi_gun_batimi": [
+    "Vallée Glaciaire au Couchant",
+    "Lac glaciaire profond et vallée illuminés sous des nuages pourpres"
+  ],
+  "manzara_03_atesli_bulutlar_golu": [
+    "Nuages Ardent & Lac de Pins",
+    "Lac paisible reflétant les nuages orange du crépuscule et les sapins"
+  ],
+  "manzara_04_yesil_kanyon_selalesi": [
+    "Cascades du Canyon Émeraude",
+    "Majestueuses cascades dévalant des falaises verdoyantes sauvages"
+  ],
+  "manzara_05_sonbahar_granit_zirveler": [
+    "Sommets de Granit en Automne",
+    "Arbres dorés et torrent limpide devant de hautes murailles de granit"
+  ],
+  "manzara_06_buyuk_kanyon_safagi": [
+    "Aube sur le Grand Canyon",
+    "Douce lumière dorée matinale illuminant la vaste vallée du canyon"
+  ],
+  "manzara_07_ayna_golu_gun_batimi": [
+    "Lac Miroir au Soir Pastel",
+    "Immense lac calme reflétant un ciel pastel rose, orange et bleu"
+  ],
+  "manzara_08_altin_kumullar_nehir": [
+    "Dunes Dorées & Rivière",
+    "Dunes de sable dorées luisant au soir près d'une rivière sinueuse"
+  ],
+  "manzara_09_sisli_fiyort_daglari": [
+    "Fjords & Montagnes Brumeuses",
+    "Voiles de brume blanche flottant sur l'eau calme et les monts verts"
+  ],
+  "manzara_10_selale_ve_dag_golu": [
+    "Cascade & Lac de Montagne",
+    "Versant verdoyant déversant une cascade vers un lac parsemé d'îlots"
+  ],
+  "uzay_01_mavi_mor_galaksi": [
+    "Galaxie Bleue & Violette",
+    "Radieuse galaxie spirale bleu saphir et violette dans l'espace infini"
+  ],
+  "uzay_02_samanyolu_kusagi": [
+    "Arche de la Voie Lactée",
+    "Dense ruban étoilé de la Voie lactée traversant la nuit profonde"
+  ],
+  "uzay_03_derin_bulutsu": [
+    "Nébuleuse du Ciel Profond",
+    "Nuages cosmiques majestueux de gaz lumineux et poussières d'étoiles"
+  ],
+  "uzay_04_rocky_daglari_samanyolu": [
+    "Voie Lactée sur les Cimes",
+    "Cœur lumineux de la Voie lactée s'élevant au-dessus des crêtes sombres"
+  ],
+  "uzay_05_kizil_yildiz_bulutu": [
+    "Nuage d'Étoiles Pourpre",
+    "Amas stellaire lointain rayonnant d'une lueur carmin dans l'espace"
+  ],
+  "uzay_06_parlak_yildiz_denizi": [
+    "Mer Infinie d'Étoiles",
+    "Panorama vertigineux peuplé de millions d'étoiles scintillantes"
+  ],
+  "uzay_07_daglar_ustunde_samanyolu": [
+    "Nuit Alpine & Voie Lactée",
+    "Ciel pur constellé brillant calmement au-dessus des sommets silencieux"
+  ],
+  "uzay_08_kozmik_toz_galaksi": [
+    "Spirale Stellaire Cosmique",
+    "Poussière d'étoiles et nébuleuse profonde aux tons pourpres et dorés"
+  ],
+  "uzay_09_gece_gogu_yildizlar": [
+    "Nuit Étoilée Cristalline",
+    "Des milliers d'étoiles nettes et la Voie lactée par nuit pure"
+  ],
+  "uzay_10_renkli_kozmik_gok": [
+    "Ciel Cosmique Multicolore",
+    "Profondeurs de l'univers parées de lumières turquoise, pourpres et or"
+  ],
+  "yanardag_01_izlanda_lav_akintisi": [
+    "Coulée de Lave en Islande",
+    "Rivière de lave en fusion serpentant à travers la roche basaltique"
+  ],
+  "yanardag_02_gece_volkan_patlamasi": [
+    "Éruption Nocturne de Volcan",
+    "Coulées rouge vif dévalant un versant volcanique dans la nuit noire"
+  ],
+  "yanardag_03_okyanusa_akan_lav": [
+    "Lave Plongeant dans l'Océan",
+    "Panaches spectaculaires de vapeur où la lave brûlante touche la mer"
+  ],
+  "yanardag_04_kizgin_krater_patlamasi": [
+    "Éruption Ardente du Cratère",
+    "Jets éclatants de feu et lave jaillissant d'un cratère actif"
+  ],
+  "yanardag_05_gunduz_volkan_dumani": [
+    "Panache de Cendres Volcaniques",
+    "Immense colonne de cendres et fumée s'élevant d'un cône volcanique"
+  ],
+  "yanardag_06_gece_lav_fiskiyesi": [
+    "Fontaine de Lave Nocturne",
+    "Geyser incandescent de lave s'élevant vers la voûte céleste étoilée"
+  ],
+  "yanardag_07_gun_batimi_volkan": [
+    "Volcan au Soleil Couchant",
+    "Silhouette du volcan et lave rougeoyante sous les nuages du soir"
+  ],
+  "yanardag_08_dag_lav_nehri": [
+    "Rivière de Magma sur Basalte",
+    "Torrents lumineux de magma dévalant les pentes de roche noire"
+  ],
+  "yanardag_09_kor_lav_zemini": [
+    "Croûte de Lave Incandescente",
+    "Roche volcanique sombre fissurée de braises de magma rougeoyantes"
+  ],
+  "yanardag_10_volkanik_krater_zirvesi": [
+    "Flammes au Sommet du Cratère",
+    "Brasier intense de lave illuminant le ciel au bord du cratère"
+  ],
+  "romantik_09_kapadokya_balonlari": [
+    "Montgolfières de Cappadoce",
+    "Montgolfières dérivant dans la lumière dorée de l'aube sur la vallée"
+  ],
+  "romantik_10_nevsehir_vadi_balonlari": [
+    "Vallée de Nevşehir en Ballon",
+    "Montgolfières au-dessus des falaises dorées de Cappadoce au matin"
+  ],
+  "sarap_ve_lounge_10_kapadokya_balon_terasi": [
+    "Terrasse des Montgolfières",
+    "Matin doré et brumeux face aux montgolfières en Cappadoce"
+  ],
+  "sarap_ve_lounge_11_peribacalari_aksami": [
+    "Cheminées de Fées en Pierre",
+    "Demeures troglodytiques de Cappadoce baignées de lumière chaude"
+  ],
+  "sarap_ve_lounge_12_sirince_bag_sarabi": [
+    "Vignobles de Şirince au Soleil",
+    "Rangées de vignes dorées baignées par la lumière du soir"
+  ],
+  "gun_batimi_01": [
+    "Horizon Pourpre des Monts",
+    "Ciel orangé et pourpre étiré au-dessus d'une crête apaisante"
+  ],
+  "gun_batimi_02": [
+    "Crépuscule Rose et Or",
+    "Nuages corail et or flottant dans le bleu frais du soir"
+  ],
+  "gun_batimi_03": [
+    "Nuages Enflammés des Cimes",
+    "Ciel dramatique violet, ambre et or au-dessus des sommets lointains"
+  ],
+  "gun_batimi_04": [
+    "Crique Rocheuse au Crépuscule",
+    "Bassins naturels sur les rochers reflétant un ciel pourpre"
+  ],
+  "gun_batimi_05": [
+    "Moisson Dorée au Couchant",
+    "Champs paisibles et bottes de foin baignés de lumière dorée"
+  ],
+  "gun_batimi_06": [
+    "Lac Miroir à l'Heure Dorée",
+    "Eau calme tel un miroir reflétant les nuages ambrés du soir"
+  ],
+  "gun_batimi_07": [
+    "Silhouettes sur Ciel d'Ambre",
+    "Crêtes sombres découpées sur un horizon ambré lumineux"
+  ],
+  "gun_batimi_08": [
+    "Crépuscule Bleu sur les Pins",
+    "Doux crépuscule bleu profond s'étendant sur les collines boisées"
+  ],
+  "gun_batimi_09": [
+    "Soleil Couchant sur l'Océan",
+    "Le soleil disparaissant sous l'horizon d'un océan doré"
+  ],
+  "gun_batimi_10": [
+    "Vagues Pastel au Crépuscule",
+    "Douces vagues caressant le sable sous des nuages rosés"
+  ],
+  "bulutlar_01": [
+    "Nuages Dorés du Matin",
+    "Cumulus sculptés illuminés d'une douce lueur ambrée"
+  ],
+  "bulutlar_02": [
+    "Lumière d'Or dans la Tempête",
+    "Rayons dorés caressant de profonds nuages indigo et violet"
+  ],
+  "bulutlar_03": [
+    "Nuages Blancs et Argentés",
+    "Ciel paisible empli de nuages blancs soyeux et reflets d'argent"
+  ],
+  "bulutlar_04": [
+    "Nuages sur le Rivage Calme",
+    "Vastes nuages dérivant au-dessus d'une barque et d'une plage paisible"
+  ],
+  "bulutlar_05": [
+    "Ciel d'Orage Monochrome",
+    "Nuages sculpturaux en noir et blanc roulant dans le ciel"
+  ],
+  "bulutlar_06": [
+    "Cumulus Majestueux & Azur",
+    "Tours de nuages blancs éclairés par le soleil sur fond d'azur"
+  ],
+  "bulutlar_07": [
+    "Cumulus Géant Ensoleillé",
+    "Lumière chaude illuminant la crête d'un immense nuage"
+  ],
+  "bulutlar_08": [
+    "Voile de Nuages de Pluie",
+    "Épais nuages d'ardoise roulant calmement dans le ciel"
+  ],
+  "bulutlar_09": [
+    "Vol dans les Nuages Dorés",
+    "Silhouettes glissant paisiblement parmi les nuages ambrés"
+  ],
+  "bulutlar_10": [
+    "Mer de Nuages Mauve et Argent",
+    "Douces nappes nuageuses teintées de violet et de rose"
+  ],
+  "daglar_01": [
+    "Forêt d'Automne et Cimes Enneigées",
+    "Sommets enneigés dominant une forêt dorée et un lac alpin"
+  ],
+  "daglar_02": [
+    "Falaises de Granit & Cascade",
+    "Vertigineuses falaises de granit et cascade sur une vallée verdoyante"
+  ],
+  "daglar_03": [
+    "Chaîne Alpine Enneigée",
+    "Crêtes rocheuses escarpées saupoudrées de neige hivernale"
+  ],
+  "daglar_04": [
+    "Lac Alpin et Fleurs Sauvages",
+    "Petit lac de montagne cristallin bordé de fleurs et sommets"
+  ],
+  "daglar_05": [
+    "Lac Glaciaire Turquoise",
+    "Lac turquoise vif niché au pied de falaises calcaires abruptes"
+  ],
+  "daglar_06": [
+    "Ciel Pur et Sommets Lointains",
+    "Sommets enneigés et crêtes dorées au-dessus d'un lac calme"
+  ],
+  "daglar_07": [
+    "Lac des Crêtes Émeraude",
+    "Versants verdoyants entourant un lac calme reflétant le ciel"
+  ],
+  "daglar_08": [
+    "Pics Déchiquetés & Vallée Verte",
+    "Aiguilles rocheuses spectaculaires dominant un vallon verdoyant"
+  ],
+  "daglar_09": [
+    "Cirque Alpin sous les Nuages",
+    "Parois rocheuses poudrées de neige sous un ciel nuageux apaisant"
+  ],
+  "daglar_10": [
+    "Sommet Surplombant les Lacs",
+    "Crête panoramique dominant des lacs de montagne scintillants"
+  ],
+  "gunes_sistemi_01_gunes": [
+    "Le Soleil et Couronne Solaire",
+    "Le Soleil flamboyant et ses éruptions coronales observés par SDO"
+  ],
+  "gunes_sistemi_02_merkur": [
+    "Mercure — Planète Intérieure",
+    "Globe complet de Mercure aux couleurs rehaussées par la sonde MESSENGER"
+  ],
+  "gunes_sistemi_03_venus": [
+    "Vénus — Globe Doré",
+    "Vue globale ambrée de Vénus cartographiée par le radar Magellan"
+  ],
+  "gunes_sistemi_04_dunya": [
+    "La Terre — La Bille Bleue",
+    "Notre planète bleue en haute définition dans l'immensité spatiale"
+  ],
+  "gunes_sistemi_05_ay": [
+    "La Lune — Pleine Lune",
+    "Pleine Lune d'une netteté cristalline révélant cratères et mers"
+  ],
+  "gunes_sistemi_06_mars": [
+    "Mars — La Planète Rouge",
+    "Vue globale ultra nette de Mars et de l'immense Valles Marineris"
+  ],
+  "gunes_sistemi_07_jupiter": [
+    "Jupiter & Grande Tache Rouge",
+    "Bandes nuageuses colorées et Grande Tache Rouge saisies par Hubble"
+  ],
+  "gunes_sistemi_08_saturn": [
+    "Saturne et ses Anneaux d'Or",
+    "Portrait majestueux en couleurs naturelles de Saturne par Cassini"
+  ],
+  "gunes_sistemi_09_uranus": [
+    "Uranus — Géante de Glace",
+    "La sereine géante glacée bleu-cyan observée par Voyager 2"
+  ],
+  "gunes_sistemi_10_neptun": [
+    "Neptune — Géante Bleu Profond",
+    "Neptune d'un bleu cobalt intense et ses nuages blancs par Voyager 2"
+  ]
 }

@@ -36,6 +36,7 @@
     <string name="home_drawer_donate_subtitle">助力创作更多 4K 风景与音效</string>
     <string name="donate_modal_title">支持 OmniAtmos</string>
     <string name="donate_modal_subtitle">您的自愿支持将用于制作更多 4K 场景、流畅视频循环与舒缓音乐</string>
+    <string name="donate_free_app_message">我们的应用完全免费；您的捐赠与支持对 OmniAtmos 的持续开发非常重要。提前感谢您的支持！</string>
     <string name="donate_popular_badge">热门</string>
     <string name="donate_tier_small_title">一杯暖咖啡</string>
     <string name="donate_tier_small_desc">一份温暖心意，让工作室持续创造美好氛围</string>
@@ -167,8 +168,16 @@
     <string name="cat_landscapes_subtitle">真实 2K 雪山、湖泊、瀑布与壮丽风光</string>
     <string name="cat_space_title">太空与宇宙</string>
     <string name="cat_space_subtitle">星系、星云、银河与深邃宇宙</string>
+    <string name="cat_solar_system_title">太阳系</string>
+    <string name="cat_solar_system_subtitle">太阳、地球、月球、火星、土星与壮丽行星奇观</string>
     <string name="cat_volcano_title">火山与熔岩</string>
     <string name="cat_volcano_subtitle">炽热岩浆河流、火山口与烈焰之力</string>
+    <string name="cat_sunset_title">日落余晖</string>
+    <string name="cat_sunset_subtitle">金色地平线、晚霞天空与宁静黄昏</string>
+    <string name="cat_clouds_title">云海蓝天</string>
+    <string name="cat_clouds_subtitle">悠然流云、阳光天际与高空静谧</string>
+    <string name="cat_mountains_title">壮丽山峦</string>
+    <string name="cat_mountains_subtitle">雄伟雪峰、高山峡谷与震撼山景</string>
 
     <!-- Ambience Sound Labels -->
     <string name="amb_fire_crackle">壁炉噼啪声</string>

@@ -134,15 +134,18 @@ class DonationBillingManager(
             .setProductList(productList)
             .build()
 
-        billingClient.queryProductDetailsAsync(params) { billingResult, productDetailsList ->
+        billingClient.queryProductDetailsAsync(params) { billingResult, queryProductDetailsResult ->
             if (isDestroyed) return@queryProductDetailsAsync
+            val productDetailsList = queryProductDetailsResult.productDetailsList
             if (billingResult.responseCode == BillingClient.BillingResponseCode.OK &&
                 productDetailsList.isNotEmpty()
             ) {
                 val priceMap = LinkedHashMap<String, String>()
                 productDetailsList.forEach { details ->
                     productDetailsById[details.productId] = details
-                    val formatted = details.oneTimePurchaseOfferDetails?.formattedPrice
+                    val primaryOffer = details.oneTimePurchaseOfferDetails
+                        ?: details.oneTimePurchaseOfferDetailsList?.firstOrNull()
+                    val formatted = primaryOffer?.formattedPrice
                     if (!formatted.isNullOrBlank()) {
                         priceMap[details.productId] = formatted
                     }
@@ -195,9 +198,14 @@ class DonationBillingManager(
 
         _uiState.update { it.copy(status = DonationStatus.PURCHASING) }
 
-        val productParams = BillingFlowParams.ProductDetailsParams.newBuilder()
+        val offerToken = (details.oneTimePurchaseOfferDetails
+            ?: details.oneTimePurchaseOfferDetailsList?.firstOrNull())?.offerToken
+        val productParamsBuilder = BillingFlowParams.ProductDetailsParams.newBuilder()
             .setProductDetails(details)
-            .build()
+        if (!offerToken.isNullOrBlank()) {
+            productParamsBuilder.setOfferToken(offerToken)
+        }
+        val productParams = productParamsBuilder.build()
         val flowParams = BillingFlowParams.newBuilder()
             .setProductDetailsParamsList(listOf(productParams))
             .build()

@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 4,
   "mediaBaseUrl": "https://pub-f8b15cfc24a440bd84259fa4d3efb6e2.r2.dev",
   "categories": [],
   "extraScenes": [
@@ -5820,6 +5820,1486 @@
         "en": [
           "Night Sky Magma Eruption",
           "Incandescent lava jetting into the midnight air above an active crater"
+        ]
+      }
+    },
+    {
+      "categoryId": "sunset",
+      "id": "sunset_remote_11",
+      "title": "Kızıl Çam Ormanı Gün Batımı",
+      "subtitle": "Çam ağaçlarının üzerinde alev kırmızısı parlayan akşam bulutları",
+      "visualType": "IMAGE",
+      "visualUri": "images/sunset_remote_11.webp",
+      "thumbnailUri": "thumbs/sunset_remote_11.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+      "ambienceLabel": "Kumsal Dalgaları",
+      "defaultAmbienceVolume": 0.45,
+      "musicTracks": [
+        {
+          "id": "romantic_soft",
+          "title": "Romantik Melodi",
+          "assetUri": "asset:///media/audio/music_romantic.m4a"
+        },
+        {
+          "id": "warm_piano",
+          "title": "Sıcak Piyano",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.65,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#FF7B54",
+      "translations": {
+        "tr": [
+          "Kızıl Çam Ormanı Gün Batımı",
+          "Çam ağaçlarının üzerinde alev kırmızısı parlayan akşam bulutları"
+        ],
+        "en": [
+          "Sunset Glow Above Pine Forest",
+          "Glowing crimson evening clouds above dark pine silhouettes"
+        ]
+      }
+    },
+    {
+      "categoryId": "sunset",
+      "id": "sunset_remote_12",
+      "title": "Pembe Kır & Gün Batımı",
+      "subtitle": "Yeşil vadinin üzerinde uzanan yumuşak pembe ve turuncu alacakaranlık",
+      "visualType": "IMAGE",
+      "visualUri": "images/sunset_remote_12.webp",
+      "thumbnailUri": "thumbs/sunset_remote_12.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+      "ambienceLabel": "Kumsal Dalgaları",
+      "defaultAmbienceVolume": 0.45,
+      "musicTracks": [
+        {
+          "id": "romantic_soft",
+          "title": "Romantik Melodi",
+          "assetUri": "asset:///media/audio/music_romantic.m4a"
+        },
+        {
+          "id": "warm_piano",
+          "title": "Sıcak Piyano",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.65,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#FF7B54",
+      "translations": {
+        "tr": [
+          "Pembe Kır & Gün Batımı",
+          "Yeşil vadinin üzerinde uzanan yumuşak pembe ve turuncu alacakaranlık"
+        ],
+        "en": [
+          "Pastel Rose Countryside Dusk",
+          "Soft rose and amber sunset sky spreading over peaceful green hills"
+        ]
+      }
+    },
+    {
+      "categoryId": "sunset",
+      "id": "sunset_remote_13",
+      "title": "Alevli Bulut Kubbesi",
+      "subtitle": "Gökyüzünü tamamen saran yoğun bakır ve turuncu gün batımı bulutları",
+      "visualType": "IMAGE",
+      "visualUri": "images/sunset_remote_13.webp",
+      "thumbnailUri": "thumbs/sunset_remote_13.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+      "ambienceLabel": "Kumsal Dalgaları",
+      "defaultAmbienceVolume": 0.45,
+      "musicTracks": [
+        {
+          "id": "romantic_soft",
+          "title": "Romantik Melodi",
+          "assetUri": "asset:///media/audio/music_romantic.m4a"
+        },
+        {
+          "id": "warm_piano",
+          "title": "Sıcak Piyano",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.65,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#FF7B54",
+      "translations": {
+        "tr": [
+          "Alevli Bulut Kubbesi",
+          "Gökyüzünü tamamen saran yoğun bakır ve turuncu gün batımı bulutları"
+        ],
+        "en": [
+          "Fire-Lit Sunset Sky",
+          "Intense copper and orange clouds lighting up the dusk horizon"
+        ]
+      }
+    },
+    {
+      "categoryId": "sunset",
+      "id": "sunset_remote_14",
+      "title": "Altın Göl Yansıması",
+      "subtitle": "Sakin göl sularında güneşin ve bulutların kusursuz akşam yansıması",
+      "visualType": "IMAGE",
+      "visualUri": "images/sunset_remote_14.webp",
+      "thumbnailUri": "thumbs/sunset_remote_14.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+      "ambienceLabel": "Kumsal Dalgaları",
+      "defaultAmbienceVolume": 0.45,
+      "musicTracks": [
+        {
+          "id": "romantic_soft",
+          "title": "Romantik Melodi",
+          "assetUri": "asset:///media/audio/music_romantic.m4a"
+        },
+        {
+          "id": "warm_piano",
+          "title": "Sıcak Piyano",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.65,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#FF7B54",
+      "translations": {
+        "tr": [
+          "Altın Göl Yansıması",
+          "Sakin göl sularında güneşin ve bulutların kusursuz akşam yansıması"
+        ],
+        "en": [
+          "Golden Horizon Lake Reflection",
+          "Sun and luminous clouds reflecting seamlessly on mirror-calm lake water"
+        ]
+      }
+    },
+    {
+      "categoryId": "sunset",
+      "id": "sunset_remote_15",
+      "title": "Dingin Deniz & Ufuk",
+      "subtitle": "Uzak adaların ardından yükselen sıcak pastel akşam ışığı",
+      "visualType": "IMAGE",
+      "visualUri": "images/sunset_remote_15.webp",
+      "thumbnailUri": "thumbs/sunset_remote_15.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+      "ambienceLabel": "Kumsal Dalgaları",
+      "defaultAmbienceVolume": 0.45,
+      "musicTracks": [
+        {
+          "id": "romantic_soft",
+          "title": "Romantik Melodi",
+          "assetUri": "asset:///media/audio/music_romantic.m4a"
+        },
+        {
+          "id": "warm_piano",
+          "title": "Sıcak Piyano",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.65,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#FF7B54",
+      "translations": {
+        "tr": [
+          "Dingin Deniz & Ufuk",
+          "Uzak adaların ardından yükselen sıcak pastel akşam ışığı"
+        ],
+        "en": [
+          "Tranquil Sea & Pastel Horizon",
+          "Calm twilight sea beneath soft golden-teal horizon gradients"
+        ]
+      }
+    },
+    {
+      "categoryId": "sunset",
+      "id": "sunset_remote_16",
+      "title": "Şeftali Rengi Deniz Kıyısı",
+      "subtitle": "Ada silüetleriyle yumuşacık şeftali tonlu sakin akşam denizi",
+      "visualType": "IMAGE",
+      "visualUri": "images/sunset_remote_16.webp",
+      "thumbnailUri": "thumbs/sunset_remote_16.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+      "ambienceLabel": "Kumsal Dalgaları",
+      "defaultAmbienceVolume": 0.45,
+      "musicTracks": [
+        {
+          "id": "romantic_soft",
+          "title": "Romantik Melodi",
+          "assetUri": "asset:///media/audio/music_romantic.m4a"
+        },
+        {
+          "id": "warm_piano",
+          "title": "Sıcak Piyano",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.65,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#FF7B54",
+      "translations": {
+        "tr": [
+          "Şeftali Rengi Deniz Kıyısı",
+          "Ada silüetleriyle yumuşacık şeftali tonlu sakin akşam denizi"
+        ],
+        "en": [
+          "Peach Sky Over Quiet Ocean",
+          "Gentle ocean swells mirroring soft peach twilight tones"
+        ]
+      }
+    },
+    {
+      "categoryId": "sunset",
+      "id": "sunset_remote_17",
+      "title": "Palmiye & Altın Güneş",
+      "subtitle": "Tropik kumsalda altın diskiyle ufka yaklaşan parlak gün batımı güneşi",
+      "visualType": "IMAGE",
+      "visualUri": "images/sunset_remote_17.webp",
+      "thumbnailUri": "thumbs/sunset_remote_17.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+      "ambienceLabel": "Kumsal Dalgaları",
+      "defaultAmbienceVolume": 0.45,
+      "musicTracks": [
+        {
+          "id": "romantic_soft",
+          "title": "Romantik Melodi",
+          "assetUri": "asset:///media/audio/music_romantic.m4a"
+        },
+        {
+          "id": "warm_piano",
+          "title": "Sıcak Piyano",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.65,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#FF7B54",
+      "translations": {
+        "tr": [
+          "Palmiye & Altın Güneş",
+          "Tropik kumsalda altın diskiyle ufka yaklaşan parlak gün batımı güneşi"
+        ],
+        "en": [
+          "Palm Tree & Glowing Sun",
+          "Bright golden sun hovering over the sea beside swaying palm fronds"
+        ]
+      }
+    },
+    {
+      "categoryId": "sunset",
+      "id": "sunset_remote_18",
+      "title": "Turkuaz & Mercan Akşamı",
+      "subtitle": "Turkuaz gökyüzünde mercan pembesi parlayan akşam bulutları",
+      "visualType": "IMAGE",
+      "visualUri": "images/sunset_remote_18.webp",
+      "thumbnailUri": "thumbs/sunset_remote_18.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+      "ambienceLabel": "Kumsal Dalgaları",
+      "defaultAmbienceVolume": 0.45,
+      "musicTracks": [
+        {
+          "id": "romantic_soft",
+          "title": "Romantik Melodi",
+          "assetUri": "asset:///media/audio/music_romantic.m4a"
+        },
+        {
+          "id": "warm_piano",
+          "title": "Sıcak Piyano",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.65,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#FF7B54",
+      "translations": {
+        "tr": [
+          "Turkuaz & Mercan Akşamı",
+          "Turkuaz gökyüzünde mercan pembesi parlayan akşam bulutları"
+        ],
+        "en": [
+          "Teal & Coral Sunset Sky",
+          "Coral-pink clouds drifting peacefully across a deep teal twilight sky"
+        ]
+      }
+    },
+    {
+      "categoryId": "sunset",
+      "id": "sunset_remote_19",
+      "title": "Mor Okyanus Alacakaranlığı",
+      "subtitle": "Açık denizde mor, eflatun ve altın renklerin buluştuğu gün batımı",
+      "visualType": "IMAGE",
+      "visualUri": "images/sunset_remote_19.webp",
+      "thumbnailUri": "thumbs/sunset_remote_19.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+      "ambienceLabel": "Kumsal Dalgaları",
+      "defaultAmbienceVolume": 0.45,
+      "musicTracks": [
+        {
+          "id": "romantic_soft",
+          "title": "Romantik Melodi",
+          "assetUri": "asset:///media/audio/music_romantic.m4a"
+        },
+        {
+          "id": "warm_piano",
+          "title": "Sıcak Piyano",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.65,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#FF7B54",
+      "translations": {
+        "tr": [
+          "Mor Okyanus Alacakaranlığı",
+          "Açık denizde mor, eflatun ve altın renklerin buluştuğu gün batımı"
+        ],
+        "en": [
+          "Violet & Amber Ocean Sunset",
+          "Deep violet and amber sunset glow radiating over gentle ocean ripples"
+        ]
+      }
+    },
+    {
+      "categoryId": "sunset",
+      "id": "sunset_remote_20",
+      "title": "Kızıl Deniz & Kıvılcım Gök",
+      "subtitle": "Derin kırmızı ve ateş turuncusu bulutlarla parlayan akşam denizi",
+      "visualType": "IMAGE",
+      "visualUri": "images/sunset_remote_20.webp",
+      "thumbnailUri": "thumbs/sunset_remote_20.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+      "ambienceLabel": "Kumsal Dalgaları",
+      "defaultAmbienceVolume": 0.45,
+      "musicTracks": [
+        {
+          "id": "romantic_soft",
+          "title": "Romantik Melodi",
+          "assetUri": "asset:///media/audio/music_romantic.m4a"
+        },
+        {
+          "id": "warm_piano",
+          "title": "Sıcak Piyano",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.65,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#FF7B54",
+      "translations": {
+        "tr": [
+          "Kızıl Deniz & Kıvılcım Gök",
+          "Derin kırmızı ve ateş turuncusu bulutlarla parlayan akşam denizi"
+        ],
+        "en": [
+          "Fiery Scarlet Sea Horizon",
+          "Scarlet and gold horizon reflections shimmering softly over dark sea water"
+        ]
+      }
+    },
+    {
+      "categoryId": "clouds",
+      "id": "clouds_remote_11",
+      "title": "Pembe Beyaz Pamuk Bulutlar",
+      "subtitle": "Sıcak gün ışığıyla kenarları pembeleşmiş kabarık pamuk bulutları",
+      "visualType": "IMAGE",
+      "visualUri": "images/clouds_remote_11.webp",
+      "thumbnailUri": "thumbs/clouds_remote_11.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+      "ambienceLabel": "Gökyüzü Esintisi",
+      "defaultAmbienceVolume": 0.45,
+      "musicTracks": [
+        {
+          "id": "warm_piano",
+          "title": "Sıcak Piyano",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        },
+        {
+          "id": "chill_summer",
+          "title": "Sakin Akustik",
+          "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.65,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#8ECAE6",
+      "translations": {
+        "tr": [
+          "Pembe Beyaz Pamuk Bulutlar",
+          "Sıcak gün ışığıyla kenarları pembeleşmiş kabarık pamuk bulutları"
+        ],
+        "en": [
+          "Pastel Pink & White Clouds",
+          "Fluffy cloud clusters glowing in soft sunlit pastel pink and white"
+        ]
+      }
+    },
+    {
+      "categoryId": "clouds",
+      "id": "clouds_remote_12",
+      "title": "Derin Mavi Gök & Kümülüs",
+      "subtitle": "Masum beyaz kümülüs bulutlarının arasından görünen derin gök mavisi",
+      "visualType": "IMAGE",
+      "visualUri": "images/clouds_remote_12.webp",
+      "thumbnailUri": "thumbs/clouds_remote_12.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+      "ambienceLabel": "Gökyüzü Esintisi",
+      "defaultAmbienceVolume": 0.45,
+      "musicTracks": [
+        {
+          "id": "warm_piano",
+          "title": "Sıcak Piyano",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        },
+        {
+          "id": "chill_summer",
+          "title": "Sakin Akustik",
+          "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.65,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#8ECAE6",
+      "translations": {
+        "tr": [
+          "Derin Mavi Gök & Kümülüs",
+          "Masum beyaz kümülüs bulutlarının arasından görünen derin gök mavisi"
+        ],
+        "en": [
+          "Vibrant Blue Sky & Cumulus",
+          "Bright sunlit white cumulus mounds parted to show a crisp blue sky"
+        ]
+      }
+    },
+    {
+      "categoryId": "clouds",
+      "id": "clouds_remote_13",
+      "title": "Çayır Üstünde Altın Bulut",
+      "subtitle": "Geniş kır ovasının üzerinde güneşle altınlaşmış dev bulut kütlesi",
+      "visualType": "IMAGE",
+      "visualUri": "images/clouds_remote_13.webp",
+      "thumbnailUri": "thumbs/clouds_remote_13.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+      "ambienceLabel": "Gökyüzü Esintisi",
+      "defaultAmbienceVolume": 0.45,
+      "musicTracks": [
+        {
+          "id": "warm_piano",
+          "title": "Sıcak Piyano",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        },
+        {
+          "id": "chill_summer",
+          "title": "Sakin Akustik",
+          "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.65,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#8ECAE6",
+      "translations": {
+        "tr": [
+          "Çayır Üstünde Altın Bulut",
+          "Geniş kır ovasının üzerinde güneşle altınlaşmış dev bulut kütlesi"
+        ],
+        "en": [
+          "Golden Cloud Over Meadow",
+          "Colossal golden-lit cloud soaring calmly over an open countryside meadow"
+        ]
+      }
+    },
+    {
+      "categoryId": "clouds",
+      "id": "clouds_remote_14",
+      "title": "Göl Ayna & Gümüş Bulutlar",
+      "subtitle": "Cam gibi durgun suda simetrik yansıyan dramatik akşam bulutları",
+      "visualType": "IMAGE",
+      "visualUri": "images/clouds_remote_14.webp",
+      "thumbnailUri": "thumbs/clouds_remote_14.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+      "ambienceLabel": "Gökyüzü Esintisi",
+      "defaultAmbienceVolume": 0.45,
+      "musicTracks": [
+        {
+          "id": "warm_piano",
+          "title": "Sıcak Piyano",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        },
+        {
+          "id": "chill_summer",
+          "title": "Sakin Akustik",
+          "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.65,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#8ECAE6",
+      "translations": {
+        "tr": [
+          "Göl Ayna & Gümüş Bulutlar",
+          "Cam gibi durgun suda simetrik yansıyan dramatik akşam bulutları"
+        ],
+        "en": [
+          "Mirror Water & Sunset Clouds",
+          "Dramatic evening cloudscape mirrored perfectly in dark glassy waters"
+        ]
+      }
+    },
+    {
+      "categoryId": "clouds",
+      "id": "clouds_remote_15",
+      "title": "Altın Gökte Süzülen Kuşlar",
+      "subtitle": "Sıcak akşam ışığıyla parlayan bulutların önünde ağaçlar ve kuş sürüsü",
+      "visualType": "IMAGE",
+      "visualUri": "images/clouds_remote_15.webp",
+      "thumbnailUri": "thumbs/clouds_remote_15.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+      "ambienceLabel": "Gökyüzü Esintisi",
+      "defaultAmbienceVolume": 0.45,
+      "musicTracks": [
+        {
+          "id": "warm_piano",
+          "title": "Sıcak Piyano",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        },
+        {
+          "id": "chill_summer",
+          "title": "Sakin Akustik",
+          "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.65,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#8ECAE6",
+      "translations": {
+        "tr": [
+          "Altın Gökte Süzülen Kuşlar",
+          "Sıcak akşam ışığıyla parlayan bulutların önünde ağaçlar ve kuş sürüsü"
+        ],
+        "en": [
+          "Flock & Warm Evening Clouds",
+          "Warm twilight clouds framing tall trees and a drifting flock of birds"
+        ]
+      }
+    },
+    {
+      "categoryId": "clouds",
+      "id": "clouds_remote_16",
+      "title": "Sonsuz Beyaz Bulut Dağları",
+      "subtitle": "Yüksek atmosferde turkuaz gökyüzüne doğru uzanan parlak bulutlar",
+      "visualType": "IMAGE",
+      "visualUri": "images/clouds_remote_16.webp",
+      "thumbnailUri": "thumbs/clouds_remote_16.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+      "ambienceLabel": "Gökyüzü Esintisi",
+      "defaultAmbienceVolume": 0.45,
+      "musicTracks": [
+        {
+          "id": "warm_piano",
+          "title": "Sıcak Piyano",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        },
+        {
+          "id": "chill_summer",
+          "title": "Sakin Akustik",
+          "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.65,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#8ECAE6",
+      "translations": {
+        "tr": [
+          "Sonsuz Beyaz Bulut Dağları",
+          "Yüksek atmosferde turkuaz gökyüzüne doğru uzanan parlak bulutlar"
+        ],
+        "en": [
+          "Sunlit Sky & Towering Clouds",
+          "Soft sunlit white clouds floating gently across crisp pale-blue skies"
+        ]
+      }
+    },
+    {
+      "categoryId": "clouds",
+      "id": "clouds_remote_17",
+      "title": "Yumuşak Gri Bulut Örtüsü",
+      "subtitle": "Gökyüzünü huzurla kaplayan ipeksi gri yağmur ve fırtına bulutları",
+      "visualType": "IMAGE",
+      "visualUri": "images/clouds_remote_17.webp",
+      "thumbnailUri": "thumbs/clouds_remote_17.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+      "ambienceLabel": "Gökyüzü Esintisi",
+      "defaultAmbienceVolume": 0.45,
+      "musicTracks": [
+        {
+          "id": "warm_piano",
+          "title": "Sıcak Piyano",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        },
+        {
+          "id": "chill_summer",
+          "title": "Sakin Akustik",
+          "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.65,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#8ECAE6",
+      "translations": {
+        "tr": [
+          "Yumuşak Gri Bulut Örtüsü",
+          "Gökyüzünü huzurla kaplayan ipeksi gri yağmur ve fırtına bulutları"
+        ],
+        "en": [
+          "Soft Rolling Rain Clouds",
+          "Silky slate-gray cloud billows drifting smoothly across an overcast sky"
+        ]
+      }
+    },
+    {
+      "categoryId": "clouds",
+      "id": "clouds_remote_18",
+      "title": "Karanlık Dalgalı Bulut Denizi",
+      "subtitle": "Yüksek kontrastlı koyu gri fırtına bulutlarının görkemli dokusu",
+      "visualType": "IMAGE",
+      "visualUri": "images/clouds_remote_18.webp",
+      "thumbnailUri": "thumbs/clouds_remote_18.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+      "ambienceLabel": "Gökyüzü Esintisi",
+      "defaultAmbienceVolume": 0.45,
+      "musicTracks": [
+        {
+          "id": "warm_piano",
+          "title": "Sıcak Piyano",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        },
+        {
+          "id": "chill_summer",
+          "title": "Sakin Akustik",
+          "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.65,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#8ECAE6",
+      "translations": {
+        "tr": [
+          "Karanlık Dalgalı Bulut Denizi",
+          "Yüksek kontrastlı koyu gri fırtına bulutlarının görkemli dokusu"
+        ],
+        "en": [
+          "Deep Textured Storm Clouds",
+          "Richly textured dark charcoal clouds rolling slowly overhead"
+        ]
+      }
+    },
+    {
+      "categoryId": "clouds",
+      "id": "clouds_remote_19",
+      "title": "Bakır Işıklı Fırtına Bulutu",
+      "subtitle": "Altın akşam güneşiyle bakır rengine bürünen dramatik dik bulutlar",
+      "visualType": "IMAGE",
+      "visualUri": "images/clouds_remote_19.webp",
+      "thumbnailUri": "thumbs/clouds_remote_19.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+      "ambienceLabel": "Gökyüzü Esintisi",
+      "defaultAmbienceVolume": 0.45,
+      "musicTracks": [
+        {
+          "id": "warm_piano",
+          "title": "Sıcak Piyano",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        },
+        {
+          "id": "chill_summer",
+          "title": "Sakin Akustik",
+          "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.65,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#8ECAE6",
+      "translations": {
+        "tr": [
+          "Bakır Işıklı Fırtına Bulutu",
+          "Altın akşam güneşiyle bakır rengine bürünen dramatik dik bulutlar"
+        ],
+        "en": [
+          "Copper-Lit Storm Billows",
+          "Monumental cloud formations glowing warmly in rich copper sunset rays"
+        ]
+      }
+    },
+    {
+      "categoryId": "clouds",
+      "id": "clouds_remote_20",
+      "title": "Kabarık Lavanta Bulutlar",
+      "subtitle": "Yumuşak mor gölgeler ve krem ışıklarıyla rüya gibi bulut kümeleri",
+      "visualType": "IMAGE",
+      "visualUri": "images/clouds_remote_20.webp",
+      "thumbnailUri": "thumbs/clouds_remote_20.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+      "ambienceLabel": "Gökyüzü Esintisi",
+      "defaultAmbienceVolume": 0.45,
+      "musicTracks": [
+        {
+          "id": "warm_piano",
+          "title": "Sıcak Piyano",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        },
+        {
+          "id": "chill_summer",
+          "title": "Sakin Akustik",
+          "assetUri": "asset:///media/audio/music_chill_summer.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.65,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#8ECAE6",
+      "translations": {
+        "tr": [
+          "Kabarık Lavanta Bulutlar",
+          "Yumuşak mor gölgeler ve krem ışıklarıyla rüya gibi bulut kümeleri"
+        ],
+        "en": [
+          "Lavender & Cream Cloudscape",
+          "Dreamy lavender and cream-lit cumulus clouds drifting at dusk"
+        ]
+      }
+    },
+    {
+      "categoryId": "mountains",
+      "id": "mountains_remote_11",
+      "title": "Altın Katmanlı Dağ Silsilesi",
+      "subtitle": "Sıcak akşam sisinin içinde kat kat uzanan büyüleyici dağ tepeleri",
+      "visualType": "IMAGE",
+      "visualUri": "images/mountains_remote_11.webp",
+      "thumbnailUri": "thumbs/mountains_remote_11.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+      "ambienceLabel": "Zirve Rüzgarı",
+      "defaultAmbienceVolume": 0.55,
+      "musicTracks": [
+        {
+          "id": "warm_piano",
+          "title": "Sıcak Piyano",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        },
+        {
+          "id": "romantic_soft",
+          "title": "Sakin Melodi",
+          "assetUri": "asset:///media/audio/music_romantic.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.6,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#60A5FA",
+      "translations": {
+        "tr": [
+          "Altın Katmanlı Dağ Silsilesi",
+          "Sıcak akşam sisinin içinde kat kat uzanan büyüleyici dağ tepeleri"
+        ],
+        "en": [
+          "Golden Mist Layered Peaks",
+          "Layered mountain ridges glowing softly in golden morning or evening mist"
+        ]
+      }
+    },
+    {
+      "categoryId": "mountains",
+      "id": "mountains_remote_12",
+      "title": "Dolomitler Taş Kuleleri",
+      "subtitle": "Bulutlara doğru yükselen heybetli Dolomit kireçtaşı kaya zirveleri",
+      "visualType": "IMAGE",
+      "visualUri": "images/mountains_remote_12.webp",
+      "thumbnailUri": "thumbs/mountains_remote_12.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+      "ambienceLabel": "Zirve Rüzgarı",
+      "defaultAmbienceVolume": 0.55,
+      "musicTracks": [
+        {
+          "id": "warm_piano",
+          "title": "Sıcak Piyano",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        },
+        {
+          "id": "romantic_soft",
+          "title": "Sakin Melodi",
+          "assetUri": "asset:///media/audio/music_romantic.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.6,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#60A5FA",
+      "translations": {
+        "tr": [
+          "Dolomitler Taş Kuleleri",
+          "Bulutlara doğru yükselen heybetli Dolomit kireçtaşı kaya zirveleri"
+        ],
+        "en": [
+          "Jagged Dolomite Spires",
+          "Dramatic limestone Dolomite spires soaring upward through soft clouds"
+        ]
+      }
+    },
+    {
+      "categoryId": "mountains",
+      "id": "mountains_remote_13",
+      "title": "Mavi Alp Buzul Tepeleri",
+      "subtitle": "Saf mavi gök ve beyaz bulut denizi arasında yükselen buzlu alp zirveleri",
+      "visualType": "IMAGE",
+      "visualUri": "images/mountains_remote_13.webp",
+      "thumbnailUri": "thumbs/mountains_remote_13.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+      "ambienceLabel": "Zirve Rüzgarı",
+      "defaultAmbienceVolume": 0.55,
+      "musicTracks": [
+        {
+          "id": "warm_piano",
+          "title": "Sıcak Piyano",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        },
+        {
+          "id": "romantic_soft",
+          "title": "Sakin Melodi",
+          "assetUri": "asset:///media/audio/music_romantic.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.6,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#60A5FA",
+      "translations": {
+        "tr": [
+          "Mavi Alp Buzul Tepeleri",
+          "Saf mavi gök ve beyaz bulut denizi arasında yükselen buzlu alp zirveleri"
+        ],
+        "en": [
+          "Blue Snow-Covered Alps",
+          "Snow-laden alpine summits floating serenely above blue valley haze"
+        ]
+      }
+    },
+    {
+      "categoryId": "mountains",
+      "id": "mountains_remote_14",
+      "title": "Sis İçinde Mistik Kayalar",
+      "subtitle": "Sıcak ufuk ışığında sisler arasından beliren katmanlı kaya kuleleri",
+      "visualType": "IMAGE",
+      "visualUri": "images/mountains_remote_14.webp",
+      "thumbnailUri": "thumbs/mountains_remote_14.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+      "ambienceLabel": "Zirve Rüzgarı",
+      "defaultAmbienceVolume": 0.55,
+      "musicTracks": [
+        {
+          "id": "warm_piano",
+          "title": "Sıcak Piyano",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        },
+        {
+          "id": "romantic_soft",
+          "title": "Sakin Melodi",
+          "assetUri": "asset:///media/audio/music_romantic.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.6,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#60A5FA",
+      "translations": {
+        "tr": [
+          "Sis İçinde Mistik Kayalar",
+          "Sıcak ufuk ışığında sisler arasından beliren katmanlı kaya kuleleri"
+        ],
+        "en": [
+          "Misty Silhouetted Crags",
+          "Majestic rock spires emerging gracefully through golden mountain haze"
+        ]
+      }
+    },
+    {
+      "categoryId": "mountains",
+      "id": "mountains_remote_15",
+      "title": "Kara Volkanik Dağ & Kar",
+      "subtitle": "Dramatik gri gökyüzünün altında karlı volkanik yüksek dağ vadisi",
+      "visualType": "IMAGE",
+      "visualUri": "images/mountains_remote_15.webp",
+      "thumbnailUri": "thumbs/mountains_remote_15.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+      "ambienceLabel": "Zirve Rüzgarı",
+      "defaultAmbienceVolume": 0.55,
+      "musicTracks": [
+        {
+          "id": "warm_piano",
+          "title": "Sıcak Piyano",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        },
+        {
+          "id": "romantic_soft",
+          "title": "Sakin Melodi",
+          "assetUri": "asset:///media/audio/music_romantic.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.6,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#60A5FA",
+      "translations": {
+        "tr": [
+          "Kara Volkanik Dağ & Kar",
+          "Dramatik gri gökyüzünün altında karlı volkanik yüksek dağ vadisi"
+        ],
+        "en": [
+          "Snow Peaks & Dark Highlands",
+          "Stark dark mountain valley beneath snow-dusted peaks and dramatic clouds"
+        ]
+      }
+    },
+    {
+      "categoryId": "mountains",
+      "id": "mountains_remote_16",
+      "title": "Gün Doğumunda Alp Sırtları",
+      "subtitle": "İlk sabah ışıklarıyla parlayan sivri kayalıklar ve koyu çam vadisi",
+      "visualType": "IMAGE",
+      "visualUri": "images/mountains_remote_16.webp",
+      "thumbnailUri": "thumbs/mountains_remote_16.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+      "ambienceLabel": "Zirve Rüzgarı",
+      "defaultAmbienceVolume": 0.55,
+      "musicTracks": [
+        {
+          "id": "warm_piano",
+          "title": "Sıcak Piyano",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        },
+        {
+          "id": "romantic_soft",
+          "title": "Sakin Melodi",
+          "assetUri": "asset:///media/audio/music_romantic.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.6,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#60A5FA",
+      "translations": {
+        "tr": [
+          "Gün Doğumunda Alp Sırtları",
+          "İlk sabah ışıklarıyla parlayan sivri kayalıklar ve koyu çam vadisi"
+        ],
+        "en": [
+          "Dawn Glow on Alpine Peaks",
+          "First light of dawn warming jagged rocky peaks above dark pine forests"
+        ]
+      }
+    },
+    {
+      "categoryId": "mountains",
+      "id": "mountains_remote_17",
+      "title": "Mavi Puslu Dağ Dalgaları",
+      "subtitle": "Ufka kadar uzanan dingin mavi pus katmanlarıyla süslü dağ sıraları",
+      "visualType": "IMAGE",
+      "visualUri": "images/mountains_remote_17.webp",
+      "thumbnailUri": "thumbs/mountains_remote_17.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+      "ambienceLabel": "Zirve Rüzgarı",
+      "defaultAmbienceVolume": 0.55,
+      "musicTracks": [
+        {
+          "id": "warm_piano",
+          "title": "Sıcak Piyano",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        },
+        {
+          "id": "romantic_soft",
+          "title": "Sakin Melodi",
+          "assetUri": "asset:///media/audio/music_romantic.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.6,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#60A5FA",
+      "translations": {
+        "tr": [
+          "Mavi Puslu Dağ Dalgaları",
+          "Ufka kadar uzanan dingin mavi pus katmanlarıyla süslü dağ sıraları"
+        ],
+        "en": [
+          "Misty Blue Mountain Waves",
+          "Serene blue mountain ridges fading smoothly into misty morning distance"
+        ]
+      }
+    },
+    {
+      "categoryId": "mountains",
+      "id": "mountains_remote_18",
+      "title": "Zümrüt Yeşili Çayır Tepeler",
+      "subtitle": "Parlak güneş ışığında kadife gibi görünen zümrüt yeşili dağ sırtları",
+      "visualType": "IMAGE",
+      "visualUri": "images/mountains_remote_18.webp",
+      "thumbnailUri": "thumbs/mountains_remote_18.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+      "ambienceLabel": "Zirve Rüzgarı",
+      "defaultAmbienceVolume": 0.55,
+      "musicTracks": [
+        {
+          "id": "warm_piano",
+          "title": "Sıcak Piyano",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        },
+        {
+          "id": "romantic_soft",
+          "title": "Sakin Melodi",
+          "assetUri": "asset:///media/audio/music_romantic.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.6,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#60A5FA",
+      "translations": {
+        "tr": [
+          "Zümrüt Yeşili Çayır Tepeler",
+          "Parlak güneş ışığında kadife gibi görünen zümrüt yeşili dağ sırtları"
+        ],
+        "en": [
+          "Emerald Green Mountain Ridges",
+          "Lush velvet-green mountain slopes winding smoothly beneath bright sunlight"
+        ]
+      }
+    },
+    {
+      "categoryId": "mountains",
+      "id": "mountains_remote_19",
+      "title": "Gümüş Puslu Vadi Sırtları",
+      "subtitle": "Sabah sisiyle sarmalanmış huzurlu gri-mavi dağ silüetleri",
+      "visualType": "IMAGE",
+      "visualUri": "images/mountains_remote_19.webp",
+      "thumbnailUri": "thumbs/mountains_remote_19.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+      "ambienceLabel": "Zirve Rüzgarı",
+      "defaultAmbienceVolume": 0.55,
+      "musicTracks": [
+        {
+          "id": "warm_piano",
+          "title": "Sıcak Piyano",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        },
+        {
+          "id": "romantic_soft",
+          "title": "Sakin Melodi",
+          "assetUri": "asset:///media/audio/music_romantic.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.6,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#60A5FA",
+      "translations": {
+        "tr": [
+          "Gümüş Puslu Vadi Sırtları",
+          "Sabah sisiyle sarmalanmış huzurlu gri-mavi dağ silüetleri"
+        ],
+        "en": [
+          "Silver Fog & Mountain Silhouettes",
+          "Layered misty peaks emerging softly through serene silver morning fog"
+        ]
+      }
+    },
+    {
+      "categoryId": "mountains",
+      "id": "mountains_remote_20",
+      "title": "Kıvrılan Nehir & Yüksek Alpler",
+      "subtitle": "Çiçekli alp yaylasından kıvrılarak geçen dere ve karlı uzak zirveler",
+      "visualType": "IMAGE",
+      "visualUri": "images/mountains_remote_20.webp",
+      "thumbnailUri": "thumbs/mountains_remote_20.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+      "ambienceLabel": "Zirve Rüzgarı",
+      "defaultAmbienceVolume": 0.55,
+      "musicTracks": [
+        {
+          "id": "warm_piano",
+          "title": "Sıcak Piyano",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        },
+        {
+          "id": "romantic_soft",
+          "title": "Sakin Melodi",
+          "assetUri": "asset:///media/audio/music_romantic.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.6,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#60A5FA",
+      "translations": {
+        "tr": [
+          "Kıvrılan Nehir & Yüksek Alpler",
+          "Çiçekli alp yaylasından kıvrılarak geçen dere ve karlı uzak zirveler"
+        ],
+        "en": [
+          "Winding Stream & High Alps",
+          "Alpine plateau stream winding gently toward sunlit snow-capped mountains"
+        ]
+      }
+    },
+    {
+      "categoryId": "solar_system",
+      "id": "solar_system_remote_11",
+      "title": "Plüton & Kalp Ovası",
+      "subtitle": "New Horizons uzay aracından Plüton'un büyüleyici kalp şeklindeki ovası",
+      "visualType": "IMAGE",
+      "visualUri": "images/solar_system_remote_11.webp",
+      "thumbnailUri": "thumbs/solar_system_remote_11.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+      "ambienceLabel": "Kozmik Derinlik",
+      "defaultAmbienceVolume": 0.45,
+      "musicTracks": [
+        {
+          "id": "romantic_soft",
+          "title": "Kozmik Melodi",
+          "assetUri": "asset:///media/audio/music_romantic.m4a"
+        },
+        {
+          "id": "warm_piano",
+          "title": "Yıldız Piyanosu",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.65,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#F5B041",
+      "translations": {
+        "tr": [
+          "Plüton & Kalp Ovası",
+          "New Horizons uzay aracından Plüton'un büyüleyici kalp şeklindeki ovası"
+        ],
+        "en": [
+          "Pluto & Tombaugh Regio",
+          "Rich color view of distant Pluto and its bright heart-shaped plain by New Horizons"
+        ]
+      }
+    },
+    {
+      "categoryId": "solar_system",
+      "id": "solar_system_remote_12",
+      "title": "Yörüngeden Yeşil Aurora",
+      "subtitle": "Uluslararası Uzay İstasyonu'ndan Dünya ufkunda parlayan yeşil kutup ışıkları",
+      "visualType": "IMAGE",
+      "visualUri": "images/solar_system_remote_12.webp",
+      "thumbnailUri": "thumbs/solar_system_remote_12.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+      "ambienceLabel": "Kozmik Derinlik",
+      "defaultAmbienceVolume": 0.45,
+      "musicTracks": [
+        {
+          "id": "romantic_soft",
+          "title": "Kozmik Melodi",
+          "assetUri": "asset:///media/audio/music_romantic.m4a"
+        },
+        {
+          "id": "warm_piano",
+          "title": "Yıldız Piyanosu",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.65,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#F5B041",
+      "translations": {
+        "tr": [
+          "Yörüngeden Yeşil Aurora",
+          "Uluslararası Uzay İstasyonu'ndan Dünya ufkunda parlayan yeşil kutup ışıkları"
+        ],
+        "en": [
+          "Orbital Emerald Aurora",
+          "Vivid green and violet aurora glowing across Earth's curved night horizon from ISS"
+        ]
+      }
+    },
+    {
+      "categoryId": "solar_system",
+      "id": "solar_system_remote_13",
+      "title": "Ay Ufkundan Dünya'nın Doğuşu",
+      "subtitle": "Ay yüzeyinin üzerinden yükselen ikonik mavi Dünya manzarası",
+      "visualType": "IMAGE",
+      "visualUri": "images/solar_system_remote_13.webp",
+      "thumbnailUri": "thumbs/solar_system_remote_13.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+      "ambienceLabel": "Kozmik Derinlik",
+      "defaultAmbienceVolume": 0.45,
+      "musicTracks": [
+        {
+          "id": "romantic_soft",
+          "title": "Kozmik Melodi",
+          "assetUri": "asset:///media/audio/music_romantic.m4a"
+        },
+        {
+          "id": "warm_piano",
+          "title": "Yıldız Piyanosu",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.65,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#F5B041",
+      "translations": {
+        "tr": [
+          "Ay Ufkundan Dünya'nın Doğuşu",
+          "Ay yüzeyinin üzerinden yükselen ikonik mavi Dünya manzarası"
+        ],
+        "en": [
+          "Apollo 8 Earthrise",
+          "Historic view of blue Earth rising gently over the barren lunar horizon"
+        ]
+      }
+    },
+    {
+      "categoryId": "solar_system",
+      "id": "solar_system_remote_14",
+      "title": "Yörüngeden Hilal Dünya",
+      "subtitle": "Uzayın karanlığında mavi atmosferiyle parlayan hilal Dünya",
+      "visualType": "IMAGE",
+      "visualUri": "images/solar_system_remote_14.webp",
+      "thumbnailUri": "thumbs/solar_system_remote_14.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+      "ambienceLabel": "Kozmik Derinlik",
+      "defaultAmbienceVolume": 0.45,
+      "musicTracks": [
+        {
+          "id": "romantic_soft",
+          "title": "Kozmik Melodi",
+          "assetUri": "asset:///media/audio/music_romantic.m4a"
+        },
+        {
+          "id": "warm_piano",
+          "title": "Yıldız Piyanosu",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.65,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#F5B041",
+      "translations": {
+        "tr": [
+          "Yörüngeden Hilal Dünya",
+          "Uzayın karanlığında mavi atmosferiyle parlayan hilal Dünya"
+        ],
+        "en": [
+          "Crescent Earth from Orbit",
+          "Illuminated blue crescent Earth glowing serenely in deep space"
+        ]
+      }
+    },
+    {
+      "categoryId": "solar_system",
+      "id": "solar_system_remote_15",
+      "title": "Dünya Ufkunda Ay",
+      "subtitle": "Mavi Dünya atmosferinin üzerinde yükselen gümüş Ay manzarası",
+      "visualType": "IMAGE",
+      "visualUri": "images/solar_system_remote_15.webp",
+      "thumbnailUri": "thumbs/solar_system_remote_15.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+      "ambienceLabel": "Kozmik Derinlik",
+      "defaultAmbienceVolume": 0.45,
+      "musicTracks": [
+        {
+          "id": "romantic_soft",
+          "title": "Kozmik Melodi",
+          "assetUri": "asset:///media/audio/music_romantic.m4a"
+        },
+        {
+          "id": "warm_piano",
+          "title": "Yıldız Piyanosu",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.65,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#F5B041",
+      "translations": {
+        "tr": [
+          "Dünya Ufkunda Ay",
+          "Mavi Dünya atmosferinin üzerinde yükselen gümüş Ay manzarası"
+        ],
+        "en": [
+          "Earth Limb & Moon",
+          "Silvery Moon hovering gracefully above Earth's glowing blue horizon"
+        ]
+      }
+    },
+    {
+      "categoryId": "solar_system",
+      "id": "solar_system_remote_16",
+      "title": "Jüpiter Fırtına Girdapları",
+      "subtitle": "NASA Juno'dan Jüpiter bulutlarındaki hipnotik fırtına girdapları",
+      "visualType": "IMAGE",
+      "visualUri": "images/solar_system_remote_16.webp",
+      "thumbnailUri": "thumbs/solar_system_remote_16.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+      "ambienceLabel": "Kozmik Derinlik",
+      "defaultAmbienceVolume": 0.45,
+      "musicTracks": [
+        {
+          "id": "romantic_soft",
+          "title": "Kozmik Melodi",
+          "assetUri": "asset:///media/audio/music_romantic.m4a"
+        },
+        {
+          "id": "warm_piano",
+          "title": "Yıldız Piyanosu",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.65,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#F5B041",
+      "translations": {
+        "tr": [
+          "Jüpiter Fırtına Girdapları",
+          "NASA Juno'dan Jüpiter bulutlarındaki hipnotik fırtına girdapları"
+        ],
+        "en": [
+          "Juno Jupiter Storm Swirls",
+          "Hypnotic swirling clouds and turbulent vortices in Jupiter's atmosphere by Juno"
+        ]
+      }
+    },
+    {
+      "categoryId": "solar_system",
+      "id": "solar_system_remote_17",
+      "title": "Satürn Halkaları & Dünya'nın Gülümsediği Gün",
+      "subtitle": "Güneş Satürn'ün arkasındayken halkaların büyüleyici silueti ve parıltısı",
+      "visualType": "IMAGE",
+      "visualUri": "images/solar_system_remote_17.webp",
+      "thumbnailUri": "thumbs/solar_system_remote_17.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+      "ambienceLabel": "Kozmik Derinlik",
+      "defaultAmbienceVolume": 0.45,
+      "musicTracks": [
+        {
+          "id": "romantic_soft",
+          "title": "Kozmik Melodi",
+          "assetUri": "asset:///media/audio/music_romantic.m4a"
+        },
+        {
+          "id": "warm_piano",
+          "title": "Yıldız Piyanosu",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.65,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#F5B041",
+      "translations": {
+        "tr": [
+          "Satürn Halkaları & Dünya'nın Gülümsediği Gün",
+          "Güneş Satürn'ün arkasındayken halkaların büyüleyici silueti ve parıltısı"
+        ],
+        "en": [
+          "Cassini Backlit Saturn",
+          "Iconic backlit panorama of Saturn's glowing rings bathed in solar shadow"
+        ]
+      }
+    },
+    {
+      "categoryId": "solar_system",
+      "id": "solar_system_remote_18",
+      "title": "Europa — Buzul Uydu",
+      "subtitle": "Jüpiter'in buz kaplı uydusu Europa'nın çatlaklı kristal yüzeyi",
+      "visualType": "IMAGE",
+      "visualUri": "images/solar_system_remote_18.webp",
+      "thumbnailUri": "thumbs/solar_system_remote_18.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+      "ambienceLabel": "Kozmik Derinlik",
+      "defaultAmbienceVolume": 0.45,
+      "musicTracks": [
+        {
+          "id": "romantic_soft",
+          "title": "Kozmik Melodi",
+          "assetUri": "asset:///media/audio/music_romantic.m4a"
+        },
+        {
+          "id": "warm_piano",
+          "title": "Yıldız Piyanosu",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.65,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#F5B041",
+      "translations": {
+        "tr": [
+          "Europa — Buzul Uydu",
+          "Jüpiter'in buz kaplı uydusu Europa'nın çatlaklı kristal yüzeyi"
+        ],
+        "en": [
+          "Europa — Icy Jovian Moon",
+          "Natural-color view of Jupiter's fractured ice-crusted moon Europa"
+        ]
+      }
+    },
+    {
+      "categoryId": "solar_system",
+      "id": "solar_system_remote_19",
+      "title": "Satürn Gölgesinde Halkalar",
+      "subtitle": "Cassini uzay aracından güneş tutulması anında parlayan dev Satürn halkaları",
+      "visualType": "IMAGE",
+      "visualUri": "images/solar_system_remote_19.webp",
+      "thumbnailUri": "thumbs/solar_system_remote_19.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+      "ambienceLabel": "Kozmik Derinlik",
+      "defaultAmbienceVolume": 0.45,
+      "musicTracks": [
+        {
+          "id": "romantic_soft",
+          "title": "Kozmik Melodi",
+          "assetUri": "asset:///media/audio/music_romantic.m4a"
+        },
+        {
+          "id": "warm_piano",
+          "title": "Yıldız Piyanosu",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.65,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#F5B041",
+      "translations": {
+        "tr": [
+          "Satürn Gölgesinde Halkalar",
+          "Cassini uzay aracından güneş tutulması anında parlayan dev Satürn halkaları"
+        ],
+        "en": [
+          "In Saturn's Shadow",
+          "Glowing golden ring arcs illuminated as Saturn eclipses the Sun from behind"
+        ]
+      }
+    },
+    {
+      "categoryId": "solar_system",
+      "id": "solar_system_remote_20",
+      "title": "Yörüngeden Altın Gün Doğumu",
+      "subtitle": "Uzaydan Dünya atmosferinin mavi çizgisi üzerinde doğan altın güneş",
+      "visualType": "IMAGE",
+      "visualUri": "images/solar_system_remote_20.webp",
+      "thumbnailUri": "thumbs/solar_system_remote_20.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+      "ambienceLabel": "Kozmik Derinlik",
+      "defaultAmbienceVolume": 0.45,
+      "musicTracks": [
+        {
+          "id": "romantic_soft",
+          "title": "Kozmik Melodi",
+          "assetUri": "asset:///media/audio/music_romantic.m4a"
+        },
+        {
+          "id": "warm_piano",
+          "title": "Yıldız Piyanosu",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.65,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#F5B041",
+      "translations": {
+        "tr": [
+          "Yörüngeden Altın Gün Doğumu",
+          "Uzaydan Dünya atmosferinin mavi çizgisi üzerinde doğan altın güneş"
+        ],
+        "en": [
+          "Orbital Blue Horizon Sunrise",
+          "Brilliant golden sunrise gleaming along Earth's luminous blue atmospheric limb"
         ]
       }
     }

@@ -82,7 +82,7 @@ fun HomeDonateModal(
         modifier = modifier
             .padding(18.dp)
             .width(736.dp)
-            .heightIn(max = 492.dp)
+            .heightIn(max = 540.dp)
             .themeNeonGlassSurface(
                 accent = accent,
                 cornerRadius = 24.dp,
@@ -179,6 +179,32 @@ fun HomeDonateModal(
                     .background(AmbienceColors.GlassChip)
                     .border(1.dp, AmbienceColors.GlassBorderSubtle, RoundedCornerShape(8.dp))
                     .padding(horizontal = 10.dp, vertical = 5.dp)
+            )
+        }
+
+        // Free-app appreciation & support notice
+        Row(
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(10.dp),
+            modifier = Modifier
+                .fillMaxWidth()
+                .clip(RoundedCornerShape(14.dp))
+                .background(accent.copy(alpha = 0.14f))
+                .border(1.dp, accent.copy(alpha = 0.45f), RoundedCornerShape(14.dp))
+                .padding(horizontal = 14.dp, vertical = 10.dp)
+        ) {
+            Icon(
+                imageVector = Icons.Rounded.Favorite,
+                contentDescription = null,
+                tint = accent,
+                modifier = Modifier.size(18.dp)
+            )
+            Text(
+                text = stringResource(R.string.donate_free_app_message),
+                color = AmbienceColors.OnSurface,
+                fontSize = 13.sp,
+                lineHeight = 18.sp,
+                fontWeight = FontWeight.Medium
             )
         }
 

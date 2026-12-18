@@ -3,6 +3,7 @@ package com.faysoft.tvambience
 import com.faysoft.tvambience.billing.DonationHelper
 import com.faysoft.tvambience.billing.DonationTier
 import com.faysoft.tvambience.billing.DonationUiState
+import com.faysoft.tvambience.billing.ThemeSwitchDonationTracker
 import com.faysoft.tvambience.data.model.AudioMode
 import com.faysoft.tvambience.data.preferences.ClockStyle
 import com.faysoft.tvambience.data.preferences.PreferenceListHelper
@@ -316,10 +317,14 @@ class ModernUiLogicTest {
             "landscapes" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.SUNLIGHT_MIST,
             "cute_animals" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.SUNLIGHT_MIST,
             "birds_of_prey" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.SUNLIGHT_MIST,
+            "sunset" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.SUNLIGHT_MIST,
+            "clouds" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.SUNLIGHT_MIST,
+            "mountains" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.SUNLIGHT_MIST,
             "wild_predators" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.DUST_WIND,
             "fantasy_realms" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.FIREFLIES,
             "romantic" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.FIREFLIES,
             "space" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.STARLIGHT,
+            "solar_system" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.STARLIGHT,
             "dance_party" to com.faysoft.tvambience.ui.player.AtmosphericVisualEffect.STARLIGHT
         )
 
@@ -371,5 +376,29 @@ class ModernUiLogicTest {
             com.faysoft.tvambience.ui.player.AtmosphericEffectMode.AUTO,
             com.faysoft.tvambience.ui.player.AtmosphericEffectResolver.nextMode(cycled)
         )
+    }
+
+    @Test
+    fun themeSwitchDonationTracker_triggersEveryThreeThemeSwitchesOnly() {
+        val tracker = ThemeSwitchDonationTracker(triggerEverySwitches = 3)
+        // First open never triggers
+        assertFalse(tracker.onThemeSelected("warm_fire", isSupporter = false))
+        // Staying on same category (slide change or same theme) never counts
+        assertFalse(tracker.onThemeSelected("warm_fire", isSupporter = false))
+        assertFalse(tracker.onThemeSelected("warm_fire", isSupporter = false))
+        // Switch 1 & 2
+        assertFalse(tracker.onThemeSelected("sunset", isSupporter = false))
+        assertFalse(tracker.onThemeSelected("sunset", isSupporter = false))
+        assertFalse(tracker.onThemeSelected("clouds", isSupporter = false))
+        // Switch 3 triggers!
+        assertTrue(tracker.onThemeSelected("mountains", isSupporter = false))
+        // Switches 4 & 5 do not, switch 6 triggers, unless supporter
+        assertFalse(tracker.onThemeSelected("romantic", isSupporter = false))
+        assertFalse(tracker.onThemeSelected("wine_lounge", isSupporter = false))
+        assertFalse(tracker.onThemeSelected("space", isSupporter = true))
+        // Switch 9 still triggers if not supporter
+        assertFalse(tracker.onThemeSelected("volcano", isSupporter = false))
+        assertFalse(tracker.onThemeSelected("sunset", isSupporter = false))
+        assertTrue(tracker.onThemeSelected("clouds", isSupporter = false))
     }
 }

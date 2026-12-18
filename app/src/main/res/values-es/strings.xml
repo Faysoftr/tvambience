@@ -36,6 +36,7 @@
     <string name="home_drawer_donate_subtitle">Ayúdanos a crear nuevas escenas 4K</string>
     <string name="donate_modal_title">Apoyar a OmniAtmos</string>
     <string name="donate_modal_subtitle">Tu aporte voluntario impulsa nuevas escenas 4K, bucles fluidos y música</string>
+    <string name="donate_free_app_message">Nuestra aplicación es totalmente gratuita; tus donaciones y aportes son muy importantes para seguir desarrollando OmniAtmos. ¡Muchas gracias de antemano!</string>
     <string name="donate_popular_badge">Popular</string>
     <string name="donate_tier_small_title">Café Caliente</string>
     <string name="donate_tier_small_desc">Un pequeño gesto que mantiene vivo nuestro estudio</string>
@@ -167,8 +168,16 @@
     <string name="cat_landscapes_subtitle">Montañas, lagos, cascadas y paisajes naturales en 2K</string>
     <string name="cat_space_title">Espacio y Cosmos</string>
     <string name="cat_space_subtitle">Galaxias, nebulosas, la Vía Láctea y espacio profundo</string>
+    <string name="cat_solar_system_title">Sistema Solar</string>
+    <string name="cat_solar_system_subtitle">El Sol, la Tierra, la Luna, Marte, Saturno y todos los planetas</string>
     <string name="cat_volcano_title">Volcanes y Lava</string>
     <string name="cat_volcano_subtitle">Ríos de lava ardiente, cráteres y poder del fuego</string>
+    <string name="cat_sunset_title">Atardecer</string>
+    <string name="cat_sunset_subtitle">Horizontes dorados, cielos carmesí y crepúsculo sereno</string>
+    <string name="cat_clouds_title">Nubes y Cielo</string>
+    <string name="cat_clouds_subtitle">Nubes flotantes, cielos soleados y alturas tranquilas</string>
+    <string name="cat_mountains_title">Montañas</string>
+    <string name="cat_mountains_subtitle">Cumbres majestuosas, valles alpinos y picos impresionantes</string>
 
     <!-- Ambience Sound Labels -->
     <string name="amb_fire_crackle">Crepitar del Fuego</string>

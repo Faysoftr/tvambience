@@ -71,3 +71,29 @@ object DonationHelper {
     fun tierForProductId(productId: String): DonationTier? =
         DonationTier.entries.firstOrNull { it.productId == productId }
 }
+
+/**
+ * Tracks theme (category) switches so the optional donation modal can appear
+ * periodically when the user explores a new ambience, never during slide transitions.
+ */
+class ThemeSwitchDonationTracker(
+    private val triggerEverySwitches: Int = 3
+) {
+    private var lastCategoryId: String? = null
+    private var switchCount: Int = 0
+
+    fun onThemeSelected(categoryId: String, isSupporter: Boolean): Boolean {
+        if (categoryId.isBlank()) return false
+        val previous = lastCategoryId
+        if (previous == null) {
+            lastCategoryId = categoryId
+            return false
+        }
+        if (previous == categoryId) {
+            return false
+        }
+        lastCategoryId = categoryId
+        switchCount += 1
+        return !isSupporter && switchCount % triggerEverySwitches == 0
+    }
+}

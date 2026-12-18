@@ -34,17 +34,18 @@ object AtmosphericEffectResolver {
         "warm_fire", "volcano" -> AtmosphericVisualEffect.EMBERS
         "wine_lounge" -> AtmosphericVisualEffect.RAIN
         "spring_nature", "cute_birds" -> AtmosphericVisualEffect.PETALS
-        "sea_summer", "landscapes", "cute_animals", "birds_of_prey" -> AtmosphericVisualEffect.SUNLIGHT_MIST
+        "sea_summer", "landscapes", "cute_animals", "birds_of_prey",
+        "sunset", "clouds", "mountains" -> AtmosphericVisualEffect.SUNLIGHT_MIST
         "wild_predators" -> AtmosphericVisualEffect.DUST_WIND
         "fantasy_realms", "romantic" -> AtmosphericVisualEffect.FIREFLIES
-        "space", "dance_party" -> AtmosphericVisualEffect.STARLIGHT
+        "space", "solar_system", "dance_party" -> AtmosphericVisualEffect.STARLIGHT
         else -> when (iconKey.uppercase()) {
             "WINTER", "CHRISTMAS" -> AtmosphericVisualEffect.SNOW
             "FIREPLACE", "VOLCANO" -> AtmosphericVisualEffect.EMBERS
             "WINE" -> AtmosphericVisualEffect.RAIN
             "NATURE", "SONGBIRD" -> AtmosphericVisualEffect.PETALS
             "FANTASY", "ROMANTIC" -> AtmosphericVisualEffect.FIREFLIES
-            "SPACE", "DANCE" -> AtmosphericVisualEffect.STARLIGHT
+            "SPACE", "SOLAR_SYSTEM", "DANCE" -> AtmosphericVisualEffect.STARLIGHT
             "PREDATOR" -> AtmosphericVisualEffect.DUST_WIND
             else -> AtmosphericVisualEffect.SUNLIGHT_MIST
         }

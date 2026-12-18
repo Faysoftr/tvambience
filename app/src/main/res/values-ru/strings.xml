@@ -36,6 +36,7 @@
     <string name="home_drawer_donate_subtitle">Помогите добавить новые 4K-сцены</string>
     <string name="donate_modal_title">Поддержать OmniAtmos</string>
     <string name="donate_modal_subtitle">Ваша помощь идёт на создание новых 4K-сцен, видеопетель и музыки</string>
+    <string name="donate_free_app_message">Наше приложение полностью бесплатно; ваши пожертвования и поддержка очень важны для дальнейшего развития OmniAtmos. Заранее благодарим вас!</string>
     <string name="donate_popular_badge">Популярно</string>
     <string name="donate_tier_small_title">Тёплый кофе</string>
     <string name="donate_tier_small_desc">Небольшой жест для развития нашей уютной студии</string>
@@ -167,8 +168,16 @@
     <string name="cat_landscapes_subtitle">Реальные 2K-горы, озёра, водопады и виды природы</string>
     <string name="cat_space_title">Космос и Вселенная</string>
     <string name="cat_space_subtitle">Галактики, туманности, Млечный Путь и глубины космоса</string>
+    <string name="cat_solar_system_title">Солнечная система</string>
+    <string name="cat_solar_system_subtitle">Солнце, Земля, Луна, Марс, Сатурн и все величественные планеты</string>
     <string name="cat_volcano_title">Вулканы и Лава</string>
     <string name="cat_volcano_subtitle">Огненные реки лавы, кратеры и стихия огня</string>
+    <string name="cat_sunset_title">Закат</string>
+    <string name="cat_sunset_subtitle">Золотые горизонты, багряное небо и тихие сумерки</string>
+    <string name="cat_clouds_title">Облака и небо</string>
+    <string name="cat_clouds_subtitle">Плывущие облака, солнечный свет и небесная тишина</string>
+    <string name="cat_mountains_title">Горы</string>
+    <string name="cat_mountains_subtitle">Величественные вершины, альпийские долины и горные панорамы</string>
 
     <!-- Ambience Sound Labels -->
     <string name="amb_fire_crackle">Треск огня</string>

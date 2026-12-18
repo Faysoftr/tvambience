@@ -36,6 +36,7 @@
     <string name="home_drawer_donate_subtitle">नए 4K दृश्य जोड़ने में मदद करें</string>
     <string name="donate_modal_title">OmniAtmos का समर्थन करें</string>
     <string name="donate_modal_subtitle">आपका स्वैच्छिक योगदान नए 4K दृश्य, स्मूद वीडियो और संगीत में मदद करता है</string>
+    <string name="donate_free_app_message">हमारा ऐप पूरी तरह से निःशुल्क है; OmniAtmos के निरंतर विकास के लिए आपका दान और सहयोग अत्यंत महत्वपूर्ण है। अग्रिम धन्यवाद!</string>
     <string name="donate_popular_badge">लोकप्रिय</string>
     <string name="donate_tier_small_title">गर्म कॉफ़ी</string>
     <string name="donate_tier_small_desc">हमारे स्टूडियो को जारी रखने के लिए एक छोटा सा सहयोग</string>
@@ -167,8 +168,16 @@
     <string name="cat_landscapes_subtitle">असली 2K पहाड़, झीलें, झरने और वादियां</string>
     <string name="cat_space_title">अंतरिक्ष और ब्रह्मांड</string>
     <string name="cat_space_subtitle">आकाशगंगाएं, नीहारिकाएं, मिल्की वे और गहरा अंतरिक्ष</string>
+    <string name="cat_solar_system_title">सौर मंडल</string>
+    <string name="cat_solar_system_subtitle">सूर्य, पृथ्वी, चंद्रमा, मंगल, शनि और सभी भव्य ग्रह</string>
     <string name="cat_volcano_title">ज्वालामुखी और लावा</string>
     <string name="cat_volcano_subtitle">दहकता लावा, क्रेटर और अग्नि की शक्ति</string>
+    <string name="cat_sunset_title">सूर्यास्त</string>
+    <string name="cat_sunset_subtitle">सुनहरा क्षितिज, लालिमा भरा आकाश और शांत संध्या</string>
+    <string name="cat_clouds_title">बादल और आकाश</string>
+    <string name="cat_clouds_subtitle">तैरते बादल, धूप से सजा आकाश और शांत ऊँचाइयाँ</string>
+    <string name="cat_mountains_title">पर्वत</string>
+    <string name="cat_mountains_subtitle">भव्य चोटियाँ, अल्पाइन घाटियाँ और अद्भुत पहाड़ी दृश्य</string>
 
     <!-- Ambience Sound Labels -->
     <string name="amb_fire_crackle">आग की चटक</string>

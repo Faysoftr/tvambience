@@ -29,7 +29,10 @@ object HomeCatalogOrganizer {
         "winter_snow",
         "sea_summer",
         "spring_nature",
-        "landscapes"
+        "landscapes",
+        "sunset",
+        "clouds",
+        "mountains"
     )
 
     private val animalsIds = setOf(
@@ -42,6 +45,7 @@ object HomeCatalogOrganizer {
     private val cosmosEpicIds = setOf(
         "fantasy_realms",
         "space",
+        "solar_system",
         "volcano"
     )
 
@@ -51,7 +55,9 @@ object HomeCatalogOrganizer {
         "romantic",
         "christmas",
         "space",
-        "fantasy_realms"
+        "solar_system",
+        "fantasy_realms",
+        "sunset"
     )
 
     private val daytimeCategoryIds = setOf(
@@ -60,7 +66,9 @@ object HomeCatalogOrganizer {
         "landscapes",
         "winter_snow",
         "cute_birds",
-        "cute_animals"
+        "cute_animals",
+        "clouds",
+        "mountains"
     )
 
     fun moodForCategory(categoryId: String): HomeMood = when (categoryId) {
