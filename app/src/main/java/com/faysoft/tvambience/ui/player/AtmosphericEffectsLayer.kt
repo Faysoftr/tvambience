@@ -366,6 +366,28 @@ private fun buildLeafUnitPath(): Path = Path().apply {
     close()
 }
 
+private val LEAF_PALETTE = listOf(
+    Color(0xFF40916C),
+    Color(0xFF52B788),
+    Color(0xFF74C69D),
+    Color(0xFF95D5B2),
+    Color(0xFFD4A351),
+    Color(0xFFE09F3E)
+)
+
+private val HEART_BASE_COLORS = listOf(
+    Color(0xFFFF4D79),
+    Color(0xFFFF7597),
+    Color(0xFFFF9EB5),
+    Color(0xFFFFC2D1)
+)
+
+private val PETAL_BASE_COLORS = listOf(
+    Color(0xFFFFD8E4),
+    Color(0xFFFFF1D6),
+    Color(0xFFC8F5D4)
+)
+
 private fun DrawScope.drawHearts(
     seeds: List<ParticleSeed>,
     elapsedSec: Float,
@@ -375,13 +397,7 @@ private fun DrawScope.drawHearts(
 ) {
     val w = size.width
     val h = size.height
-    val palette = listOf(
-        Color(0xFFFF4D79),
-        Color(0xFFFF7597),
-        Color(0xFFFF9EB5),
-        Color(0xFFFFC2D1),
-        lerp(Color(0xFFFF6B8B), accent, 0.25f)
-    )
+    val accentHeart = lerp(Color(0xFFFF6B8B), accent, 0.25f)
 
     for (s in seeds) {
         val yFrac = wrap01(s.y0 + s.speedY * elapsedSec)
@@ -396,7 +412,8 @@ private fun DrawScope.drawHearts(
         val cy = yFrac * h
         val r = s.sizeDp.dp.toPx() * (0.94f + 0.08f * pulse)
         val tiltDeg = sin(elapsedSec * (s.swayFreq * 1.1f) + s.phase) * 16f
-        val baseColor = palette[s.variant % palette.size]
+        val idx = s.variant % 5
+        val baseColor = if (idx < HEART_BASE_COLORS.size) HEART_BASE_COLORS[idx] else accentHeart
 
         drawCircle(
             color = baseColor.copy(alpha = alpha * 0.18f),
@@ -424,14 +441,6 @@ private fun DrawScope.drawLeaves(
 ) {
     val w = size.width
     val h = size.height
-    val palette = listOf(
-        Color(0xFF40916C),
-        Color(0xFF52B788),
-        Color(0xFF74C69D),
-        Color(0xFF95D5B2),
-        Color(0xFFD4A351),
-        Color(0xFFE09F3E)
-    )
 
     for (s in seeds) {
         val xFrac = wrap01(s.x0 + s.speedX * elapsedSec + sin(elapsedSec * s.swayFreq + s.phase) * s.swayAmp)
@@ -446,7 +455,7 @@ private fun DrawScope.drawLeaves(
         val r = s.sizeDp.dp.toPx()
         val flutter = 0.48f + 0.52f * abs(cos(elapsedSec * (s.swayFreq * 1.6f) + s.phase))
         val angleDeg = (elapsedSec * (26f + s.variant * 5f) + s.phase * 57f) + sin(elapsedSec * 1.3f + s.phase) * 32f
-        val baseColor = palette[s.variant % palette.size]
+        val baseColor = LEAF_PALETTE[s.variant % LEAF_PALETTE.size]
         val veinColor = lerp(baseColor, Color(0xFFFFF8E6), 0.38f).copy(alpha = alpha * 0.65f)
 
         withTransform({
@@ -477,12 +486,7 @@ private fun DrawScope.drawPetals(
 ) {
     val w = size.width
     val h = size.height
-    val palette = listOf(
-        Color(0xFFFFD8E4),
-        Color(0xFFFFF1D6),
-        Color(0xFFC8F5D4),
-        lerp(Color(0xFFFFDCE6), accent, 0.30f)
-    )
+    val accentPetal = lerp(Color(0xFFFFDCE6), accent, 0.30f)
 
     for (s in seeds) {
         val xFrac = wrap01(s.x0 + s.speedX * elapsedSec + sin(elapsedSec * s.swayFreq + s.phase) * s.swayAmp)
@@ -493,7 +497,9 @@ private fun DrawScope.drawPetals(
         val ry = rx * 0.56f
         val angleDeg = (elapsedSec * 38f + s.phase * 57f) + sin(elapsedSec * 1.4f + s.phase) * 28f
         val alpha = (s.baseAlpha * layerAlpha).coerceIn(0f, 1f)
-        val petalColor = palette[s.variant % palette.size].copy(alpha = alpha)
+        val idx = s.variant % 4
+        val baseColor = if (idx < PETAL_BASE_COLORS.size) PETAL_BASE_COLORS[idx] else accentPetal
+        val petalColor = baseColor.copy(alpha = alpha)
 
         withTransform({
             rotate(degrees = angleDeg, pivot = Offset(cx, cy))

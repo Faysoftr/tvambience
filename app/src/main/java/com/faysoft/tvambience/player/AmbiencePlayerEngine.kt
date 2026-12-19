@@ -104,7 +104,7 @@ class AmbiencePlayerEngine(context: Context) {
             .setAllowCrossProtocolRedirects(true)
             .setConnectTimeoutMs(10_000)
             .setReadTimeoutMs(15_000)
-            .setUserAgent("TVAmbience/1.0")
+            .setUserAgent("OmniAtmosTV/1.0")
         val cachedHttpFactory = CacheDataSource.Factory()
             .setCache(TvAmbienceApplication.getMediaCache(appCtx))
             .setUpstreamDataSourceFactory(httpFactory)
@@ -193,7 +193,13 @@ class AmbiencePlayerEngine(context: Context) {
             ambiencePlayer.clearMediaItems()
         }
 
-        // 3. Music channel (preserve active live radio across theme switches)
+        // 3. Music channel (skip while external music active; preserve live radio across theme switches)
+        if (state.externalMusicDetected) {
+            stopMusicChannel()
+            applyPlaybackAndVolumes(state)
+            return
+        }
+
         val radio = state.activeRadioStation
         if (radio != null) {
             if (isLiveRadioLoaded && currentMusicUri == radio.streamUrl) {
@@ -212,12 +218,18 @@ class AmbiencePlayerEngine(context: Context) {
             musicPlayer.setMediaItem(MediaItem.fromUri(track.assetUri))
             musicPlayer.prepare()
         } else {
-            currentMusicUri = null
-            musicPlayer.stop()
-            musicPlayer.clearMediaItems()
+            stopMusicChannel()
         }
 
         applyPlaybackAndVolumes(state)
+    }
+
+    fun stopMusicChannel() {
+        isLiveRadioLoaded = false
+        currentMusicUri = null
+        musicPlayer.repeatMode = Player.REPEAT_MODE_ONE
+        musicPlayer.stop()
+        musicPlayer.clearMediaItems()
     }
 
     /**
@@ -235,7 +247,12 @@ class AmbiencePlayerEngine(context: Context) {
             ambiencePlayer.prepare()
         }
 
-        if (currentMusicUri == null) {
+        if (currentMusicUri == null && !state.externalMusicDetected) {
+            val radio = state.activeRadioStation
+            if (radio != null) {
+                playRadioStation(radio, state)
+                return
+            }
             val track = state.activeMusicTrack
             if (track != null) {
                 currentMusicUri = track.assetUri
@@ -260,7 +277,12 @@ class AmbiencePlayerEngine(context: Context) {
             ambiencePlayer.prepare()
         }
 
-        if (currentMusicUri == null) {
+        if (currentMusicUri == null && !state.externalMusicDetected) {
+            val radio = state.activeRadioStation
+            if (radio != null) {
+                playRadioStation(radio, state)
+                return
+            }
             val track = state.activeMusicTrack
             if (track != null) {
                 currentMusicUri = track.assetUri

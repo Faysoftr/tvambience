@@ -25,6 +25,7 @@ data class UserPreferencesState(
     val hasCustomAudioPrefs: Boolean = false,
     val languageTag: String = "",
     val donationCount: Int = 0,
+    val lastDonationPromptEpochMs: Long = 0L,
     val atmosphericEffectMode: AtmosphericEffectMode = AtmosphericEffectMode.AUTO
 )
 
@@ -186,6 +187,7 @@ class SharedPreferencesUserStore(context: Context) : UserPreferencesStore {
         val hasCustomAudioPrefs = prefs.getBoolean(KEY_HAS_CUSTOM_AUDIO_PREFS, false)
         val languageTag = prefs.getString(KEY_LANGUAGE_TAG, "").orEmpty()
         val donationCount = prefs.getInt(KEY_DONATION_COUNT, 0).coerceAtLeast(0)
+        val lastDonationPromptEpochMs = prefs.getLong(KEY_LAST_DONATION_PROMPT_MS, 0L).coerceAtLeast(0L)
         val effectModeName = prefs.getString(KEY_ATMOSPHERIC_EFFECT, AtmosphericEffectMode.AUTO.name)
         val atmosphericEffectMode = runCatching {
             AtmosphericEffectMode.valueOf(effectModeName ?: AtmosphericEffectMode.AUTO.name)
@@ -204,6 +206,7 @@ class SharedPreferencesUserStore(context: Context) : UserPreferencesStore {
             hasCustomAudioPrefs = hasCustomAudioPrefs,
             languageTag = languageTag,
             donationCount = donationCount,
+            lastDonationPromptEpochMs = lastDonationPromptEpochMs,
             atmosphericEffectMode = atmosphericEffectMode
         )
     }
@@ -222,6 +225,7 @@ class SharedPreferencesUserStore(context: Context) : UserPreferencesStore {
             .putBoolean(KEY_HAS_CUSTOM_AUDIO_PREFS, state.hasCustomAudioPrefs)
             .putString(KEY_LANGUAGE_TAG, state.languageTag)
             .putInt(KEY_DONATION_COUNT, state.donationCount.coerceAtLeast(0))
+            .putLong(KEY_LAST_DONATION_PROMPT_MS, state.lastDonationPromptEpochMs.coerceAtLeast(0L))
             .putString(KEY_ATMOSPHERIC_EFFECT, state.atmosphericEffectMode.name)
             .apply()
     }
@@ -240,6 +244,7 @@ class SharedPreferencesUserStore(context: Context) : UserPreferencesStore {
         const val KEY_HAS_CUSTOM_AUDIO_PREFS = "has_custom_audio_prefs"
         const val KEY_LANGUAGE_TAG = "language_tag"
         const val KEY_DONATION_COUNT = "donation_count"
+        const val KEY_LAST_DONATION_PROMPT_MS = "last_donation_prompt_ms"
         const val KEY_ATMOSPHERIC_EFFECT = "atmospheric_effect_mode"
         val VALID_INTERVALS = setOf(10, 15, 30, 60)
     }

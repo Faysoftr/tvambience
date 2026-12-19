@@ -172,5 +172,15 @@ class RadioAndExternalAudioTest {
                 withinOwnTransitionGraceWindow = true
             )
         )
+
+        // Inactive/stalled AudioTrack with system music inactive: never false-positive mute
+        assertFalse(
+            ExternalAudioDetectionLogic.shouldAutoMuteFromPlaybackConfigs(
+                externalMusicCandidateConfigs = 2,
+                ownMusicPlaying = false,
+                withinOwnTransitionGraceWindow = false,
+                systemMusicActive = false
+            )
+        )
     }
 }

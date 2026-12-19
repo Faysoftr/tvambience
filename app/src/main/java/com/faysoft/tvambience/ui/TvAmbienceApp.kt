@@ -24,6 +24,9 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.ExperimentalComposeUiApi
+import androidx.compose.ui.focus.FocusRequester
+import androidx.compose.ui.focus.focusProperties
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
@@ -47,6 +50,7 @@ import com.faysoft.tvambience.ui.player.PlayerScreen
 import com.faysoft.tvambience.ui.theme.TvAmbienceTheme
 import com.faysoft.tvambience.ui.theme.parseHexColor
 
+@OptIn(ExperimentalComposeUiApi::class)
 @Composable
 fun TvAmbienceApp(
     viewModel: AmbienceViewModel = viewModel()
@@ -139,7 +143,11 @@ fun TvAmbienceApp(
                     fadeIn(tween(durationMillis = 400)) togetherWith
                         fadeOut(tween(durationMillis = 300))
                 },
-                label = "home_player_transition"
+                label = "home_player_transition",
+                modifier = Modifier.focusProperties {
+                    canFocus = !showAutoDonateModal
+                    enter = { if (showAutoDonateModal) FocusRequester.Cancel else FocusRequester.Default }
+                }
             ) { inPlayer ->
                 if (!inPlayer) {
                     HomeScreen(
@@ -238,7 +246,8 @@ fun TvAmbienceApp(
                                 onToast = effectOnToast,
                                 offToast = effectOffToast
                             )
-                        }
+                        },
+                        isBlockingModalOpen = showAutoDonateModal
                     )
                 }
             }

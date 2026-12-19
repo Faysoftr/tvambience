@@ -394,27 +394,52 @@ class ModernUiLogicTest {
     }
 
     @Test
-    fun themeSwitchDonationTracker_triggersEveryThreeThemeSwitchesOnly() {
-        val tracker = ThemeSwitchDonationTracker(triggerEverySwitches = 3)
+    fun themeSwitchDonationTracker_respectsSessionCapAndCooldown() {
+        val dayMs = 24L * 60L * 60L * 1000L
+        val nowMs = 100L * dayMs
+        val tracker = ThemeSwitchDonationTracker(
+            triggerAfterSwitches = 4,
+            maxPromptsPerSession = 1,
+            cooldownMs = 7L * dayMs
+        )
         // First open never triggers
-        assertFalse(tracker.onThemeSelected("warm_fire", isSupporter = false))
+        assertFalse(tracker.onThemeSelected("warm_fire", isSupporter = false, lastPromptEpochMs = 0L, nowEpochMs = nowMs))
         // Staying on same category (slide change or same theme) never counts
-        assertFalse(tracker.onThemeSelected("warm_fire", isSupporter = false))
-        assertFalse(tracker.onThemeSelected("warm_fire", isSupporter = false))
-        // Switch 1 & 2
-        assertFalse(tracker.onThemeSelected("sunset", isSupporter = false))
-        assertFalse(tracker.onThemeSelected("sunset", isSupporter = false))
-        assertFalse(tracker.onThemeSelected("clouds", isSupporter = false))
-        // Switch 3 triggers!
-        assertTrue(tracker.onThemeSelected("mountains", isSupporter = false))
-        // Switches 4 & 5 do not, switch 6 triggers, unless supporter
-        assertFalse(tracker.onThemeSelected("romantic", isSupporter = false))
-        assertFalse(tracker.onThemeSelected("wine_lounge", isSupporter = false))
-        assertFalse(tracker.onThemeSelected("space", isSupporter = true))
-        // Switch 9 still triggers if not supporter
-        assertFalse(tracker.onThemeSelected("volcano", isSupporter = false))
-        assertFalse(tracker.onThemeSelected("sunset", isSupporter = false))
-        assertTrue(tracker.onThemeSelected("clouds", isSupporter = false))
+        assertFalse(tracker.onThemeSelected("warm_fire", isSupporter = false, lastPromptEpochMs = 0L, nowEpochMs = nowMs))
+        // Switches 1, 2, 3 do not trigger
+        assertFalse(tracker.onThemeSelected("sunset", isSupporter = false, lastPromptEpochMs = 0L, nowEpochMs = nowMs))
+        assertFalse(tracker.onThemeSelected("clouds", isSupporter = false, lastPromptEpochMs = 0L, nowEpochMs = nowMs))
+        assertFalse(tracker.onThemeSelected("mountains", isSupporter = false, lastPromptEpochMs = 0L, nowEpochMs = nowMs))
+        // Switch 4 triggers once
+        assertTrue(tracker.onThemeSelected("romantic", isSupporter = false, lastPromptEpochMs = 0L, nowEpochMs = nowMs))
+        // Same session never triggers a second time
+        assertFalse(tracker.onThemeSelected("wine_lounge", isSupporter = false, lastPromptEpochMs = 0L, nowEpochMs = nowMs))
+        assertFalse(tracker.onThemeSelected("space", isSupporter = false, lastPromptEpochMs = 0L, nowEpochMs = nowMs))
+        assertFalse(tracker.onThemeSelected("volcano", isSupporter = false, lastPromptEpochMs = 0L, nowEpochMs = nowMs))
+        assertFalse(tracker.onThemeSelected("rain", isSupporter = false, lastPromptEpochMs = 0L, nowEpochMs = nowMs))
+
+        // New session within 7-day cooldown does not trigger
+        val withinCooldownTracker = ThemeSwitchDonationTracker(triggerAfterSwitches = 4, maxPromptsPerSession = 1, cooldownMs = 7L * dayMs)
+        val recentPromptMs = nowMs - 3L * dayMs
+        assertFalse(withinCooldownTracker.onThemeSelected("warm_fire", false, recentPromptMs, nowMs))
+        assertFalse(withinCooldownTracker.onThemeSelected("sunset", false, recentPromptMs, nowMs))
+        assertFalse(withinCooldownTracker.onThemeSelected("clouds", false, recentPromptMs, nowMs))
+        assertFalse(withinCooldownTracker.onThemeSelected("mountains", false, recentPromptMs, nowMs))
+        assertFalse(withinCooldownTracker.onThemeSelected("romantic", false, recentPromptMs, nowMs))
+
+        // New session after cooldown triggers unless supporter
+        val expiredCooldownTracker = ThemeSwitchDonationTracker(triggerAfterSwitches = 4, maxPromptsPerSession = 1, cooldownMs = 7L * dayMs)
+        val oldPromptMs = nowMs - 8L * dayMs
+        assertFalse(expiredCooldownTracker.onThemeSelected("warm_fire", false, oldPromptMs, nowMs))
+        assertFalse(expiredCooldownTracker.onThemeSelected("sunset", false, oldPromptMs, nowMs))
+        assertFalse(expiredCooldownTracker.onThemeSelected("clouds", false, oldPromptMs, nowMs))
+        assertFalse(expiredCooldownTracker.onThemeSelected("mountains", false, oldPromptMs, nowMs))
+        assertTrue(expiredCooldownTracker.onThemeSelected("romantic", false, oldPromptMs, nowMs))
+
+        val supporterTracker = ThemeSwitchDonationTracker(triggerAfterSwitches = 2, maxPromptsPerSession = 1, cooldownMs = 7L * dayMs)
+        assertFalse(supporterTracker.onThemeSelected("warm_fire", true, 0L, nowMs))
+        assertFalse(supporterTracker.onThemeSelected("sunset", true, 0L, nowMs))
+        assertFalse(supporterTracker.onThemeSelected("clouds", true, 0L, nowMs))
     }
 
     @Test

@@ -6,6 +6,7 @@ import org.json.JSONArray
 import java.net.HttpURLConnection
 import java.net.URL
 import java.net.URLEncoder
+import java.util.concurrent.ConcurrentHashMap
 
 data class RadioStation(
     val id: String,
@@ -107,14 +108,41 @@ object RadioBrowserRepository {
         return results
     }
 
+    private data class CachedSearch(
+        val stations: List<RadioStation>,
+        val cachedAtMs: Long
+    )
+
+    private const val CACHE_TTL_MS = 10L * 60L * 1000L
+    private const val MAX_CACHE_ENTRIES = 24
+    private val searchCache = ConcurrentHashMap<String, CachedSearch>()
+
+    @Volatile
+    private var preferredMirrorIndex: Int = 0
+
+    internal fun clearCacheForTest() {
+        searchCache.clear()
+        preferredMirrorIndex = 0
+    }
+
     suspend fun searchStations(query: String, limit: Int = 20): Result<List<RadioStation>> =
         withContext(Dispatchers.IO) {
             val trimmed = query.trim().ifBlank { "lofi" }
+            val cacheKey = "${trimmed.lowercase()}|$limit"
+            val now = System.currentTimeMillis()
+            val cached = searchCache[cacheKey]
+            if (cached != null && (now - cached.cachedAtMs) < CACHE_TTL_MS) {
+                return@withContext Result.success(cached.stations)
+            }
+
             val encoded = URLEncoder.encode(trimmed, "UTF-8")
             val isLikelyTag = trimmed.split(Regex("\\s+")).size <= 2
             var lastError: Throwable? = null
+            val startIdx = preferredMirrorIndex
 
-            for (host in MIRROR_HOSTS) {
+            for (offset in MIRROR_HOSTS.indices) {
+                val idx = (startIdx + offset) % MIRROR_HOSTS.size
+                val host = MIRROR_HOSTS[idx]
                 try {
                     val combined = ArrayList<RadioStation>(limit)
                     val seenIds = mutableSetOf<String>()
@@ -143,6 +171,14 @@ object RadioBrowserRepository {
                         appendUnique(parseStationsJson(nameJson, limit = limit))
                     }
 
+                    preferredMirrorIndex = idx
+                    if (searchCache.size >= MAX_CACHE_ENTRIES) {
+                        val oldestKey = searchCache.entries.minByOrNull { it.value.cachedAtMs }?.key
+                        if (oldestKey != null) {
+                            searchCache.remove(oldestKey)
+                        }
+                    }
+                    searchCache[cacheKey] = CachedSearch(combined, now)
                     return@withContext Result.success(combined)
                 } catch (e: Throwable) {
                     lastError = e

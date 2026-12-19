@@ -9,6 +9,7 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.focusable
 import androidx.compose.foundation.gestures.LocalBringIntoViewSpec
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -347,7 +348,7 @@ fun PlayerMinimalBottomBar(
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.SpaceBetween
+                horizontalArrangement = Arrangement.spacedBy(10.dp)
             ) {
                 // Transport controls
                 Row(
@@ -382,9 +383,12 @@ fun PlayerMinimalBottomBar(
                     )
                 }
 
-                // Primary Layer-2 Triggers
+                // Primary Layer-2 Triggers (horizontally scrollable for long translations)
                 Row(
-                    horizontalArrangement = Arrangement.spacedBy(10.dp),
+                    modifier = Modifier
+                        .weight(1f)
+                        .horizontalScroll(rememberScrollState()),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally),
                     verticalAlignment = Alignment.CenterVertically
                 ) {
                     if (uiState.categoryImageCount > 1) {
@@ -1377,7 +1381,7 @@ private fun OsdActionPill(
     Button(
         onClick = onClick,
         modifier = modifier.height(42.dp),
-        contentPadding = PaddingValues(horizontal = 14.dp, vertical = 8.dp),
+        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
         shape = ButtonDefaults.shape(shape = RoundedCornerShape(12.dp)),
         scale = ButtonDefaults.scale(focusedScale = 1.06f),
         colors = ButtonDefaults.colors(
@@ -1957,8 +1961,14 @@ fun PlayerRadioSearchModal(
     onStopRadio: () -> Unit,
     modifier: Modifier = Modifier
 ) {
-    var localQuery by remember(uiState.radioSearchQuery) {
-        mutableStateOf(uiState.radioSearchQuery)
+    var localQuery by remember { mutableStateOf(uiState.radioSearchQuery) }
+    var inputFocused by remember { mutableStateOf(false) }
+    val searchButtonFocusRequester = remember { FocusRequester() }
+    val isRtl = LocalLayoutDirection.current == LayoutDirection.Rtl
+    LaunchedEffect(uiState.radioSearchQuery, inputFocused) {
+        if (!inputFocused) {
+            localQuery = uiState.radioSearchQuery
+        }
     }
     val focusedInk = contrastingOnAccent(accent)
 
@@ -1966,7 +1976,7 @@ fun PlayerRadioSearchModal(
         modifier = modifier
             .padding(18.dp)
             .width(640.dp)
-            .heightIn(max = 510.dp)
+            .heightIn(max = 496.dp)
             .themeNeonGlassSurface(
                 accent = accent,
                 cornerRadius = 24.dp,
@@ -2134,7 +2144,7 @@ fun PlayerRadioSearchModal(
         }
 
         // TV-friendly Search Input + Search Button
-        var inputFocused by remember { mutableStateOf(false) }
+        val moveFocusToSearchKey = if (isRtl) AndroidKeyEvent.KEYCODE_DPAD_LEFT else AndroidKeyEvent.KEYCODE_DPAD_RIGHT
         Row(
             modifier = Modifier.fillMaxWidth(),
             horizontalArrangement = Arrangement.spacedBy(8.dp),
@@ -2177,7 +2187,27 @@ fun PlayerRadioSearchModal(
                     keyboardActions = KeyboardActions(
                         onSearch = { onSearchRadio(localQuery) }
                     ),
-                    modifier = Modifier.fillMaxWidth()
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .onPreviewKeyEvent { event ->
+                            if (event.type == KeyEventType.KeyDown) {
+                                when (event.nativeKeyEvent.keyCode) {
+                                    AndroidKeyEvent.KEYCODE_ENTER,
+                                    AndroidKeyEvent.KEYCODE_NUMPAD_ENTER -> {
+                                        onSearchRadio(localQuery)
+                                        true
+                                    }
+
+                                    moveFocusToSearchKey -> {
+                                        runCatching { searchButtonFocusRequester.requestFocus() }.isSuccess
+                                    }
+
+                                    else -> false
+                                }
+                            } else {
+                                false
+                            }
+                        }
                 )
             }
             MixerModeButton(
@@ -2186,6 +2216,7 @@ fun PlayerRadioSearchModal(
                 selected = false,
                 enabled = true,
                 accent = accent,
+                modifier = Modifier.focusRequester(searchButtonFocusRequester),
                 onClick = { onSearchRadio(localQuery) }
             )
         }
@@ -2194,7 +2225,7 @@ fun PlayerRadioSearchModal(
         Box(
             modifier = Modifier
                 .fillMaxWidth()
-                .height(210.dp)
+                .height(196.dp)
         ) {
             when {
                 uiState.radioSearchLoading -> {

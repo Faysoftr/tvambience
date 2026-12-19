@@ -83,7 +83,10 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
     )
     val donationUiState: StateFlow<DonationUiState> = donationBillingManager.uiState
 
-    private val themeSwitchDonationTracker = ThemeSwitchDonationTracker(triggerEverySwitches = 3)
+    private val themeSwitchDonationTracker = ThemeSwitchDonationTracker(
+        triggerAfterSwitches = 4,
+        maxPromptsPerSession = 1
+    )
     private val _showAutoDonateModal = MutableStateFlow(false)
     val showAutoDonateModal: StateFlow<Boolean> = _showAutoDonateModal.asStateFlow()
 
@@ -381,11 +384,15 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
             scheduleToastClear()
         }
 
+        val nowMs = System.currentTimeMillis()
         if (themeSwitchDonationTracker.onThemeSelected(
                 categoryId = scene.categoryId,
-                isSupporter = donationUiState.value.isSupporter
+                isSupporter = donationUiState.value.isSupporter,
+                lastPromptEpochMs = _userPrefs.value.lastDonationPromptEpochMs,
+                nowEpochMs = nowMs
             )
         ) {
+            updateAndSavePrefs { it.copy(lastDonationPromptEpochMs = nowMs) }
             _showAutoDonateModal.value = true
             prepareDonations()
         }
@@ -618,6 +625,7 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
                 },
                 sceneToastText = toastMessage ?: state.sceneToastText
             )
+            playerEngine.stopMusicChannel()
             playerEngine.applyPlaybackAndVolumes(updated)
             updated
         }
@@ -752,6 +760,7 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
                     hasMusic = false
                 )
                 val updated = cleared.copy(audioMode = resolved)
+                playerEngine.stopMusicChannel()
                 playerEngine.applyPlaybackAndVolumes(updated)
                 updated
             }
@@ -862,7 +871,7 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
                 audioMode = AudioMixCalculator.resolveModeForScene(
                     nextMode,
                     scene.hasAmbienceAudio,
-                    scene.hasMusic
+                    state.hasAnyMusicSource
                 )
             )
             playerEngine.applyPlaybackAndVolumes(updated)

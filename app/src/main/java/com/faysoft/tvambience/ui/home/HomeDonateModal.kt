@@ -82,7 +82,7 @@ fun HomeDonateModal(
         modifier = modifier
             .padding(18.dp)
             .width(736.dp)
-            .heightIn(max = 540.dp)
+            .heightIn(max = 496.dp)
             .themeNeonGlassSurface(
                 accent = accent,
                 cornerRadius = 24.dp,

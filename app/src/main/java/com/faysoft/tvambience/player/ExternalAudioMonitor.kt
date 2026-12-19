@@ -17,9 +17,10 @@ object ExternalAudioDetectionLogic {
     fun shouldAutoMuteFromPlaybackConfigs(
         externalMusicCandidateConfigs: Int,
         ownMusicPlaying: Boolean,
-        withinOwnTransitionGraceWindow: Boolean
+        withinOwnTransitionGraceWindow: Boolean,
+        systemMusicActive: Boolean = true
     ): Boolean {
-        if (withinOwnTransitionGraceWindow) return false
+        if (withinOwnTransitionGraceWindow || !systemMusicActive) return false
         val expectedOwn = if (ownMusicPlaying) 1 else 0
         return externalMusicCandidateConfigs > expectedOwn
     }
@@ -55,7 +56,8 @@ class ExternalAudioMonitor(
                     val shouldMute = ExternalAudioDetectionLogic.shouldAutoMuteFromPlaybackConfigs(
                         externalMusicCandidateConfigs = candidateCount,
                         ownMusicPlaying = isOwnMusicPlaying(),
-                        withinOwnTransitionGraceWindow = now < ownTransitionGraceUntilMs
+                        withinOwnTransitionGraceWindow = now < ownTransitionGraceUntilMs,
+                        systemMusicActive = audioManager?.isMusicActive == true
                     )
                     if (shouldMute && (now - lastTriggerMs) > TRIGGER_DEBOUNCE_MS) {
                         lastTriggerMs = now
@@ -87,7 +89,7 @@ class ExternalAudioMonitor(
     }
 
     private companion object {
-        const val DEFAULT_GRACE_WINDOW_MS = 1_500L
+        const val DEFAULT_GRACE_WINDOW_MS = 3_500L
         const val TRIGGER_DEBOUNCE_MS = 2_000L
     }
 }

@@ -73,27 +73,43 @@ object DonationHelper {
 }
 
 /**
- * Tracks theme (category) switches so the optional donation modal can appear
- * periodically when the user explores a new ambience, never during slide transitions.
+ * Tracks theme (category) switches so the optional donation modal appears
+ * respectfully once per session after a cooldown, never during slide transitions.
  */
 class ThemeSwitchDonationTracker(
-    private val triggerEverySwitches: Int = 3
+    private val triggerAfterSwitches: Int = 4,
+    private val maxPromptsPerSession: Int = 1,
+    private val cooldownMs: Long = 7L * 24L * 60L * 60L * 1000L
 ) {
     private var lastCategoryId: String? = null
     private var switchCount: Int = 0
+    private var promptsShownThisSession: Int = 0
 
-    fun onThemeSelected(categoryId: String, isSupporter: Boolean): Boolean {
+    fun onThemeSelected(
+        categoryId: String,
+        isSupporter: Boolean,
+        lastPromptEpochMs: Long = 0L,
+        nowEpochMs: Long = System.currentTimeMillis()
+    ): Boolean {
         if (categoryId.isBlank()) return false
         val previous = lastCategoryId
         if (previous == null) {
             lastCategoryId = categoryId
             return false
         }
-        if (previous == categoryId) {
-            return false
-        }
+        if (previous == categoryId) return false
         lastCategoryId = categoryId
         switchCount += 1
-        return !isSupporter && switchCount % triggerEverySwitches == 0
+
+        if (isSupporter) return false
+        if (promptsShownThisSession >= maxPromptsPerSession) return false
+        if (lastPromptEpochMs > 0L && (nowEpochMs - lastPromptEpochMs) < cooldownMs) {
+            return false
+        }
+        if (switchCount >= triggerAfterSwitches) {
+            promptsShownThisSession += 1
+            return true
+        }
+        return false
     }
 }

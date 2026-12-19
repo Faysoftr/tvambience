@@ -115,7 +115,8 @@ fun PlayerScreen(
     onCycleAtmosphericEffect: () -> Unit,
     onStepLanguage: (Int) -> Unit,
     onToggleFavorite: (String) -> Unit,
-    onToggleAtmosphericEffect: () -> Unit
+    onToggleAtmosphericEffect: () -> Unit,
+    isBlockingModalOpen: Boolean = false
 ) {
     val scene = uiState.currentScene ?: return
     val targetAccent = parseHexColor(scene.accentHex)
@@ -164,7 +165,8 @@ fun PlayerScreen(
     }
 
     // Auto-hide timeout depending on active overlay mode
-    LaunchedEffect(overlayMode, lastInteractionTick) {
+    LaunchedEffect(overlayMode, lastInteractionTick, isBlockingModalOpen) {
+        if (isBlockingModalOpen) return@LaunchedEffect
         val timeoutMs = when (overlayMode) {
             PlayerOverlayMode.HIDDEN,
             PlayerOverlayMode.RADIO_SEARCH -> return@LaunchedEffect
@@ -179,7 +181,8 @@ fun PlayerScreen(
     }
 
     // Clean focus hand-off across all overlay modes
-    LaunchedEffect(overlayMode) {
+    LaunchedEffect(overlayMode, isBlockingModalOpen) {
+        if (isBlockingModalOpen) return@LaunchedEffect
         when (overlayMode) {
             PlayerOverlayMode.HIDDEN -> {
                 filmstripOpenedFromHidden = false
