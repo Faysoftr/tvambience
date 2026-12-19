@@ -224,4 +224,13 @@
     <string name="cat_rain_subtitle">Gouttes sur la vitre, rues mouillées et averses apaisantes</string>
     <string name="amb_rain_thunder">Pluie et Tonnerre</string>
     <string name="amb_waterfall_stream">Cascade et Ruisseau</string>
+    <string name="player_live_video_action">Vidéo en Direct</string>
+    <string name="drawer_external_music_section">Musique Externe (Spotify / YouTube Music)</string>
+    <string name="drawer_external_music_hint">Lancez votre musique dans Spotify ou YouTube Music et revenez ; elle jouera avec l\'ambiance.</string>
+    <string name="external_music_spotify">Spotify</string>
+    <string name="external_music_youtube">YouTube Music</string>
+    <string name="external_music_prev">Précédent</string>
+    <string name="external_music_play_pause">Lecture / Pause</string>
+    <string name="external_music_next">Suivant</string>
+    <string name="external_music_switched_toast">Mode musique externe : Ambiance active</string>
 </resources>

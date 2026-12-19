@@ -52,11 +52,13 @@ import androidx.compose.material.icons.rounded.MusicNote
 import androidx.compose.material.icons.rounded.Pause
 import androidx.compose.material.icons.rounded.PhotoLibrary
 import androidx.compose.material.icons.rounded.PlayArrow
+import androidx.compose.material.icons.rounded.PlayCircle
 import androidx.compose.material.icons.rounded.Remove
 import androidx.compose.material.icons.rounded.Settings
 import androidx.compose.material.icons.rounded.SkipNext
 import androidx.compose.material.icons.rounded.SkipPrevious
 import androidx.compose.material.icons.rounded.Tune
+import androidx.compose.material.icons.rounded.Videocam
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
@@ -109,6 +111,7 @@ import com.faysoft.tvambience.data.model.SceneItem
 import com.faysoft.tvambience.data.model.VisualType
 import com.faysoft.tvambience.data.preferences.AppLanguage
 import com.faysoft.tvambience.data.preferences.ClockStyle
+import com.faysoft.tvambience.player.ExternalMusicApp
 import com.faysoft.tvambience.player.PlayerUiState
 import com.faysoft.tvambience.ui.components.TvPivotBringIntoViewSpec
 import com.faysoft.tvambience.ui.components.themeNeonGlassSurface
@@ -143,6 +146,7 @@ fun PlayerMinimalBottomBar(
     onTogglePlayPause: () -> Unit,
     onNextScene: () -> Unit,
     onToggleSlideshow: () -> Unit,
+    onSwitchToVideo: () -> Unit,
     onOpenAudioMixer: () -> Unit,
     onOpenFilmstrip: () -> Unit,
     onOpenSettings: () -> Unit,
@@ -372,6 +376,16 @@ fun PlayerMinimalBottomBar(
                         )
                     }
 
+                    if (uiState.categoryHasVideo && scene.visualType == VisualType.IMAGE) {
+                        OsdActionPill(
+                            icon = Icons.Rounded.Videocam,
+                            label = stringResource(R.string.player_live_video_action),
+                            selected = false,
+                            accent = accent,
+                            onClick = onSwitchToVideo
+                        )
+                    }
+
                     OsdActionPill(
                         icon = Icons.Rounded.GraphicEq,
                         label = stringResource(R.string.player_audio_mixer),
@@ -463,6 +477,8 @@ fun PlayerAudioMixerDrawer(
     onAdjustAmbienceVolume: (Float) -> Unit,
     onAdjustMusicVolume: (Float) -> Unit,
     onSelectMusicTrack: (Int) -> Unit,
+    onLaunchExternalMusic: (ExternalMusicApp) -> Unit,
+    onExternalMediaControl: (Int) -> Unit,
     modifier: Modifier = Modifier
 ) {
     val scrollState = rememberScrollState()
@@ -636,6 +652,72 @@ fun PlayerAudioMixerDrawer(
                         onClick = { onSelectMusicTrack(index) }
                     )
                 }
+            }
+        }
+
+        // Section 4: External Music (Spotify / YouTube Music) Co-existence & Media Controls
+        Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            DrawerSectionHeader(title = stringResource(R.string.drawer_external_music_section))
+            Text(
+                text = stringResource(R.string.drawer_external_music_hint),
+                color = AmbienceColors.MutedText,
+                fontSize = 11.sp
+            )
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(8.dp)
+            ) {
+                MixerModeButton(
+                    icon = Icons.Rounded.LibraryMusic,
+                    label = stringResource(R.string.external_music_spotify),
+                    selected = false,
+                    enabled = true,
+                    accent = Color(0xFF1DB954),
+                    modifier = Modifier.weight(1f),
+                    onClick = { onLaunchExternalMusic(ExternalMusicApp.SPOTIFY) }
+                )
+                MixerModeButton(
+                    icon = Icons.Rounded.PlayCircle,
+                    label = stringResource(R.string.external_music_youtube),
+                    selected = false,
+                    enabled = true,
+                    accent = Color(0xFFFF4E45),
+                    modifier = Modifier.weight(1f),
+                    onClick = { onLaunchExternalMusic(ExternalMusicApp.YOUTUBE_MUSIC) }
+                )
+            }
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                MixerModeButton(
+                    icon = Icons.Rounded.SkipPrevious,
+                    label = stringResource(R.string.external_music_prev),
+                    selected = false,
+                    enabled = true,
+                    accent = accent,
+                    modifier = Modifier.weight(1f),
+                    onClick = { onExternalMediaControl(AndroidKeyEvent.KEYCODE_MEDIA_PREVIOUS) }
+                )
+                MixerModeButton(
+                    icon = Icons.Rounded.PlayArrow,
+                    label = stringResource(R.string.external_music_play_pause),
+                    selected = false,
+                    enabled = true,
+                    accent = accent,
+                    modifier = Modifier.weight(1f),
+                    onClick = { onExternalMediaControl(AndroidKeyEvent.KEYCODE_MEDIA_PLAY_PAUSE) }
+                )
+                MixerModeButton(
+                    icon = Icons.Rounded.SkipNext,
+                    label = stringResource(R.string.external_music_next),
+                    selected = false,
+                    enabled = true,
+                    accent = accent,
+                    modifier = Modifier.weight(1f),
+                    onClick = { onExternalMediaControl(AndroidKeyEvent.KEYCODE_MEDIA_NEXT) }
+                )
             }
         }
     }

@@ -28,7 +28,8 @@ data class PlayerUiState(
     val slideshowPlaying: Boolean = false,
     val slideshowIntervalSeconds: Int = 15,
     val categoryImageIndex: Int = 0,
-    val categoryImageCount: Int = 0
+    val categoryImageCount: Int = 0,
+    val categoryHasVideo: Boolean = false
 ) {
     val activeMusicTrack: MusicTrack?
         get() = currentScene?.musicTracks?.getOrNull(selectedMusicIndex)

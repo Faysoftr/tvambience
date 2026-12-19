@@ -224,4 +224,13 @@
     <string name="cat_rain_subtitle">Raindrops on glass, wet night streets, and soothing downpours</string>
     <string name="amb_rain_thunder">Rain &amp; Thunder</string>
     <string name="amb_waterfall_stream">Waterfall &amp; Stream</string>
+    <string name="player_live_video_action">Live Video</string>
+    <string name="drawer_external_music_section">External Music (Spotify / YouTube Music)</string>
+    <string name="drawer_external_music_hint">Start music in Spotify or YouTube Music and return; it plays alongside your ambience sound.</string>
+    <string name="external_music_spotify">Spotify</string>
+    <string name="external_music_youtube">YouTube Music</string>
+    <string name="external_music_prev">Prev</string>
+    <string name="external_music_play_pause">Play / Pause</string>
+    <string name="external_music_next">Next</string>
+    <string name="external_music_switched_toast">External music mode: Ambience active</string>
 </resources>

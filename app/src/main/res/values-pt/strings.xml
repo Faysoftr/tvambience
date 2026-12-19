@@ -224,4 +224,13 @@
     <string name="cat_rain_subtitle">Gotas no vidro, ruas molhadas e chuvas relaxantes</string>
     <string name="amb_rain_thunder">Chuva e Trovão</string>
     <string name="amb_waterfall_stream">Cachoeira e Riacho</string>
+    <string name="player_live_video_action">Vídeo ao Vivo</string>
+    <string name="drawer_external_music_section">Música Externa (Spotify / YouTube Music)</string>
+    <string name="drawer_external_music_hint">Inicie a música no Spotify ou YouTube Music e volte; tocará junto com o som ambiente.</string>
+    <string name="external_music_spotify">Spotify</string>
+    <string name="external_music_youtube">YouTube Music</string>
+    <string name="external_music_prev">Anterior</string>
+    <string name="external_music_play_pause">Tocar / Pausar</string>
+    <string name="external_music_next">Próxima</string>
+    <string name="external_music_switched_toast">Modo música externa: Ambiente ativo</string>
 </resources>

@@ -224,4 +224,13 @@
     <string name="cat_rain_subtitle">कांच पर बूंदें, भीगी रात की सड़कें और सुकून भरी फुहार</string>
     <string name="amb_rain_thunder">बारिश और गड़गड़ाहट</string>
     <string name="amb_waterfall_stream">झरना और धारा</string>
+    <string name="player_live_video_action">लाइव वीडियो</string>
+    <string name="drawer_external_music_section">बाहरी संगीत (Spotify / YouTube Music)</string>
+    <string name="drawer_external_music_hint">Spotify या YouTube Music में संगीत चलाकर लौटें; यह परिवेश ध्वनि के साथ चलेगा।</string>
+    <string name="external_music_spotify">Spotify</string>
+    <string name="external_music_youtube">YouTube Music</string>
+    <string name="external_music_prev">पिछला</string>
+    <string name="external_music_play_pause">चलाएं / रोकें</string>
+    <string name="external_music_next">अगला</string>
+    <string name="external_music_switched_toast">बाहरी संगीत मोड: परिवेश ध्वनि चालू</string>
 </resources>

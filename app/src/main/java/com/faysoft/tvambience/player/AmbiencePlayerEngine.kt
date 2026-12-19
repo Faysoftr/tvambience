@@ -33,6 +33,13 @@ class AmbiencePlayerEngine(context: Context) {
             repeatMode = Player.REPEAT_MODE_ONE
             volume = 0f
             videoScalingMode = C.VIDEO_SCALING_MODE_SCALE_TO_FIT_WITH_CROPPING
+            setAudioAttributes(
+                AudioAttributes.Builder()
+                    .setUsage(C.USAGE_MEDIA)
+                    .setContentType(C.AUDIO_CONTENT_TYPE_MOVIE)
+                    .build(),
+                /* handleAudioFocus = */ false
+            )
         }
 
     private val ambiencePlayer: ExoPlayer = ExoPlayer.Builder(context)
@@ -172,6 +179,31 @@ class AmbiencePlayerEngine(context: Context) {
         currentSceneId = scene.id
         videoPlayer.stop()
         videoPlayer.clearMediaItems()
+
+        if (currentAmbienceUri == null && !scene.ambienceAudioUri.isNullOrBlank()) {
+            currentAmbienceUri = scene.ambienceAudioUri
+            ambiencePlayer.setMediaItem(MediaItem.fromUri(scene.ambienceAudioUri))
+            ambiencePlayer.prepare()
+        }
+
+        if (currentMusicUri == null) {
+            val track = state.activeMusicTrack
+            if (track != null) {
+                currentMusicUri = track.assetUri
+                musicPlayer.setMediaItem(MediaItem.fromUri(track.assetUri))
+                musicPlayer.prepare()
+            }
+        }
+
+        applyPlaybackAndVolumes(state)
+    }
+
+    fun transitionToVideoPreservingAudio(scene: SceneItem, state: PlayerUiState) {
+        currentSceneId = scene.id
+        videoPlayer.setMediaItem(MediaItem.fromUri(scene.visualUri))
+        videoPlayer.prepare()
+        videoPlayer.volume = 0f
+        videoPlayer.playWhenReady = state.isPlaying
 
         if (currentAmbienceUri == null && !scene.ambienceAudioUri.isNullOrBlank()) {
             currentAmbienceUri = scene.ambienceAudioUri

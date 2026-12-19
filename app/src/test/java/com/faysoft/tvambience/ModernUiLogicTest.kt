@@ -416,4 +416,16 @@ class ModernUiLogicTest {
         assertFalse(tracker.onThemeSelected("sunset", isSupporter = false))
         assertTrue(tracker.onThemeSelected("clouds", isSupporter = false))
     }
+
+    @Test
+    fun externalMusicBridge_resolvesSafeAmbienceMode() {
+        assertEquals(
+            AudioMode.AMBIENCE_ONLY,
+            com.faysoft.tvambience.player.ExternalMusicBridge.resolveTargetModeForExternalMusic(hasAmbience = true)
+        )
+        assertEquals(
+            AudioMode.SILENT,
+            com.faysoft.tvambience.player.ExternalMusicBridge.resolveTargetModeForExternalMusic(hasAmbience = false)
+        )
+    }
 }

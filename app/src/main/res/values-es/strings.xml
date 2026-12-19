@@ -224,4 +224,13 @@
     <string name="cat_rain_subtitle">Gotas en el cristal, calles húmedas y lluvia serena</string>
     <string name="amb_rain_thunder">Lluvia y Truenos</string>
     <string name="amb_waterfall_stream">Cascada y Arroyo</string>
+    <string name="player_live_video_action">Video en Vivo</string>
+    <string name="drawer_external_music_section">Música Externa (Spotify / YouTube Music)</string>
+    <string name="drawer_external_music_hint">Inicia música en Spotify o YouTube Music y vuelve; sonará junto al ambiente.</string>
+    <string name="external_music_spotify">Spotify</string>
+    <string name="external_music_youtube">YouTube Music</string>
+    <string name="external_music_prev">Anterior</string>
+    <string name="external_music_play_pause">Reproducir / Pausa</string>
+    <string name="external_music_next">Siguiente</string>
+    <string name="external_music_switched_toast">Modo música externa: Ambiente activo</string>
 </resources>

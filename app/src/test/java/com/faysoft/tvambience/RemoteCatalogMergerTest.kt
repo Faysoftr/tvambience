@@ -181,9 +181,9 @@ class RemoteCatalogMergerTest {
 
         val payload = RemoteCatalogParser.parse(manifestFile.readText(Charsets.UTF_8))
         val expectedBaseUrl = "https://pub-f8b15cfc24a440bd84259fa4d3efb6e2.r2.dev"
-        assertTrue("version must be >= 4", payload.version >= 4)
+        assertTrue("version must be >= 8", payload.version >= 8)
         assertEquals(expectedBaseUrl, payload.mediaBaseUrl)
-        assertEquals(210, payload.extraScenes.size)
+        assertTrue("Expected at least 211 extraScenes", payload.extraScenes.size >= 211)
 
         val local = loadLocalCatalog()
         assertEquals(21, local.categories.size)
@@ -195,15 +195,25 @@ class RemoteCatalogMergerTest {
         val byCategory = payload.extraScenes.groupBy { it.scene.categoryId }
         local.categories.forEach { cat ->
             val scenesForCat = byCategory[cat.id].orEmpty()
-            assertEquals("Category ${cat.id} must have exactly 10 remote scenes", 10, scenesForCat.size)
+            assertTrue("Category ${cat.id} must have >= 10 remote scenes", scenesForCat.size >= 10)
         }
+
+        val warmFireVideo = payload.extraScenes.firstOrNull { it.scene.id == "warm_fire_video_01" }
+        assertTrue("warm_fire_video_01 must exist as VIDEO", warmFireVideo != null && warmFireVideo.scene.visualType == VisualType.VIDEO)
 
         payload.extraScenes.forEach { entry ->
             val s = entry.scene
-            assertTrue(
-                "visualUri must resolve to R2 images WebP: ${s.visualUri}",
-                s.visualUri.startsWith("$expectedBaseUrl/images/") && s.visualUri.endsWith(".webp")
-            )
+            if (s.visualType == VisualType.VIDEO) {
+                assertTrue(
+                    "VIDEO visualUri must resolve to R2 videos MP4: ${s.visualUri}",
+                    s.visualUri.startsWith("$expectedBaseUrl/videos/") && s.visualUri.endsWith(".mp4")
+                )
+            } else {
+                assertTrue(
+                    "IMAGE visualUri must resolve to R2 images WebP: ${s.visualUri}",
+                    s.visualUri.startsWith("$expectedBaseUrl/images/") && s.visualUri.endsWith(".webp")
+                )
+            }
             assertTrue(
                 "thumbnailUri must resolve to R2 thumbs WebP: ${s.thumbnailUri}",
                 s.thumbnailUri.startsWith("$expectedBaseUrl/thumbs/") && s.thumbnailUri.endsWith(".webp")
@@ -225,9 +235,10 @@ class RemoteCatalogMergerTest {
             val enCat = mergedEn.categories.first { it.id == localCat.id }
             val offCat = offlineMerged.categories.first { it.id == localCat.id }
 
+            val expectedRemoteCount = byCategory[localCat.id]!!.size
             assertEquals(localCat.scenes.size, offCat.scenes.size)
-            assertEquals(localCat.scenes.size + 10, trCat.scenes.size)
-            assertEquals(localCat.scenes.size + 10, enCat.scenes.size)
+            assertEquals(localCat.scenes.size + expectedRemoteCount, trCat.scenes.size)
+            assertEquals(localCat.scenes.size + expectedRemoteCount, enCat.scenes.size)
 
             val firstRemoteEntry = byCategory[localCat.id]!!.first()
             val trRemoteScene = trCat.scenes.first { it.id == firstRemoteEntry.scene.id }

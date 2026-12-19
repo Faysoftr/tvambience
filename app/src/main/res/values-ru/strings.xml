@@ -224,4 +224,13 @@
     <string name="cat_rain_subtitle">Капли на стекле, мокрые улицы и спокойный ливень</string>
     <string name="amb_rain_thunder">Дождь и гром</string>
     <string name="amb_waterfall_stream">Водопад и ручей</string>
+    <string name="player_live_video_action">Живое видео</string>
+    <string name="drawer_external_music_section">Внешняя музыка (Spotify / YouTube Music)</string>
+    <string name="drawer_external_music_hint">Запустите музыку в Spotify или YouTube Music и вернитесь — она будет играть с фоном.</string>
+    <string name="external_music_spotify">Spotify</string>
+    <string name="external_music_youtube">YouTube Music</string>
+    <string name="external_music_prev">Назад</string>
+    <string name="external_music_play_pause">Пауза / Старт</string>
+    <string name="external_music_next">Вперёд</string>
+    <string name="external_music_switched_toast">Режим внешней музыки: атмосфера включена</string>
 </resources>

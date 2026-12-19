@@ -4,6 +4,14 @@
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 
+    <queries>
+        <package android:name="com.spotify.tv.android" />
+        <package android:name="com.spotify.music" />
+        <package android:name="com.google.android.apps.youtube.music" />
+        <package android:name="com.google.android.youtube.tvmusic" />
+        <package android:name="com.google.android.youtube.tv" />
+    </queries>
+
     <uses-feature
         android:name="android.software.leanback"
         android:required="true" />

@@ -224,4 +224,13 @@
     <string name="cat_rain_subtitle">窗上雨滴、湿润夜街与舒缓雨声</string>
     <string name="amb_rain_thunder">雨声与雷鸣</string>
     <string name="amb_waterfall_stream">瀑布与溪流</string>
+    <string name="player_live_video_action">实时视频</string>
+    <string name="drawer_external_music_section">外部音乐 (Spotify / YouTube Music)</string>
+    <string name="drawer_external_music_hint">在 Spotify 或 YouTube Music 播放音乐后返回，可与环境音同时播放。</string>
+    <string name="external_music_spotify">Spotify</string>
+    <string name="external_music_youtube">YouTube Music</string>
+    <string name="external_music_prev">上一首</string>
+    <string name="external_music_play_pause">播放 / 暂停</string>
+    <string name="external_music_next">下一首</string>
+    <string name="external_music_switched_toast">外部音乐模式：环境音已开启</string>
 </resources>

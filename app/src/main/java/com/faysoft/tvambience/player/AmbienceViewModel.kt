@@ -182,6 +182,8 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
         val updatedScene = repository.getSceneById(currentScene.id) ?: currentScene
         val updatedCategory = repository.getCategoryById(updatedScene.categoryId)
         val orderedImages = activeOrderedImagesForCategory(updatedScene.categoryId)
+        val combinedScenes = buildCombinedCategoryScenes(updatedScene.categoryId, orderedImages)
+        val categoryHasVideo = updatedCategory?.scenes?.any { it.visualType == VisualType.VIDEO } == true
         val (imgIdx, imgCount) = SlideshowNavigator.positionInOrder(orderedImages, updatedScene.id)
         val nextPreload = computeNextPreloadUri(updatedScene, orderedImages)
         _uiState.update { state ->
@@ -189,9 +191,10 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
                 currentScene = updatedScene,
                 currentCategoryTitle = updatedCategory?.title ?: state.currentCategoryTitle,
                 currentCategoryIconKey = updatedCategory?.iconKey ?: state.currentCategoryIconKey,
-                currentCategoryScenes = orderedImages.ifEmpty { updatedCategory?.scenes ?: state.currentCategoryScenes },
+                currentCategoryScenes = combinedScenes.ifEmpty { updatedCategory?.scenes ?: state.currentCategoryScenes },
                 categoryImageIndex = imgIdx,
                 categoryImageCount = imgCount,
+                categoryHasVideo = categoryHasVideo,
                 nextPreloadImageUri = nextPreload
             )
         }
@@ -213,6 +216,8 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
         val localizedScene = repository.getSceneById(currentScene.id) ?: currentScene
         val localizedCategory = repository.getCategoryById(localizedScene.categoryId)
         val orderedImages = activeOrderedImagesForCategory(localizedScene.categoryId)
+        val combinedScenes = buildCombinedCategoryScenes(localizedScene.categoryId, orderedImages)
+        val categoryHasVideo = localizedCategory?.scenes?.any { it.visualType == VisualType.VIDEO } == true
         val (imgIdx, imgCount) = SlideshowNavigator.positionInOrder(orderedImages, localizedScene.id)
         val nextPreload = computeNextPreloadUri(localizedScene, orderedImages)
         _uiState.update { state ->
@@ -220,9 +225,10 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
                 currentScene = localizedScene,
                 currentCategoryTitle = localizedCategory?.title ?: state.currentCategoryTitle,
                 currentCategoryIconKey = localizedCategory?.iconKey ?: state.currentCategoryIconKey,
-                currentCategoryScenes = orderedImages.ifEmpty { localizedCategory?.scenes ?: state.currentCategoryScenes },
+                currentCategoryScenes = combinedScenes.ifEmpty { localizedCategory?.scenes ?: state.currentCategoryScenes },
                 categoryImageIndex = imgIdx,
                 categoryImageCount = imgCount,
+                categoryHasVideo = categoryHasVideo,
                 nextPreloadImageUri = nextPreload
             )
         }
@@ -300,7 +306,7 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
             currentScene = scene,
             currentCategoryTitle = categoryTitle,
             currentCategoryIconKey = categoryIconKey,
-            currentCategoryScenes = orderedImages.ifEmpty { categoryScenes },
+            currentCategoryScenes = buildCombinedCategoryScenes(scene.categoryId, orderedImages).ifEmpty { categoryScenes },
             nextPreloadImageUri = nextPreloadUri,
             isPlaying = true,
             isFavorite = scene.id in prefs.favoriteSceneIds,
@@ -318,7 +324,8 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
             slideshowPlaying = shouldPlaySlideshow,
             slideshowIntervalSeconds = current.slideshowIntervalSeconds,
             categoryImageIndex = imgIdx,
-            categoryImageCount = imgCount
+            categoryImageCount = imgCount,
+            categoryHasVideo = categoryScenes.any { it.visualType == VisualType.VIDEO }
         )
 
         _lastHomeSelection.value = HomeSelectionState(
@@ -480,17 +487,19 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
                 ?: return
             lastOpeningSceneByCategory[current.categoryId] = firstImage.id
             val category = repository.getCategoryById(firstImage.categoryId)
+            val categoryScenes = category?.scenes.orEmpty()
             val (imgIdx, imgCount) = SlideshowNavigator.positionInOrder(orderedImages, firstImage.id)
             val updated = state.copy(
                 currentScene = firstImage,
                 currentCategoryTitle = category?.title ?: state.currentCategoryTitle,
                 currentCategoryIconKey = category?.iconKey ?: state.currentCategoryIconKey,
-                currentCategoryScenes = orderedImages.ifEmpty { category?.scenes.orEmpty() },
+                currentCategoryScenes = buildCombinedCategoryScenes(firstImage.categoryId, orderedImages).ifEmpty { categoryScenes },
                 nextPreloadImageUri = computeNextPreloadUri(firstImage, orderedImages),
                 isFavorite = firstImage.id in _userPrefs.value.favoriteSceneIds,
                 slideshowPlaying = imgCount > 1,
                 categoryImageIndex = imgIdx,
                 categoryImageCount = imgCount,
+                categoryHasVideo = categoryScenes.any { it.visualType == VisualType.VIDEO },
                 isPlaying = true
             )
             recordRecentScene(firstImage.id)
@@ -509,6 +518,70 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
         val nextPlaying = !state.slideshowPlaying
         _uiState.update { it.copy(slideshowPlaying = nextPlaying) }
         restartSlideshowLoopIfActive()
+    }
+
+    fun switchToCategoryVideo() {
+        val state = _uiState.value
+        val current = state.currentScene ?: return
+        val category = repository.getCategoryById(current.categoryId) ?: return
+        val videos = category.scenes.filter { it.visualType == VisualType.VIDEO }
+        if (videos.isEmpty()) return
+
+        val targetVideo = if (current.visualType == VisualType.VIDEO) {
+            val idx = videos.indexOfFirst { it.id == current.id }
+            videos[(idx + 1).mod(videos.size)]
+        } else {
+            videos.first()
+        }
+
+        val orderedImages = activeOrderedImagesForCategory(targetVideo.categoryId)
+        val combinedScenes = buildCombinedCategoryScenes(targetVideo.categoryId, orderedImages)
+        val (imgIdx, imgCount) = SlideshowNavigator.positionInOrder(orderedImages, targetVideo.id)
+        val updated = state.copy(
+            currentScene = targetVideo,
+            currentCategoryTitle = category.title,
+            currentCategoryIconKey = category.iconKey,
+            currentCategoryScenes = combinedScenes.ifEmpty { category.scenes },
+            nextPreloadImageUri = null,
+            isFavorite = targetVideo.id in _userPrefs.value.favoriteSceneIds,
+            slideshowPlaying = false,
+            categoryImageIndex = imgIdx,
+            categoryImageCount = imgCount,
+            categoryHasVideo = true,
+            isPlaying = true,
+            sceneToastText = "${category.title} • ${targetVideo.title}"
+        )
+        recordRecentScene(targetVideo.id)
+        _lastHomeSelection.value = HomeSelectionState(
+            categoryId = targetVideo.categoryId,
+            sceneId = targetVideo.id,
+            isSlideshowCard = false
+        )
+        _uiState.value = updated
+        cancelSlideshowLoop()
+        playerEngine.transitionToVideoPreservingAudio(targetVideo, updated)
+        scheduleToastClear()
+    }
+
+    fun prepareForExternalMusic(toastMessage: String? = null) {
+        _uiState.update { state ->
+            val scene = state.currentScene ?: return@update state
+            val targetMode = ExternalMusicBridge.resolveTargetModeForExternalMusic(scene.hasAmbienceAudio)
+            val updated = state.copy(
+                audioMode = targetMode,
+                ambienceVolume = if (targetMode == AudioMode.AMBIENCE_ONLY) {
+                    state.ambienceVolume.coerceAtLeast(0.2f)
+                } else {
+                    state.ambienceVolume
+                },
+                sceneToastText = toastMessage ?: state.sceneToastText
+            )
+            playerEngine.applyPlaybackAndVolumes(updated)
+            updated
+        }
+        if (toastMessage != null) {
+            scheduleToastClear()
+        }
     }
 
     fun cycleSlideshowInterval() {
@@ -903,11 +976,13 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
             currentScene = target,
             currentCategoryTitle = category?.title ?: _uiState.value.currentCategoryTitle,
             currentCategoryIconKey = category?.iconKey ?: _uiState.value.currentCategoryIconKey,
-            currentCategoryScenes = orderedImages.ifEmpty { category?.scenes ?: _uiState.value.currentCategoryScenes },
+            currentCategoryScenes = buildCombinedCategoryScenes(target.categoryId, orderedImages)
+                .ifEmpty { category?.scenes ?: _uiState.value.currentCategoryScenes },
             nextPreloadImageUri = nextPreload,
             isFavorite = target.id in favIds,
             categoryImageIndex = imgIdx,
             categoryImageCount = imgCount,
+            categoryHasVideo = category?.scenes?.any { it.visualType == VisualType.VIDEO } == true,
             sceneToastText = if (showToast) "${_uiState.value.currentCategoryTitle} • ${target.title}" else null
         )
         _lastHomeSelection.update { prev ->
@@ -928,6 +1003,17 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
         if (showToast) {
             scheduleToastClear()
         }
+    }
+
+    private fun buildCombinedCategoryScenes(
+        categoryId: String,
+        orderedImages: List<SceneItem>
+    ): List<SceneItem> {
+        val videos = repository.getCategoryById(categoryId)
+            ?.scenes
+            ?.filter { it.visualType == VisualType.VIDEO }
+            .orEmpty()
+        return if (videos.isEmpty()) orderedImages else videos + orderedImages
     }
 
     private fun buildAndStoreShuffledOrder(

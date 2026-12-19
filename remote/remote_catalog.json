@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 8,
   "mediaBaseUrl": "https://pub-f8b15cfc24a440bd84259fa4d3efb6e2.r2.dev",
   "categories": [],
   "extraScenes": [
@@ -11,7 +11,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_christmas_01.webp",
       "thumbnailUri": "thumbs/remote_christmas_01.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Şömine & Kış",
       "defaultAmbienceVolume": 0.75,
       "musicTracks": [
@@ -48,7 +48,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_christmas_02.webp",
       "thumbnailUri": "thumbs/remote_christmas_02.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Şömine & Kış",
       "defaultAmbienceVolume": 0.75,
       "musicTracks": [
@@ -85,7 +85,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_christmas_03.webp",
       "thumbnailUri": "thumbs/remote_christmas_03.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Şömine & Kış",
       "defaultAmbienceVolume": 0.75,
       "musicTracks": [
@@ -122,7 +122,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_christmas_04.webp",
       "thumbnailUri": "thumbs/remote_christmas_04.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Şömine & Kış",
       "defaultAmbienceVolume": 0.75,
       "musicTracks": [
@@ -159,7 +159,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_christmas_05.webp",
       "thumbnailUri": "thumbs/remote_christmas_05.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Şömine & Kış",
       "defaultAmbienceVolume": 0.75,
       "musicTracks": [
@@ -196,7 +196,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_christmas_06.webp",
       "thumbnailUri": "thumbs/remote_christmas_06.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Şömine & Kış",
       "defaultAmbienceVolume": 0.75,
       "musicTracks": [
@@ -233,7 +233,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_christmas_07.webp",
       "thumbnailUri": "thumbs/remote_christmas_07.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Şömine & Kış",
       "defaultAmbienceVolume": 0.75,
       "musicTracks": [
@@ -270,7 +270,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_christmas_08.webp",
       "thumbnailUri": "thumbs/remote_christmas_08.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Şömine & Kış",
       "defaultAmbienceVolume": 0.75,
       "musicTracks": [
@@ -307,7 +307,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_christmas_09.webp",
       "thumbnailUri": "thumbs/remote_christmas_09.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Şömine & Kış",
       "defaultAmbienceVolume": 0.75,
       "musicTracks": [
@@ -344,7 +344,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_christmas_10.webp",
       "thumbnailUri": "thumbs/remote_christmas_10.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Şömine & Kış",
       "defaultAmbienceVolume": 0.75,
       "musicTracks": [
@@ -381,7 +381,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_warm_fire_01.webp",
       "thumbnailUri": "thumbs/remote_warm_fire_01.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Ateş Çıtırtısı",
       "defaultAmbienceVolume": 0.8,
       "musicTracks": [
@@ -418,7 +418,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_warm_fire_02.webp",
       "thumbnailUri": "thumbs/remote_warm_fire_02.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Ateş Çıtırtısı",
       "defaultAmbienceVolume": 0.8,
       "musicTracks": [
@@ -455,7 +455,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_warm_fire_03.webp",
       "thumbnailUri": "thumbs/remote_warm_fire_03.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Ateş Çıtırtısı",
       "defaultAmbienceVolume": 0.8,
       "musicTracks": [
@@ -492,7 +492,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_warm_fire_04.webp",
       "thumbnailUri": "thumbs/remote_warm_fire_04.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Ateş Çıtırtısı",
       "defaultAmbienceVolume": 0.8,
       "musicTracks": [
@@ -529,7 +529,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_warm_fire_05.webp",
       "thumbnailUri": "thumbs/remote_warm_fire_05.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Ateş Çıtırtısı",
       "defaultAmbienceVolume": 0.8,
       "musicTracks": [
@@ -566,7 +566,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_warm_fire_06.webp",
       "thumbnailUri": "thumbs/remote_warm_fire_06.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Ateş Çıtırtısı",
       "defaultAmbienceVolume": 0.8,
       "musicTracks": [
@@ -603,7 +603,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_warm_fire_07.webp",
       "thumbnailUri": "thumbs/remote_warm_fire_07.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Ateş Çıtırtısı",
       "defaultAmbienceVolume": 0.8,
       "musicTracks": [
@@ -640,7 +640,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_warm_fire_08.webp",
       "thumbnailUri": "thumbs/remote_warm_fire_08.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Ateş Çıtırtısı",
       "defaultAmbienceVolume": 0.8,
       "musicTracks": [
@@ -677,7 +677,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_warm_fire_09.webp",
       "thumbnailUri": "thumbs/remote_warm_fire_09.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Ateş Çıtırtısı",
       "defaultAmbienceVolume": 0.8,
       "musicTracks": [
@@ -714,7 +714,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_warm_fire_10.webp",
       "thumbnailUri": "thumbs/remote_warm_fire_10.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Ateş Çıtırtısı",
       "defaultAmbienceVolume": 0.8,
       "musicTracks": [
@@ -751,7 +751,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_winter_snow_01.webp",
       "thumbnailUri": "thumbs/remote_winter_snow_01.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.ogg",
       "ambienceLabel": "Kış Rüzgarı",
       "defaultAmbienceVolume": 0.7,
       "musicTracks": [
@@ -783,7 +783,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_winter_snow_02.webp",
       "thumbnailUri": "thumbs/remote_winter_snow_02.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.ogg",
       "ambienceLabel": "Kış Rüzgarı",
       "defaultAmbienceVolume": 0.7,
       "musicTracks": [
@@ -815,7 +815,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_winter_snow_03.webp",
       "thumbnailUri": "thumbs/remote_winter_snow_03.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.ogg",
       "ambienceLabel": "Kış Rüzgarı",
       "defaultAmbienceVolume": 0.7,
       "musicTracks": [
@@ -847,7 +847,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_winter_snow_04.webp",
       "thumbnailUri": "thumbs/remote_winter_snow_04.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.ogg",
       "ambienceLabel": "Kış Rüzgarı",
       "defaultAmbienceVolume": 0.7,
       "musicTracks": [
@@ -879,7 +879,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_winter_snow_05.webp",
       "thumbnailUri": "thumbs/remote_winter_snow_05.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.ogg",
       "ambienceLabel": "Kış Rüzgarı",
       "defaultAmbienceVolume": 0.7,
       "musicTracks": [
@@ -911,7 +911,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_winter_snow_06.webp",
       "thumbnailUri": "thumbs/remote_winter_snow_06.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.ogg",
       "ambienceLabel": "Kış Rüzgarı",
       "defaultAmbienceVolume": 0.7,
       "musicTracks": [
@@ -943,7 +943,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_winter_snow_07.webp",
       "thumbnailUri": "thumbs/remote_winter_snow_07.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.ogg",
       "ambienceLabel": "Kış Rüzgarı",
       "defaultAmbienceVolume": 0.7,
       "musicTracks": [
@@ -975,7 +975,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_winter_snow_08.webp",
       "thumbnailUri": "thumbs/remote_winter_snow_08.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.ogg",
       "ambienceLabel": "Kış Rüzgarı",
       "defaultAmbienceVolume": 0.7,
       "musicTracks": [
@@ -1007,7 +1007,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_winter_snow_09.webp",
       "thumbnailUri": "thumbs/remote_winter_snow_09.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.ogg",
       "ambienceLabel": "Kış Rüzgarı",
       "defaultAmbienceVolume": 0.7,
       "musicTracks": [
@@ -1039,7 +1039,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_winter_snow_10.webp",
       "thumbnailUri": "thumbs/remote_winter_snow_10.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.ogg",
       "ambienceLabel": "Kış Rüzgarı",
       "defaultAmbienceVolume": 0.7,
       "musicTracks": [
@@ -1071,7 +1071,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_sea_summer_01.webp",
       "thumbnailUri": "thumbs/remote_sea_summer_01.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
       "ambienceLabel": "Dalga Sesi",
       "defaultAmbienceVolume": 0.85,
       "musicTracks": [
@@ -1103,7 +1103,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_sea_summer_02.webp",
       "thumbnailUri": "thumbs/remote_sea_summer_02.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
       "ambienceLabel": "Dalga Sesi",
       "defaultAmbienceVolume": 0.85,
       "musicTracks": [
@@ -1135,7 +1135,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_sea_summer_03.webp",
       "thumbnailUri": "thumbs/remote_sea_summer_03.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
       "ambienceLabel": "Dalga Sesi",
       "defaultAmbienceVolume": 0.85,
       "musicTracks": [
@@ -1167,7 +1167,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_sea_summer_04.webp",
       "thumbnailUri": "thumbs/remote_sea_summer_04.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
       "ambienceLabel": "Dalga Sesi",
       "defaultAmbienceVolume": 0.85,
       "musicTracks": [
@@ -1199,7 +1199,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_sea_summer_05.webp",
       "thumbnailUri": "thumbs/remote_sea_summer_05.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
       "ambienceLabel": "Dalga Sesi",
       "defaultAmbienceVolume": 0.85,
       "musicTracks": [
@@ -1231,7 +1231,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_sea_summer_06.webp",
       "thumbnailUri": "thumbs/remote_sea_summer_06.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
       "ambienceLabel": "Dalga Sesi",
       "defaultAmbienceVolume": 0.85,
       "musicTracks": [
@@ -1263,7 +1263,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_sea_summer_07.webp",
       "thumbnailUri": "thumbs/remote_sea_summer_07.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
       "ambienceLabel": "Dalga Sesi",
       "defaultAmbienceVolume": 0.85,
       "musicTracks": [
@@ -1295,7 +1295,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_sea_summer_08.webp",
       "thumbnailUri": "thumbs/remote_sea_summer_08.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
       "ambienceLabel": "Dalga Sesi",
       "defaultAmbienceVolume": 0.85,
       "musicTracks": [
@@ -1327,7 +1327,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_sea_summer_09.webp",
       "thumbnailUri": "thumbs/remote_sea_summer_09.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
       "ambienceLabel": "Dalga Sesi",
       "defaultAmbienceVolume": 0.85,
       "musicTracks": [
@@ -1359,7 +1359,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_sea_summer_10.webp",
       "thumbnailUri": "thumbs/remote_sea_summer_10.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
       "ambienceLabel": "Dalga Sesi",
       "defaultAmbienceVolume": 0.85,
       "musicTracks": [
@@ -1391,7 +1391,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_spring_nature_01.webp",
       "thumbnailUri": "thumbs/remote_spring_nature_01.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_forest.ogg",
       "ambienceLabel": "Orman & Kuşlar",
       "defaultAmbienceVolume": 0.8,
       "musicTracks": [
@@ -1428,7 +1428,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_spring_nature_02.webp",
       "thumbnailUri": "thumbs/remote_spring_nature_02.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_forest.ogg",
       "ambienceLabel": "Orman & Kuşlar",
       "defaultAmbienceVolume": 0.8,
       "musicTracks": [
@@ -1465,7 +1465,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_spring_nature_03.webp",
       "thumbnailUri": "thumbs/remote_spring_nature_03.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_forest.ogg",
       "ambienceLabel": "Orman & Kuşlar",
       "defaultAmbienceVolume": 0.8,
       "musicTracks": [
@@ -1502,7 +1502,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_spring_nature_04.webp",
       "thumbnailUri": "thumbs/remote_spring_nature_04.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_forest.ogg",
       "ambienceLabel": "Orman & Kuşlar",
       "defaultAmbienceVolume": 0.8,
       "musicTracks": [
@@ -1539,7 +1539,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_spring_nature_05.webp",
       "thumbnailUri": "thumbs/remote_spring_nature_05.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_forest.ogg",
       "ambienceLabel": "Orman & Kuşlar",
       "defaultAmbienceVolume": 0.8,
       "musicTracks": [
@@ -1576,7 +1576,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_spring_nature_06.webp",
       "thumbnailUri": "thumbs/remote_spring_nature_06.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_forest.ogg",
       "ambienceLabel": "Orman & Kuşlar",
       "defaultAmbienceVolume": 0.8,
       "musicTracks": [
@@ -1613,7 +1613,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_spring_nature_07.webp",
       "thumbnailUri": "thumbs/remote_spring_nature_07.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_forest.ogg",
       "ambienceLabel": "Orman & Kuşlar",
       "defaultAmbienceVolume": 0.8,
       "musicTracks": [
@@ -1650,7 +1650,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_spring_nature_08.webp",
       "thumbnailUri": "thumbs/remote_spring_nature_08.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_forest.ogg",
       "ambienceLabel": "Orman & Kuşlar",
       "defaultAmbienceVolume": 0.8,
       "musicTracks": [
@@ -1687,7 +1687,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_spring_nature_09.webp",
       "thumbnailUri": "thumbs/remote_spring_nature_09.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_forest.ogg",
       "ambienceLabel": "Orman & Kuşlar",
       "defaultAmbienceVolume": 0.8,
       "musicTracks": [
@@ -1724,7 +1724,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_spring_nature_10.webp",
       "thumbnailUri": "thumbs/remote_spring_nature_10.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_forest.ogg",
       "ambienceLabel": "Orman & Kuşlar",
       "defaultAmbienceVolume": 0.8,
       "musicTracks": [
@@ -1761,7 +1761,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_wine_lounge_01.webp",
       "thumbnailUri": "thumbs/remote_wine_lounge_01.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_rain.ogg",
       "ambienceLabel": "Camda Yağmur",
       "defaultAmbienceVolume": 0.4,
       "musicTracks": [
@@ -1798,7 +1798,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_wine_lounge_02.webp",
       "thumbnailUri": "thumbs/remote_wine_lounge_02.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_rain.ogg",
       "ambienceLabel": "Camda Yağmur",
       "defaultAmbienceVolume": 0.4,
       "musicTracks": [
@@ -1835,7 +1835,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_wine_lounge_03.webp",
       "thumbnailUri": "thumbs/remote_wine_lounge_03.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_rain.ogg",
       "ambienceLabel": "Camda Yağmur",
       "defaultAmbienceVolume": 0.4,
       "musicTracks": [
@@ -1872,7 +1872,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_wine_lounge_04.webp",
       "thumbnailUri": "thumbs/remote_wine_lounge_04.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_rain.ogg",
       "ambienceLabel": "Camda Yağmur",
       "defaultAmbienceVolume": 0.4,
       "musicTracks": [
@@ -1909,7 +1909,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_wine_lounge_05.webp",
       "thumbnailUri": "thumbs/remote_wine_lounge_05.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_rain.ogg",
       "ambienceLabel": "Camda Yağmur",
       "defaultAmbienceVolume": 0.4,
       "musicTracks": [
@@ -1946,7 +1946,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_wine_lounge_06.webp",
       "thumbnailUri": "thumbs/remote_wine_lounge_06.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_rain.ogg",
       "ambienceLabel": "Camda Yağmur",
       "defaultAmbienceVolume": 0.4,
       "musicTracks": [
@@ -1983,7 +1983,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_wine_lounge_07.webp",
       "thumbnailUri": "thumbs/remote_wine_lounge_07.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_rain.ogg",
       "ambienceLabel": "Camda Yağmur",
       "defaultAmbienceVolume": 0.4,
       "musicTracks": [
@@ -2020,7 +2020,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_wine_lounge_08.webp",
       "thumbnailUri": "thumbs/remote_wine_lounge_08.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_rain.ogg",
       "ambienceLabel": "Camda Yağmur",
       "defaultAmbienceVolume": 0.4,
       "musicTracks": [
@@ -2057,7 +2057,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_wine_lounge_09.webp",
       "thumbnailUri": "thumbs/remote_wine_lounge_09.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_rain.ogg",
       "ambienceLabel": "Camda Yağmur",
       "defaultAmbienceVolume": 0.4,
       "musicTracks": [
@@ -2094,7 +2094,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_wine_lounge_10.webp",
       "thumbnailUri": "thumbs/remote_wine_lounge_10.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_rain.ogg",
       "ambienceLabel": "Camda Yağmur",
       "defaultAmbienceVolume": 0.4,
       "musicTracks": [
@@ -2131,7 +2131,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_romantic_01.webp",
       "thumbnailUri": "thumbs/remote_romantic_01.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.ogg",
       "ambienceLabel": "Sakin Gece",
       "defaultAmbienceVolume": 0.35,
       "musicTracks": [
@@ -2168,7 +2168,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_romantic_02.webp",
       "thumbnailUri": "thumbs/remote_romantic_02.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.ogg",
       "ambienceLabel": "Sakin Gece",
       "defaultAmbienceVolume": 0.35,
       "musicTracks": [
@@ -2205,7 +2205,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_romantic_03.webp",
       "thumbnailUri": "thumbs/remote_romantic_03.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.ogg",
       "ambienceLabel": "Sakin Gece",
       "defaultAmbienceVolume": 0.35,
       "musicTracks": [
@@ -2242,7 +2242,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_romantic_04.webp",
       "thumbnailUri": "thumbs/remote_romantic_04.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.ogg",
       "ambienceLabel": "Sakin Gece",
       "defaultAmbienceVolume": 0.35,
       "musicTracks": [
@@ -2279,7 +2279,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_romantic_05.webp",
       "thumbnailUri": "thumbs/remote_romantic_05.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.ogg",
       "ambienceLabel": "Sakin Gece",
       "defaultAmbienceVolume": 0.35,
       "musicTracks": [
@@ -2316,7 +2316,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_romantic_06.webp",
       "thumbnailUri": "thumbs/remote_romantic_06.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.ogg",
       "ambienceLabel": "Sakin Gece",
       "defaultAmbienceVolume": 0.35,
       "musicTracks": [
@@ -2353,7 +2353,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_romantic_07.webp",
       "thumbnailUri": "thumbs/remote_romantic_07.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.ogg",
       "ambienceLabel": "Sakin Gece",
       "defaultAmbienceVolume": 0.35,
       "musicTracks": [
@@ -2390,7 +2390,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_romantic_08.webp",
       "thumbnailUri": "thumbs/remote_romantic_08.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.ogg",
       "ambienceLabel": "Sakin Gece",
       "defaultAmbienceVolume": 0.35,
       "musicTracks": [
@@ -2427,7 +2427,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_romantic_09.webp",
       "thumbnailUri": "thumbs/remote_romantic_09.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.ogg",
       "ambienceLabel": "Sakin Gece",
       "defaultAmbienceVolume": 0.35,
       "musicTracks": [
@@ -2464,7 +2464,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_romantic_10.webp",
       "thumbnailUri": "thumbs/remote_romantic_10.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.ogg",
       "ambienceLabel": "Sakin Gece",
       "defaultAmbienceVolume": 0.35,
       "musicTracks": [
@@ -2871,7 +2871,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_fantasy_realms_01.webp",
       "thumbnailUri": "thumbs/remote_fantasy_realms_01.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Gökyüzü Esintisi",
       "defaultAmbienceVolume": 0.55,
       "musicTracks": [
@@ -2908,7 +2908,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_fantasy_realms_02.webp",
       "thumbnailUri": "thumbs/remote_fantasy_realms_02.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Gökyüzü Esintisi",
       "defaultAmbienceVolume": 0.55,
       "musicTracks": [
@@ -2945,7 +2945,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_fantasy_realms_03.webp",
       "thumbnailUri": "thumbs/remote_fantasy_realms_03.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Gökyüzü Esintisi",
       "defaultAmbienceVolume": 0.55,
       "musicTracks": [
@@ -2982,7 +2982,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_fantasy_realms_04.webp",
       "thumbnailUri": "thumbs/remote_fantasy_realms_04.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Gökyüzü Esintisi",
       "defaultAmbienceVolume": 0.55,
       "musicTracks": [
@@ -3019,7 +3019,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_fantasy_realms_05.webp",
       "thumbnailUri": "thumbs/remote_fantasy_realms_05.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Gökyüzü Esintisi",
       "defaultAmbienceVolume": 0.55,
       "musicTracks": [
@@ -3056,7 +3056,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_fantasy_realms_06.webp",
       "thumbnailUri": "thumbs/remote_fantasy_realms_06.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Gökyüzü Esintisi",
       "defaultAmbienceVolume": 0.55,
       "musicTracks": [
@@ -3093,7 +3093,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_fantasy_realms_07.webp",
       "thumbnailUri": "thumbs/remote_fantasy_realms_07.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Gökyüzü Esintisi",
       "defaultAmbienceVolume": 0.55,
       "musicTracks": [
@@ -3130,7 +3130,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_fantasy_realms_08.webp",
       "thumbnailUri": "thumbs/remote_fantasy_realms_08.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Gökyüzü Esintisi",
       "defaultAmbienceVolume": 0.55,
       "musicTracks": [
@@ -3167,7 +3167,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_fantasy_realms_09.webp",
       "thumbnailUri": "thumbs/remote_fantasy_realms_09.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Gökyüzü Esintisi",
       "defaultAmbienceVolume": 0.55,
       "musicTracks": [
@@ -3204,7 +3204,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_fantasy_realms_10.webp",
       "thumbnailUri": "thumbs/remote_fantasy_realms_10.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Gökyüzü Esintisi",
       "defaultAmbienceVolume": 0.55,
       "musicTracks": [
@@ -3241,7 +3241,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_cute_animals_01.webp",
       "thumbnailUri": "thumbs/remote_cute_animals_01.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Sıcak Ortam",
       "defaultAmbienceVolume": 0.55,
       "musicTracks": [
@@ -3278,7 +3278,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_cute_animals_02.webp",
       "thumbnailUri": "thumbs/remote_cute_animals_02.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Sıcak Ortam",
       "defaultAmbienceVolume": 0.55,
       "musicTracks": [
@@ -3315,7 +3315,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_cute_animals_03.webp",
       "thumbnailUri": "thumbs/remote_cute_animals_03.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Sıcak Ortam",
       "defaultAmbienceVolume": 0.55,
       "musicTracks": [
@@ -3352,7 +3352,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_cute_animals_04.webp",
       "thumbnailUri": "thumbs/remote_cute_animals_04.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Sıcak Ortam",
       "defaultAmbienceVolume": 0.55,
       "musicTracks": [
@@ -3389,7 +3389,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_cute_animals_05.webp",
       "thumbnailUri": "thumbs/remote_cute_animals_05.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Sıcak Ortam",
       "defaultAmbienceVolume": 0.55,
       "musicTracks": [
@@ -3426,7 +3426,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_cute_animals_06.webp",
       "thumbnailUri": "thumbs/remote_cute_animals_06.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Sıcak Ortam",
       "defaultAmbienceVolume": 0.55,
       "musicTracks": [
@@ -3463,7 +3463,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_cute_animals_07.webp",
       "thumbnailUri": "thumbs/remote_cute_animals_07.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Sıcak Ortam",
       "defaultAmbienceVolume": 0.55,
       "musicTracks": [
@@ -3500,7 +3500,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_cute_animals_08.webp",
       "thumbnailUri": "thumbs/remote_cute_animals_08.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Sıcak Ortam",
       "defaultAmbienceVolume": 0.55,
       "musicTracks": [
@@ -3537,7 +3537,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_cute_animals_09.webp",
       "thumbnailUri": "thumbs/remote_cute_animals_09.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Sıcak Ortam",
       "defaultAmbienceVolume": 0.55,
       "musicTracks": [
@@ -3574,7 +3574,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_cute_animals_10.webp",
       "thumbnailUri": "thumbs/remote_cute_animals_10.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Sıcak Ortam",
       "defaultAmbienceVolume": 0.55,
       "musicTracks": [
@@ -3611,7 +3611,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_wild_predators_01.webp",
       "thumbnailUri": "thumbs/remote_wild_predators_01.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Vahşi Rüzgar",
       "defaultAmbienceVolume": 0.6,
       "musicTracks": [
@@ -3648,7 +3648,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_wild_predators_02.webp",
       "thumbnailUri": "thumbs/remote_wild_predators_02.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Vahşi Rüzgar",
       "defaultAmbienceVolume": 0.6,
       "musicTracks": [
@@ -3685,7 +3685,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_wild_predators_03.webp",
       "thumbnailUri": "thumbs/remote_wild_predators_03.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Vahşi Rüzgar",
       "defaultAmbienceVolume": 0.6,
       "musicTracks": [
@@ -3722,7 +3722,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_wild_predators_04.webp",
       "thumbnailUri": "thumbs/remote_wild_predators_04.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Vahşi Rüzgar",
       "defaultAmbienceVolume": 0.6,
       "musicTracks": [
@@ -3759,7 +3759,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_wild_predators_05.webp",
       "thumbnailUri": "thumbs/remote_wild_predators_05.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Vahşi Rüzgar",
       "defaultAmbienceVolume": 0.6,
       "musicTracks": [
@@ -3796,7 +3796,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_wild_predators_06.webp",
       "thumbnailUri": "thumbs/remote_wild_predators_06.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Vahşi Rüzgar",
       "defaultAmbienceVolume": 0.6,
       "musicTracks": [
@@ -3833,7 +3833,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_wild_predators_07.webp",
       "thumbnailUri": "thumbs/remote_wild_predators_07.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Vahşi Rüzgar",
       "defaultAmbienceVolume": 0.6,
       "musicTracks": [
@@ -3870,7 +3870,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_wild_predators_08.webp",
       "thumbnailUri": "thumbs/remote_wild_predators_08.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Vahşi Rüzgar",
       "defaultAmbienceVolume": 0.6,
       "musicTracks": [
@@ -3907,7 +3907,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_wild_predators_09.webp",
       "thumbnailUri": "thumbs/remote_wild_predators_09.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Vahşi Rüzgar",
       "defaultAmbienceVolume": 0.6,
       "musicTracks": [
@@ -3944,7 +3944,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_wild_predators_10.webp",
       "thumbnailUri": "thumbs/remote_wild_predators_10.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Vahşi Rüzgar",
       "defaultAmbienceVolume": 0.6,
       "musicTracks": [
@@ -3981,7 +3981,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_birds_of_prey_01.webp",
       "thumbnailUri": "thumbs/remote_birds_of_prey_01.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Zirve Rüzgarı",
       "defaultAmbienceVolume": 0.65,
       "musicTracks": [
@@ -4018,7 +4018,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_birds_of_prey_02.webp",
       "thumbnailUri": "thumbs/remote_birds_of_prey_02.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Zirve Rüzgarı",
       "defaultAmbienceVolume": 0.65,
       "musicTracks": [
@@ -4055,7 +4055,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_birds_of_prey_03.webp",
       "thumbnailUri": "thumbs/remote_birds_of_prey_03.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Zirve Rüzgarı",
       "defaultAmbienceVolume": 0.65,
       "musicTracks": [
@@ -4092,7 +4092,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_birds_of_prey_04.webp",
       "thumbnailUri": "thumbs/remote_birds_of_prey_04.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Zirve Rüzgarı",
       "defaultAmbienceVolume": 0.65,
       "musicTracks": [
@@ -4129,7 +4129,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_birds_of_prey_05.webp",
       "thumbnailUri": "thumbs/remote_birds_of_prey_05.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Zirve Rüzgarı",
       "defaultAmbienceVolume": 0.65,
       "musicTracks": [
@@ -4166,7 +4166,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_birds_of_prey_06.webp",
       "thumbnailUri": "thumbs/remote_birds_of_prey_06.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Zirve Rüzgarı",
       "defaultAmbienceVolume": 0.65,
       "musicTracks": [
@@ -4203,7 +4203,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_birds_of_prey_07.webp",
       "thumbnailUri": "thumbs/remote_birds_of_prey_07.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Zirve Rüzgarı",
       "defaultAmbienceVolume": 0.65,
       "musicTracks": [
@@ -4240,7 +4240,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_birds_of_prey_08.webp",
       "thumbnailUri": "thumbs/remote_birds_of_prey_08.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Zirve Rüzgarı",
       "defaultAmbienceVolume": 0.65,
       "musicTracks": [
@@ -4277,7 +4277,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_birds_of_prey_09.webp",
       "thumbnailUri": "thumbs/remote_birds_of_prey_09.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Zirve Rüzgarı",
       "defaultAmbienceVolume": 0.65,
       "musicTracks": [
@@ -4314,7 +4314,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_birds_of_prey_10.webp",
       "thumbnailUri": "thumbs/remote_birds_of_prey_10.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Zirve Rüzgarı",
       "defaultAmbienceVolume": 0.65,
       "musicTracks": [
@@ -4351,7 +4351,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_cute_birds_01.webp",
       "thumbnailUri": "thumbs/remote_cute_birds_01.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_forest.ogg",
       "ambienceLabel": "Kuş Sesleri",
       "defaultAmbienceVolume": 0.85,
       "musicTracks": [
@@ -4388,7 +4388,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_cute_birds_02.webp",
       "thumbnailUri": "thumbs/remote_cute_birds_02.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_forest.ogg",
       "ambienceLabel": "Kuş Sesleri",
       "defaultAmbienceVolume": 0.85,
       "musicTracks": [
@@ -4425,7 +4425,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_cute_birds_03.webp",
       "thumbnailUri": "thumbs/remote_cute_birds_03.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_forest.ogg",
       "ambienceLabel": "Kuş Sesleri",
       "defaultAmbienceVolume": 0.85,
       "musicTracks": [
@@ -4462,7 +4462,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_cute_birds_04.webp",
       "thumbnailUri": "thumbs/remote_cute_birds_04.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_forest.ogg",
       "ambienceLabel": "Kuş Sesleri",
       "defaultAmbienceVolume": 0.85,
       "musicTracks": [
@@ -4499,7 +4499,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_cute_birds_05.webp",
       "thumbnailUri": "thumbs/remote_cute_birds_05.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_forest.ogg",
       "ambienceLabel": "Kuş Sesleri",
       "defaultAmbienceVolume": 0.85,
       "musicTracks": [
@@ -4536,7 +4536,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_cute_birds_06.webp",
       "thumbnailUri": "thumbs/remote_cute_birds_06.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_forest.ogg",
       "ambienceLabel": "Kuş Sesleri",
       "defaultAmbienceVolume": 0.85,
       "musicTracks": [
@@ -4573,7 +4573,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_cute_birds_07.webp",
       "thumbnailUri": "thumbs/remote_cute_birds_07.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_forest.ogg",
       "ambienceLabel": "Kuş Sesleri",
       "defaultAmbienceVolume": 0.85,
       "musicTracks": [
@@ -4610,7 +4610,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_cute_birds_08.webp",
       "thumbnailUri": "thumbs/remote_cute_birds_08.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_forest.ogg",
       "ambienceLabel": "Kuş Sesleri",
       "defaultAmbienceVolume": 0.85,
       "musicTracks": [
@@ -4647,7 +4647,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_cute_birds_09.webp",
       "thumbnailUri": "thumbs/remote_cute_birds_09.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_forest.ogg",
       "ambienceLabel": "Kuş Sesleri",
       "defaultAmbienceVolume": 0.85,
       "musicTracks": [
@@ -4684,7 +4684,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_cute_birds_10.webp",
       "thumbnailUri": "thumbs/remote_cute_birds_10.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_forest.ogg",
       "ambienceLabel": "Kuş Sesleri",
       "defaultAmbienceVolume": 0.85,
       "musicTracks": [
@@ -4721,7 +4721,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_landscapes_01.webp",
       "thumbnailUri": "thumbs/remote_landscapes_01.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.ogg",
       "ambienceLabel": "Şelale & Dere",
       "defaultAmbienceVolume": 0.7,
       "musicTracks": [
@@ -4758,7 +4758,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_landscapes_02.webp",
       "thumbnailUri": "thumbs/remote_landscapes_02.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.ogg",
       "ambienceLabel": "Şelale & Dere",
       "defaultAmbienceVolume": 0.7,
       "musicTracks": [
@@ -4795,7 +4795,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_landscapes_03.webp",
       "thumbnailUri": "thumbs/remote_landscapes_03.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.ogg",
       "ambienceLabel": "Şelale & Dere",
       "defaultAmbienceVolume": 0.7,
       "musicTracks": [
@@ -4832,7 +4832,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_landscapes_04.webp",
       "thumbnailUri": "thumbs/remote_landscapes_04.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.ogg",
       "ambienceLabel": "Şelale & Dere",
       "defaultAmbienceVolume": 0.7,
       "musicTracks": [
@@ -4869,7 +4869,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_landscapes_05.webp",
       "thumbnailUri": "thumbs/remote_landscapes_05.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.ogg",
       "ambienceLabel": "Şelale & Dere",
       "defaultAmbienceVolume": 0.7,
       "musicTracks": [
@@ -4906,7 +4906,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_landscapes_06.webp",
       "thumbnailUri": "thumbs/remote_landscapes_06.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.ogg",
       "ambienceLabel": "Şelale & Dere",
       "defaultAmbienceVolume": 0.7,
       "musicTracks": [
@@ -4943,7 +4943,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_landscapes_07.webp",
       "thumbnailUri": "thumbs/remote_landscapes_07.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.ogg",
       "ambienceLabel": "Şelale & Dere",
       "defaultAmbienceVolume": 0.7,
       "musicTracks": [
@@ -4980,7 +4980,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_landscapes_08.webp",
       "thumbnailUri": "thumbs/remote_landscapes_08.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.ogg",
       "ambienceLabel": "Şelale & Dere",
       "defaultAmbienceVolume": 0.7,
       "musicTracks": [
@@ -5017,7 +5017,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_landscapes_09.webp",
       "thumbnailUri": "thumbs/remote_landscapes_09.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.ogg",
       "ambienceLabel": "Şelale & Dere",
       "defaultAmbienceVolume": 0.7,
       "musicTracks": [
@@ -5054,7 +5054,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_landscapes_10.webp",
       "thumbnailUri": "thumbs/remote_landscapes_10.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.ogg",
       "ambienceLabel": "Şelale & Dere",
       "defaultAmbienceVolume": 0.7,
       "musicTracks": [
@@ -5091,7 +5091,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_space_01.webp",
       "thumbnailUri": "thumbs/remote_space_01.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
       "ambienceLabel": "Kozmik Derinlik",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -5128,7 +5128,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_space_02.webp",
       "thumbnailUri": "thumbs/remote_space_02.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
       "ambienceLabel": "Kozmik Derinlik",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -5165,7 +5165,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_space_03.webp",
       "thumbnailUri": "thumbs/remote_space_03.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
       "ambienceLabel": "Kozmik Derinlik",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -5202,7 +5202,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_space_04.webp",
       "thumbnailUri": "thumbs/remote_space_04.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
       "ambienceLabel": "Kozmik Derinlik",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -5239,7 +5239,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_space_05.webp",
       "thumbnailUri": "thumbs/remote_space_05.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
       "ambienceLabel": "Kozmik Derinlik",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -5276,7 +5276,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_space_06.webp",
       "thumbnailUri": "thumbs/remote_space_06.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
       "ambienceLabel": "Kozmik Derinlik",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -5313,7 +5313,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_space_07.webp",
       "thumbnailUri": "thumbs/remote_space_07.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
       "ambienceLabel": "Kozmik Derinlik",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -5350,7 +5350,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_space_08.webp",
       "thumbnailUri": "thumbs/remote_space_08.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
       "ambienceLabel": "Kozmik Derinlik",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -5387,7 +5387,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_space_09.webp",
       "thumbnailUri": "thumbs/remote_space_09.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
       "ambienceLabel": "Kozmik Derinlik",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -5424,7 +5424,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_space_10.webp",
       "thumbnailUri": "thumbs/remote_space_10.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
       "ambienceLabel": "Kozmik Derinlik",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -5461,7 +5461,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_volcano_01.webp",
       "thumbnailUri": "thumbs/remote_volcano_01.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Lav & Ateş",
       "defaultAmbienceVolume": 0.8,
       "musicTracks": [
@@ -5498,7 +5498,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_volcano_02.webp",
       "thumbnailUri": "thumbs/remote_volcano_02.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Lav & Ateş",
       "defaultAmbienceVolume": 0.8,
       "musicTracks": [
@@ -5535,7 +5535,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_volcano_03.webp",
       "thumbnailUri": "thumbs/remote_volcano_03.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Lav & Ateş",
       "defaultAmbienceVolume": 0.8,
       "musicTracks": [
@@ -5572,7 +5572,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_volcano_04.webp",
       "thumbnailUri": "thumbs/remote_volcano_04.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Lav & Ateş",
       "defaultAmbienceVolume": 0.8,
       "musicTracks": [
@@ -5609,7 +5609,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_volcano_05.webp",
       "thumbnailUri": "thumbs/remote_volcano_05.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Lav & Ateş",
       "defaultAmbienceVolume": 0.8,
       "musicTracks": [
@@ -5646,7 +5646,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_volcano_06.webp",
       "thumbnailUri": "thumbs/remote_volcano_06.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Lav & Ateş",
       "defaultAmbienceVolume": 0.8,
       "musicTracks": [
@@ -5683,7 +5683,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_volcano_07.webp",
       "thumbnailUri": "thumbs/remote_volcano_07.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Lav & Ateş",
       "defaultAmbienceVolume": 0.8,
       "musicTracks": [
@@ -5720,7 +5720,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_volcano_08.webp",
       "thumbnailUri": "thumbs/remote_volcano_08.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Lav & Ateş",
       "defaultAmbienceVolume": 0.8,
       "musicTracks": [
@@ -5757,7 +5757,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_volcano_09.webp",
       "thumbnailUri": "thumbs/remote_volcano_09.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Lav & Ateş",
       "defaultAmbienceVolume": 0.8,
       "musicTracks": [
@@ -5794,7 +5794,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/remote_volcano_10.webp",
       "thumbnailUri": "thumbs/remote_volcano_10.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
       "ambienceLabel": "Lav & Ateş",
       "defaultAmbienceVolume": 0.8,
       "musicTracks": [
@@ -5831,7 +5831,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/sunset_remote_11.webp",
       "thumbnailUri": "thumbs/sunset_remote_11.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
       "ambienceLabel": "Kumsal Dalgaları",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -5868,7 +5868,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/sunset_remote_12.webp",
       "thumbnailUri": "thumbs/sunset_remote_12.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
       "ambienceLabel": "Kumsal Dalgaları",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -5905,7 +5905,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/sunset_remote_13.webp",
       "thumbnailUri": "thumbs/sunset_remote_13.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
       "ambienceLabel": "Kumsal Dalgaları",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -5942,7 +5942,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/sunset_remote_14.webp",
       "thumbnailUri": "thumbs/sunset_remote_14.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
       "ambienceLabel": "Kumsal Dalgaları",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -5979,7 +5979,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/sunset_remote_15.webp",
       "thumbnailUri": "thumbs/sunset_remote_15.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
       "ambienceLabel": "Kumsal Dalgaları",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -6016,7 +6016,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/sunset_remote_16.webp",
       "thumbnailUri": "thumbs/sunset_remote_16.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
       "ambienceLabel": "Kumsal Dalgaları",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -6053,7 +6053,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/sunset_remote_17.webp",
       "thumbnailUri": "thumbs/sunset_remote_17.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
       "ambienceLabel": "Kumsal Dalgaları",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -6090,7 +6090,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/sunset_remote_18.webp",
       "thumbnailUri": "thumbs/sunset_remote_18.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
       "ambienceLabel": "Kumsal Dalgaları",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -6127,7 +6127,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/sunset_remote_19.webp",
       "thumbnailUri": "thumbs/sunset_remote_19.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
       "ambienceLabel": "Kumsal Dalgaları",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -6164,7 +6164,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/sunset_remote_20.webp",
       "thumbnailUri": "thumbs/sunset_remote_20.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
       "ambienceLabel": "Kumsal Dalgaları",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -6201,7 +6201,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/clouds_remote_11.webp",
       "thumbnailUri": "thumbs/clouds_remote_11.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Gökyüzü Esintisi",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -6238,7 +6238,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/clouds_remote_12.webp",
       "thumbnailUri": "thumbs/clouds_remote_12.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Gökyüzü Esintisi",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -6275,7 +6275,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/clouds_remote_13.webp",
       "thumbnailUri": "thumbs/clouds_remote_13.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Gökyüzü Esintisi",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -6312,7 +6312,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/clouds_remote_14.webp",
       "thumbnailUri": "thumbs/clouds_remote_14.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Gökyüzü Esintisi",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -6349,7 +6349,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/clouds_remote_15.webp",
       "thumbnailUri": "thumbs/clouds_remote_15.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Gökyüzü Esintisi",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -6386,7 +6386,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/clouds_remote_16.webp",
       "thumbnailUri": "thumbs/clouds_remote_16.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Gökyüzü Esintisi",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -6423,7 +6423,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/clouds_remote_17.webp",
       "thumbnailUri": "thumbs/clouds_remote_17.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Gökyüzü Esintisi",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -6460,7 +6460,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/clouds_remote_18.webp",
       "thumbnailUri": "thumbs/clouds_remote_18.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Gökyüzü Esintisi",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -6497,7 +6497,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/clouds_remote_19.webp",
       "thumbnailUri": "thumbs/clouds_remote_19.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Gökyüzü Esintisi",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -6534,7 +6534,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/clouds_remote_20.webp",
       "thumbnailUri": "thumbs/clouds_remote_20.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Gökyüzü Esintisi",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -6571,7 +6571,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/mountains_remote_11.webp",
       "thumbnailUri": "thumbs/mountains_remote_11.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Zirve Rüzgarı",
       "defaultAmbienceVolume": 0.55,
       "musicTracks": [
@@ -6608,7 +6608,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/mountains_remote_12.webp",
       "thumbnailUri": "thumbs/mountains_remote_12.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Zirve Rüzgarı",
       "defaultAmbienceVolume": 0.55,
       "musicTracks": [
@@ -6645,7 +6645,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/mountains_remote_13.webp",
       "thumbnailUri": "thumbs/mountains_remote_13.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Zirve Rüzgarı",
       "defaultAmbienceVolume": 0.55,
       "musicTracks": [
@@ -6682,7 +6682,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/mountains_remote_14.webp",
       "thumbnailUri": "thumbs/mountains_remote_14.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Zirve Rüzgarı",
       "defaultAmbienceVolume": 0.55,
       "musicTracks": [
@@ -6719,7 +6719,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/mountains_remote_15.webp",
       "thumbnailUri": "thumbs/mountains_remote_15.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Zirve Rüzgarı",
       "defaultAmbienceVolume": 0.55,
       "musicTracks": [
@@ -6756,7 +6756,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/mountains_remote_16.webp",
       "thumbnailUri": "thumbs/mountains_remote_16.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Zirve Rüzgarı",
       "defaultAmbienceVolume": 0.55,
       "musicTracks": [
@@ -6793,7 +6793,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/mountains_remote_17.webp",
       "thumbnailUri": "thumbs/mountains_remote_17.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Zirve Rüzgarı",
       "defaultAmbienceVolume": 0.55,
       "musicTracks": [
@@ -6830,7 +6830,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/mountains_remote_18.webp",
       "thumbnailUri": "thumbs/mountains_remote_18.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Zirve Rüzgarı",
       "defaultAmbienceVolume": 0.55,
       "musicTracks": [
@@ -6867,7 +6867,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/mountains_remote_19.webp",
       "thumbnailUri": "thumbs/mountains_remote_19.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Zirve Rüzgarı",
       "defaultAmbienceVolume": 0.55,
       "musicTracks": [
@@ -6904,7 +6904,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/mountains_remote_20.webp",
       "thumbnailUri": "thumbs/mountains_remote_20.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
       "ambienceLabel": "Zirve Rüzgarı",
       "defaultAmbienceVolume": 0.55,
       "musicTracks": [
@@ -6941,7 +6941,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/solar_system_remote_11.webp",
       "thumbnailUri": "thumbs/solar_system_remote_11.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
       "ambienceLabel": "Kozmik Derinlik",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -6978,7 +6978,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/solar_system_remote_12.webp",
       "thumbnailUri": "thumbs/solar_system_remote_12.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
       "ambienceLabel": "Kozmik Derinlik",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -7015,7 +7015,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/solar_system_remote_13.webp",
       "thumbnailUri": "thumbs/solar_system_remote_13.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
       "ambienceLabel": "Kozmik Derinlik",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -7052,7 +7052,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/solar_system_remote_14.webp",
       "thumbnailUri": "thumbs/solar_system_remote_14.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
       "ambienceLabel": "Kozmik Derinlik",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -7089,7 +7089,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/solar_system_remote_15.webp",
       "thumbnailUri": "thumbs/solar_system_remote_15.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
       "ambienceLabel": "Kozmik Derinlik",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -7126,7 +7126,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/solar_system_remote_16.webp",
       "thumbnailUri": "thumbs/solar_system_remote_16.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
       "ambienceLabel": "Kozmik Derinlik",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -7163,7 +7163,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/solar_system_remote_17.webp",
       "thumbnailUri": "thumbs/solar_system_remote_17.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
       "ambienceLabel": "Kozmik Derinlik",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -7200,7 +7200,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/solar_system_remote_18.webp",
       "thumbnailUri": "thumbs/solar_system_remote_18.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
       "ambienceLabel": "Kozmik Derinlik",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -7237,7 +7237,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/solar_system_remote_19.webp",
       "thumbnailUri": "thumbs/solar_system_remote_19.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
       "ambienceLabel": "Kozmik Derinlik",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -7274,7 +7274,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/solar_system_remote_20.webp",
       "thumbnailUri": "thumbs/solar_system_remote_20.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
       "ambienceLabel": "Kozmik Derinlik",
       "defaultAmbienceVolume": 0.45,
       "musicTracks": [
@@ -7311,7 +7311,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/rain_remote_11.webp",
       "thumbnailUri": "thumbs/rain_remote_11.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_rain.ogg",
       "ambienceLabel": "Camda Yağmur",
       "defaultAmbienceVolume": 0.85,
       "musicTracks": [
@@ -7353,7 +7353,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/rain_remote_12.webp",
       "thumbnailUri": "thumbs/rain_remote_12.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_rain.ogg",
       "ambienceLabel": "Camda Yağmur",
       "defaultAmbienceVolume": 0.85,
       "musicTracks": [
@@ -7395,7 +7395,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/rain_remote_13.webp",
       "thumbnailUri": "thumbs/rain_remote_13.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_rain.ogg",
       "ambienceLabel": "Camda Yağmur",
       "defaultAmbienceVolume": 0.85,
       "musicTracks": [
@@ -7437,7 +7437,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/rain_remote_14.webp",
       "thumbnailUri": "thumbs/rain_remote_14.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_thunder_rain.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_thunder_rain.ogg",
       "ambienceLabel": "Yağmur & Gök Gürültüsü",
       "defaultAmbienceVolume": 0.85,
       "musicTracks": [
@@ -7479,7 +7479,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/rain_remote_15.webp",
       "thumbnailUri": "thumbs/rain_remote_15.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_rain.ogg",
       "ambienceLabel": "Camda Yağmur",
       "defaultAmbienceVolume": 0.85,
       "musicTracks": [
@@ -7521,7 +7521,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/rain_remote_16.webp",
       "thumbnailUri": "thumbs/rain_remote_16.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_thunder_rain.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_thunder_rain.ogg",
       "ambienceLabel": "Yağmur & Gök Gürültüsü",
       "defaultAmbienceVolume": 0.85,
       "musicTracks": [
@@ -7563,7 +7563,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/rain_remote_17.webp",
       "thumbnailUri": "thumbs/rain_remote_17.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_thunder_rain.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_thunder_rain.ogg",
       "ambienceLabel": "Yağmur & Gök Gürültüsü",
       "defaultAmbienceVolume": 0.85,
       "musicTracks": [
@@ -7605,7 +7605,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/rain_remote_18.webp",
       "thumbnailUri": "thumbs/rain_remote_18.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_rain.ogg",
       "ambienceLabel": "Camda Yağmur",
       "defaultAmbienceVolume": 0.85,
       "musicTracks": [
@@ -7647,7 +7647,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/rain_remote_19.webp",
       "thumbnailUri": "thumbs/rain_remote_19.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_rain.ogg",
       "ambienceLabel": "Camda Yağmur",
       "defaultAmbienceVolume": 0.85,
       "musicTracks": [
@@ -7689,7 +7689,7 @@
       "visualType": "IMAGE",
       "visualUri": "images/rain_remote_20.webp",
       "thumbnailUri": "thumbs/rain_remote_20.webp",
-      "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+      "ambienceAudioUri": "asset:///media/audio/ambience_rain.ogg",
       "ambienceLabel": "Camda Yağmur",
       "defaultAmbienceVolume": 0.85,
       "musicTracks": [
@@ -7720,6 +7720,79 @@
         "en": [
           "Calm Misty Window Rain",
           "Minimalist grey glass softly streaked with calm falling raindrops"
+        ]
+      }
+    },
+    {
+      "categoryId": "warm_fire",
+      "id": "warm_fire_video_01",
+      "title": "Canlı Şömine Alevi",
+      "subtitle": "Kesintisiz yanan odun ateşi ve sıcak şömine atmosferi",
+      "visualType": "VIDEO",
+      "visualUri": "videos/warm_fire_video_01.mp4",
+      "thumbnailUri": "thumbs/warm_fire_video_01.webp",
+      "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
+      "ambienceLabel": "Ateş Çıtırtısı",
+      "defaultAmbienceVolume": 0.85,
+      "musicTracks": [
+        {
+          "id": "warm_piano",
+          "title": "Sıcak Piyano",
+          "assetUri": "asset:///media/audio/music_warm_piano.m4a"
+        },
+        {
+          "id": "wine_lounge_m",
+          "title": "Akşam Cazı",
+          "assetUri": "asset:///media/audio/music_wine_lounge.m4a"
+        }
+      ],
+      "defaultMusicVolume": 0.45,
+      "defaultAudioMode": "BOTH",
+      "accentHex": "#FF9A4A",
+      "translations": {
+        "tr": [
+          "Canlı Şömine Alevi",
+          "Kesintisiz yanan odun ateşi ve sıcak şömine atmosferi"
+        ],
+        "en": [
+          "Live Crackling Fireplace",
+          "Seamless looping wood flames and warm cozy hearth glow"
+        ],
+        "de": [
+          "Live-Kaminfeuer",
+          "Nahtlos loderndes Holzfeuer und gemütliche Kaminwärme"
+        ],
+        "es": [
+          "Chimenea en Vivo",
+          "Llamas de leña en bucle continuo y cálido ambiente"
+        ],
+        "fr": [
+          "Feu de Cheminée en Direct",
+          "Flammes de bois en boucle infinie et douce chaleur"
+        ],
+        "pt": [
+          "Lareira ao Vivo",
+          "Chamas contínuas de lenha e clima aconchegante"
+        ],
+        "ru": [
+          "Живой камин",
+          "Бесшовный огонь в камине и тёплая атмосфера"
+        ],
+        "ar": [
+          "موقد نار حي",
+          "لهب حطب متواصل وأجواء دافئة ومريحة"
+        ],
+        "hi": [
+          "लाइव चिमनी की आग",
+          "लगातार जलती लकड़ी की लपटें और आरामदायक गर्माहट"
+        ],
+        "zh": [
+          "实时壁炉火焰",
+          "无缝循环燃烧的木柴火焰与温暖氛围"
+        ],
+        "ja": [
+          "ライブ暖炉の炎",
+          "シームレスに揺らめく薪の炎と温かなひととき"
         ]
       }
     }

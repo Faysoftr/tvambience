@@ -73,6 +73,7 @@ import com.faysoft.tvambience.data.model.AudioMode
 import com.faysoft.tvambience.data.model.SceneItem
 import com.faysoft.tvambience.data.model.VisualType
 import com.faysoft.tvambience.data.preferences.ClockStyle
+import com.faysoft.tvambience.player.ExternalMusicApp
 import com.faysoft.tvambience.player.PlayerUiState
 import com.faysoft.tvambience.ui.components.requestFocusSafely
 import com.faysoft.tvambience.ui.components.themeNeonGlassSurface
@@ -95,11 +96,14 @@ fun PlayerScreen(
     onSelectScene: (SceneItem) -> Unit,
     onTogglePlayPause: () -> Unit,
     onToggleSlideshow: () -> Unit,
+    onSwitchToVideo: () -> Unit,
     onCycleSlideshowInterval: () -> Unit,
     onSelectAudioMode: (AudioMode) -> Unit,
     onAdjustAmbienceVolume: (Float) -> Unit,
     onAdjustMusicVolume: (Float) -> Unit,
     onSelectMusicTrack: (Int) -> Unit,
+    onLaunchExternalMusic: (ExternalMusicApp) -> Unit,
+    onExternalMediaControl: (Int) -> Unit,
     onCycleSleepTimer: () -> Unit,
     onCycleClockMode: () -> Unit,
     onCycleDimmerLevel: () -> Unit,
@@ -421,6 +425,10 @@ fun PlayerScreen(
                     touchInteraction()
                     onToggleSlideshow()
                 },
+                onSwitchToVideo = {
+                    touchInteraction()
+                    onSwitchToVideo()
+                },
                 onOpenAudioMixer = {
                     touchInteraction(PlayerOverlayMode.AUDIO_MIXER)
                 },
@@ -479,6 +487,14 @@ fun PlayerScreen(
                 onSelectMusicTrack = { index ->
                     touchInteraction()
                     onSelectMusicTrack(index)
+                },
+                onLaunchExternalMusic = { app ->
+                    touchInteraction()
+                    onLaunchExternalMusic(app)
+                },
+                onExternalMediaControl = { keyCode ->
+                    touchInteraction()
+                    onExternalMediaControl(keyCode)
                 }
             )
         }

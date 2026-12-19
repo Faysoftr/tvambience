@@ -224,4 +224,13 @@
     <string name="cat_rain_subtitle">窓の雨粒、濡れた夜の通り、心地よい雨音</string>
     <string name="amb_rain_thunder">雨と雷鳴</string>
     <string name="amb_waterfall_stream">滝とせせらぎ</string>
+    <string name="player_live_video_action">ライブ動画</string>
+    <string name="drawer_external_music_section">外部音楽 (Spotify / YouTube Music)</string>
+    <string name="drawer_external_music_hint">Spotify や YouTube Music で再生してから戻ると、環境音と一緒に楽しめます。</string>
+    <string name="external_music_spotify">Spotify</string>
+    <string name="external_music_youtube">YouTube Music</string>
+    <string name="external_music_prev">前へ</string>
+    <string name="external_music_play_pause">再生 / 停止</string>
+    <string name="external_music_next">次へ</string>
+    <string name="external_music_switched_toast">外部音楽モード：環境音オン</string>
 </resources>

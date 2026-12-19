@@ -224,4 +224,13 @@
     <string name="cat_rain_subtitle">Camda yağmur damlaları, ıslak sokaklar ve dingin sağanak sesleri</string>
     <string name="amb_rain_thunder">Yağmur &amp; Gök Gürültüsü</string>
     <string name="amb_waterfall_stream">Şelale &amp; Dere</string>
+    <string name="player_live_video_action">Canlı Video</string>
+    <string name="drawer_external_music_section">Harici Müzik (Spotify / YouTube Music)</string>
+    <string name="drawer_external_music_hint">Spotify veya YouTube Music\'te müziği açıp dönün; ambians sesiyle birlikte çalsın.</string>
+    <string name="external_music_spotify">Spotify</string>
+    <string name="external_music_youtube">YouTube Music</string>
+    <string name="external_music_prev">Önceki</string>
+    <string name="external_music_play_pause">Oynat / Duraklat</string>
+    <string name="external_music_next">Sonraki</string>
+    <string name="external_music_switched_toast">Harici müzik modu: Ambians açık</string>
 </resources>

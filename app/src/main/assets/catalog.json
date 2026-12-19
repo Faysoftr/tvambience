@@ -17,7 +17,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yilbasi_noel_01_somine_ve_agac.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yilbasi_noel_01_somine_ve_agac.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Şömine & Kış",
           "defaultAmbienceVolume": 0.75,
           "musicTracks": [
@@ -43,7 +43,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yilbasi_noel_02_karli_yilbasi_koyu.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yilbasi_noel_02_karli_yilbasi_koyu.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Şömine & Kış",
           "defaultAmbienceVolume": 0.75,
           "musicTracks": [
@@ -69,7 +69,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yilbasi_noel_03_pencereden_kar_ve_isik.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yilbasi_noel_03_pencereden_kar_ve_isik.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Şömine & Kış",
           "defaultAmbienceVolume": 0.75,
           "musicTracks": [
@@ -95,7 +95,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yilbasi_noel_04_kuzey_kutbu_kulubesi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yilbasi_noel_04_kuzey_kutbu_kulubesi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Şömine & Kış",
           "defaultAmbienceVolume": 0.75,
           "musicTracks": [
@@ -121,7 +121,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yilbasi_noel_05_altin_yilbasi_sofrasi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yilbasi_noel_05_altin_yilbasi_sofrasi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Şömine & Kış",
           "defaultAmbienceVolume": 0.75,
           "musicTracks": [
@@ -147,7 +147,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yilbasi_noel_06_yilbasi_havai_fisek.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yilbasi_noel_06_yilbasi_havai_fisek.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Şömine & Kış",
           "defaultAmbienceVolume": 0.75,
           "musicTracks": [
@@ -173,7 +173,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yilbasi_noel_07_isikli_dev_agac.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yilbasi_noel_07_isikli_dev_agac.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Şömine & Kış",
           "defaultAmbienceVolume": 0.75,
           "musicTracks": [
@@ -199,7 +199,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yilbasi_noel_08_kardan_adam_isiklari.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yilbasi_noel_08_kardan_adam_isiklari.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Şömine & Kış",
           "defaultAmbienceVolume": 0.75,
           "musicTracks": [
@@ -225,7 +225,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yilbasi_noel_09_karli_gece_agaci.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yilbasi_noel_09_karli_gece_agaci.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Şömine & Kış",
           "defaultAmbienceVolume": 0.75,
           "musicTracks": [
@@ -251,7 +251,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yilbasi_noel_10_suslu_yilbasi_bokeh.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yilbasi_noel_10_suslu_yilbasi_bokeh.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Şömine & Kış",
           "defaultAmbienceVolume": 0.75,
           "musicTracks": [
@@ -286,7 +286,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/warm_fire_01.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/warm_fire_01.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Ateş Çıtırtısı",
           "defaultAmbienceVolume": 0.8,
           "musicTracks": [
@@ -312,7 +312,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/warm_fire_02.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/warm_fire_02.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Kamp Ateşi",
           "defaultAmbienceVolume": 0.85,
           "musicTracks": [
@@ -333,7 +333,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sicak_ve_somine_01_iskandinav_evi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sicak_ve_somine_01_iskandinav_evi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Ateş Çıtırtısı",
           "defaultAmbienceVolume": 0.8,
           "musicTracks": [
@@ -359,7 +359,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sicak_ve_somine_02_mum_kosesi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sicak_ve_somine_02_mum_kosesi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Ateş Çıtırtısı",
           "defaultAmbienceVolume": 0.8,
           "musicTracks": [
@@ -385,7 +385,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sicak_ve_somine_03_col_kamp_atesi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sicak_ve_somine_03_col_kamp_atesi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Ateş Çıtırtısı",
           "defaultAmbienceVolume": 0.8,
           "musicTracks": [
@@ -411,7 +411,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sicak_ve_somine_04_kutuphane_sominesi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sicak_ve_somine_04_kutuphane_sominesi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Ateş Çıtırtısı",
           "defaultAmbienceVolume": 0.8,
           "musicTracks": [
@@ -437,7 +437,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sicak_ve_somine_05_modern_cam_somine.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sicak_ve_somine_05_modern_cam_somine.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Ateş Çıtırtısı",
           "defaultAmbienceVolume": 0.8,
           "musicTracks": [
@@ -463,7 +463,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sicak_ve_somine_06_alevli_somine.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sicak_ve_somine_06_alevli_somine.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Ateş Çıtırtısı",
           "defaultAmbienceVolume": 0.8,
           "musicTracks": [
@@ -489,7 +489,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sicak_ve_somine_07_orman_kamp_atesi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sicak_ve_somine_07_orman_kamp_atesi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Ateş Çıtırtısı",
           "defaultAmbienceVolume": 0.8,
           "musicTracks": [
@@ -515,7 +515,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sicak_ve_somine_08_ahsap_kulube_soba.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sicak_ve_somine_08_ahsap_kulube_soba.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Ateş Çıtırtısı",
           "defaultAmbienceVolume": 0.8,
           "musicTracks": [
@@ -550,7 +550,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/winter_snow_01.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/winter_snow_01.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.ogg",
           "ambienceLabel": "Kış Rüzgarı",
           "defaultAmbienceVolume": 0.7,
           "musicTracks": [
@@ -571,7 +571,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/kis_ve_kar_01_kuzey_isiklari.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/kis_ve_kar_01_kuzey_isiklari.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.ogg",
           "ambienceLabel": "Kış Rüzgarı",
           "defaultAmbienceVolume": 0.7,
           "musicTracks": [
@@ -592,7 +592,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/kis_ve_kar_02_pencereden_kar.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/kis_ve_kar_02_pencereden_kar.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.ogg",
           "ambienceLabel": "Kış Rüzgarı",
           "defaultAmbienceVolume": 0.7,
           "musicTracks": [
@@ -613,7 +613,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/kis_ve_kar_03_karli_koy_fenerleri.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/kis_ve_kar_03_karli_koy_fenerleri.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.ogg",
           "ambienceLabel": "Kış Rüzgarı",
           "defaultAmbienceVolume": 0.7,
           "musicTracks": [
@@ -634,7 +634,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/kis_ve_kar_04_buzlu_alp_golu.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/kis_ve_kar_04_buzlu_alp_golu.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.ogg",
           "ambienceLabel": "Kış Rüzgarı",
           "defaultAmbienceVolume": 0.7,
           "musicTracks": [
@@ -655,7 +655,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/kis_ve_kar_05_buz_magarasi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/kis_ve_kar_05_buz_magarasi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.ogg",
           "ambienceLabel": "Kış Rüzgarı",
           "defaultAmbienceVolume": 0.7,
           "musicTracks": [
@@ -676,7 +676,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/kis_ve_kar_06_karli_dag_koyu.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/kis_ve_kar_06_karli_dag_koyu.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.ogg",
           "ambienceLabel": "Kış Rüzgarı",
           "defaultAmbienceVolume": 0.7,
           "musicTracks": [
@@ -697,7 +697,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/kis_ve_kar_07_fiyort_alacakaranlik.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/kis_ve_kar_07_fiyort_alacakaranlik.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.ogg",
           "ambienceLabel": "Kış Rüzgarı",
           "defaultAmbienceVolume": 0.7,
           "musicTracks": [
@@ -718,7 +718,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/kis_ve_kar_08_gece_parlayan_kulube.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/kis_ve_kar_08_gece_parlayan_kulube.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.ogg",
           "ambienceLabel": "Kış Rüzgarı",
           "defaultAmbienceVolume": 0.7,
           "musicTracks": [
@@ -739,7 +739,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/kis_ve_kar_09_karli_vadi_koyu.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/kis_ve_kar_09_karli_vadi_koyu.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind_snow.ogg",
           "ambienceLabel": "Kış Rüzgarı",
           "defaultAmbienceVolume": 0.7,
           "musicTracks": [
@@ -769,7 +769,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sea_summer_01.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sea_summer_01.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
           "ambienceLabel": "Dalga Sesi",
           "defaultAmbienceVolume": 0.85,
           "musicTracks": [
@@ -790,7 +790,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sea_summer_02.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sea_summer_02.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
           "ambienceLabel": "Kumsal Dalgaları",
           "defaultAmbienceVolume": 0.75,
           "musicTracks": [
@@ -811,7 +811,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sea_summer_03.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sea_summer_03.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
           "ambienceLabel": "Gece Dalgaları",
           "defaultAmbienceVolume": 0.75,
           "musicTracks": [
@@ -837,7 +837,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/deniz_ve_yaz_01_biyoluminesans_kumsal.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/deniz_ve_yaz_01_biyoluminesans_kumsal.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
           "ambienceLabel": "Dalga Sesi",
           "defaultAmbienceVolume": 0.85,
           "musicTracks": [
@@ -858,7 +858,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/deniz_ve_yaz_02_ege_koyu_terasi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/deniz_ve_yaz_02_ege_koyu_terasi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
           "ambienceLabel": "Dalga Sesi",
           "defaultAmbienceVolume": 0.85,
           "musicTracks": [
@@ -879,7 +879,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/deniz_ve_yaz_03_deniz_feneri_gun_batimi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/deniz_ve_yaz_03_deniz_feneri_gun_batimi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
           "ambienceLabel": "Dalga Sesi",
           "defaultAmbienceVolume": 0.85,
           "musicTracks": [
@@ -900,7 +900,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/deniz_ve_yaz_04_maldivler_iskelesi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/deniz_ve_yaz_04_maldivler_iskelesi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
           "ambienceLabel": "Dalga Sesi",
           "defaultAmbienceVolume": 0.85,
           "musicTracks": [
@@ -921,7 +921,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/deniz_ve_yaz_05_altin_saat_kumsali.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/deniz_ve_yaz_05_altin_saat_kumsali.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
           "ambienceLabel": "Dalga Sesi",
           "defaultAmbienceVolume": 0.85,
           "musicTracks": [
@@ -942,7 +942,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/deniz_ve_yaz_06_mor_gok_dalgalar.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/deniz_ve_yaz_06_mor_gok_dalgalar.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
           "ambienceLabel": "Dalga Sesi",
           "defaultAmbienceVolume": 0.85,
           "musicTracks": [
@@ -963,7 +963,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/deniz_ve_yaz_07_palmiye_gun_batimi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/deniz_ve_yaz_07_palmiye_gun_batimi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
           "ambienceLabel": "Dalga Sesi",
           "defaultAmbienceVolume": 0.85,
           "musicTracks": [
@@ -993,7 +993,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/spring_nature_01.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/spring_nature_01.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.ogg",
           "ambienceLabel": "Orman & Kuşlar",
           "defaultAmbienceVolume": 0.8,
           "musicTracks": [
@@ -1019,7 +1019,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/bahar_ve_doga_01_kiraz_cicekleri.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/bahar_ve_doga_01_kiraz_cicekleri.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.ogg",
           "ambienceLabel": "Orman & Kuşlar",
           "defaultAmbienceVolume": 0.8,
           "musicTracks": [
@@ -1045,7 +1045,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/bahar_ve_doga_02_lavanta_tarlasi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/bahar_ve_doga_02_lavanta_tarlasi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.ogg",
           "ambienceLabel": "Orman & Kuşlar",
           "defaultAmbienceVolume": 0.8,
           "musicTracks": [
@@ -1071,7 +1071,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/bahar_ve_doga_03_bambu_ormani.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/bahar_ve_doga_03_bambu_ormani.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.ogg",
           "ambienceLabel": "Orman & Kuşlar",
           "defaultAmbienceVolume": 0.8,
           "musicTracks": [
@@ -1097,7 +1097,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/bahar_ve_doga_04_zumrut_selale.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/bahar_ve_doga_04_zumrut_selale.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.ogg",
           "ambienceLabel": "Şelale & Dere",
           "defaultAmbienceVolume": 0.8,
           "musicTracks": [
@@ -1123,7 +1123,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/bahar_ve_doga_05_nilufer_goleti.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/bahar_ve_doga_05_nilufer_goleti.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.ogg",
           "ambienceLabel": "Orman & Kuşlar",
           "defaultAmbienceVolume": 0.8,
           "musicTracks": [
@@ -1149,7 +1149,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/bahar_ve_doga_06_cicekli_yayla.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/bahar_ve_doga_06_cicekli_yayla.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.ogg",
           "ambienceLabel": "Orman & Kuşlar",
           "defaultAmbienceVolume": 0.8,
           "musicTracks": [
@@ -1175,7 +1175,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/bahar_ve_doga_07_yosunlu_dere.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/bahar_ve_doga_07_yosunlu_dere.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.ogg",
           "ambienceLabel": "Şelale & Dere",
           "defaultAmbienceVolume": 0.8,
           "musicTracks": [
@@ -1201,7 +1201,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/bahar_ve_doga_08_cicek_tarlasi_gun_batimi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/bahar_ve_doga_08_cicek_tarlasi_gun_batimi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.ogg",
           "ambienceLabel": "Orman & Kuşlar",
           "defaultAmbienceVolume": 0.8,
           "musicTracks": [
@@ -1227,7 +1227,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/bahar_ve_doga_09_lale_bahcesi_sabah.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/bahar_ve_doga_09_lale_bahcesi_sabah.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.ogg",
           "ambienceLabel": "Orman & Kuşlar",
           "defaultAmbienceVolume": 0.8,
           "musicTracks": [
@@ -1262,7 +1262,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/wine_lounge_01.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/wine_lounge_01.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_rain.ogg",
           "ambienceLabel": "Camda Yağmur",
           "defaultAmbienceVolume": 0.4,
           "musicTracks": [
@@ -1288,7 +1288,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sarap_ve_lounge_01_toskana_mahzeni.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sarap_ve_lounge_01_toskana_mahzeni.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_rain.ogg",
           "ambienceLabel": "Camda Yağmur",
           "defaultAmbienceVolume": 0.4,
           "musicTracks": [
@@ -1314,7 +1314,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sarap_ve_lounge_02_caz_kulubu.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sarap_ve_lounge_02_caz_kulubu.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_rain.ogg",
           "ambienceLabel": "Camda Yağmur",
           "defaultAmbienceVolume": 0.4,
           "musicTracks": [
@@ -1340,7 +1340,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sarap_ve_lounge_03_speakeasy_kose.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sarap_ve_lounge_03_speakeasy_kose.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_rain.ogg",
           "ambienceLabel": "Camda Yağmur",
           "defaultAmbienceVolume": 0.4,
           "musicTracks": [
@@ -1366,7 +1366,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sarap_ve_lounge_04_bag_evi_aksami.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sarap_ve_lounge_04_bag_evi_aksami.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_rain.ogg",
           "ambienceLabel": "Camda Yağmur",
           "defaultAmbienceVolume": 0.4,
           "musicTracks": [
@@ -1392,7 +1392,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sarap_ve_lounge_05_penthouse_yagmur.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sarap_ve_lounge_05_penthouse_yagmur.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_rain.ogg",
           "ambienceLabel": "Camda Yağmur",
           "defaultAmbienceVolume": 0.4,
           "musicTracks": [
@@ -1418,7 +1418,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sarap_ve_lounge_06_plak_kosesi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sarap_ve_lounge_06_plak_kosesi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_rain.ogg",
           "ambienceLabel": "Camda Yağmur",
           "defaultAmbienceVolume": 0.4,
           "musicTracks": [
@@ -1444,7 +1444,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sarap_ve_lounge_07_yagmurlu_kafe.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sarap_ve_lounge_07_yagmurlu_kafe.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_rain.ogg",
           "ambienceLabel": "Camda Yağmur",
           "defaultAmbienceVolume": 0.4,
           "musicTracks": [
@@ -1470,7 +1470,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sarap_ve_lounge_08_mese_fici_mahzeni.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sarap_ve_lounge_08_mese_fici_mahzeni.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_rain.ogg",
           "ambienceLabel": "Camda Yağmur",
           "defaultAmbienceVolume": 0.4,
           "musicTracks": [
@@ -1496,7 +1496,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sarap_ve_lounge_09_mum_isigi_sarap_sofrasi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sarap_ve_lounge_09_mum_isigi_sarap_sofrasi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_rain.ogg",
           "ambienceLabel": "Camda Yağmur",
           "defaultAmbienceVolume": 0.4,
           "musicTracks": [
@@ -1522,7 +1522,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sarap_ve_lounge_10_kapadokya_balon_terasi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sarap_ve_lounge_10_kapadokya_balon_terasi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_rain.ogg",
           "ambienceLabel": "Camda Yağmur",
           "defaultAmbienceVolume": 0.4,
           "musicTracks": [
@@ -1548,7 +1548,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sarap_ve_lounge_11_peribacalari_aksami.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sarap_ve_lounge_11_peribacalari_aksami.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_rain.ogg",
           "ambienceLabel": "Camda Yağmur",
           "defaultAmbienceVolume": 0.4,
           "musicTracks": [
@@ -1574,7 +1574,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sarap_ve_lounge_12_sirince_bag_sarabi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sarap_ve_lounge_12_sirince_bag_sarabi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_rain.ogg",
           "ambienceLabel": "Camda Yağmur",
           "defaultAmbienceVolume": 0.4,
           "musicTracks": [
@@ -1609,7 +1609,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/romantic_01.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/romantic_01.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.ogg",
           "ambienceLabel": "Sakin Gece",
           "defaultAmbienceVolume": 0.35,
           "musicTracks": [
@@ -1635,7 +1635,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/romantic_02.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/romantic_02.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
           "ambienceLabel": "Durgun Su",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -1656,7 +1656,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/romantik_01_mum_isigi_balkon.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/romantik_01_mum_isigi_balkon.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.ogg",
           "ambienceLabel": "Sakin Gece",
           "defaultAmbienceVolume": 0.35,
           "musicTracks": [
@@ -1682,7 +1682,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/romantik_02_paris_terasi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/romantik_02_paris_terasi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.ogg",
           "ambienceLabel": "Sakin Gece",
           "defaultAmbienceVolume": 0.35,
           "musicTracks": [
@@ -1708,7 +1708,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/romantik_03_sahilde_gun_batimi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/romantik_03_sahilde_gun_batimi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.ogg",
           "ambienceLabel": "Sakin Gece",
           "defaultAmbienceVolume": 0.35,
           "musicTracks": [
@@ -1734,7 +1734,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/romantik_04_yildizli_gol_kayigi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/romantik_04_yildizli_gol_kayigi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.ogg",
           "ambienceLabel": "Sakin Gece",
           "defaultAmbienceVolume": 0.35,
           "musicTracks": [
@@ -1760,7 +1760,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/romantik_05_atesbocegi_ormani.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/romantik_05_atesbocegi_ormani.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.ogg",
           "ambienceLabel": "Sakin Gece",
           "defaultAmbienceVolume": 0.35,
           "musicTracks": [
@@ -1786,7 +1786,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/romantik_06_fenerli_iskele_gecesi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/romantik_06_fenerli_iskele_gecesi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.ogg",
           "ambienceLabel": "Sakin Gece",
           "defaultAmbienceVolume": 0.35,
           "musicTracks": [
@@ -1812,7 +1812,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/romantik_07_sehir_manzarali_mum_isigi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/romantik_07_sehir_manzarali_mum_isigi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.ogg",
           "ambienceLabel": "Sakin Gece",
           "defaultAmbienceVolume": 0.35,
           "musicTracks": [
@@ -1838,7 +1838,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/romantik_08_pembe_alacakaranlik_fener.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/romantik_08_pembe_alacakaranlik_fener.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.ogg",
           "ambienceLabel": "Sakin Gece",
           "defaultAmbienceVolume": 0.35,
           "musicTracks": [
@@ -1864,7 +1864,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/romantik_09_kapadokya_balonlari.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/romantik_09_kapadokya_balonlari.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.ogg",
           "ambienceLabel": "Sakin Gece",
           "defaultAmbienceVolume": 0.35,
           "musicTracks": [
@@ -1890,7 +1890,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/romantik_10_nevsehir_vadi_balonlari.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/romantik_10_nevsehir_vadi_balonlari.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_crickets_night.ogg",
           "ambienceLabel": "Sakin Gece",
           "defaultAmbienceVolume": 0.35,
           "musicTracks": [
@@ -2194,7 +2194,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/fantasy_realms_01.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/fantasy_realms_01.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Gökyüzü Esintisi",
           "defaultAmbienceVolume": 0.55,
           "musicTracks": [
@@ -2220,7 +2220,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/fantasy_realms_02.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/fantasy_realms_02.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
           "ambienceLabel": "Kozmik Rüzgar",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -2246,7 +2246,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/fantasy_realms_03.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/fantasy_realms_03.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
           "ambienceLabel": "Derin Okyanus",
           "defaultAmbienceVolume": 0.6,
           "musicTracks": [
@@ -2272,7 +2272,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/fantastik_alemler_01_yuzen_kutuphane.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/fantastik_alemler_01_yuzen_kutuphane.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Gökyüzü Esintisi",
           "defaultAmbienceVolume": 0.55,
           "musicTracks": [
@@ -2298,7 +2298,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/fantastik_alemler_02_lav_ve_yildizlar.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/fantastik_alemler_02_lav_ve_yildizlar.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Gökyüzü Esintisi",
           "defaultAmbienceVolume": 0.55,
           "musicTracks": [
@@ -2324,7 +2324,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/fantastik_alemler_03_denizalti_sehri.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/fantastik_alemler_03_denizalti_sehri.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Gökyüzü Esintisi",
           "defaultAmbienceVolume": 0.55,
           "musicTracks": [
@@ -2350,7 +2350,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/fantastik_alemler_04_ruya_treni.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/fantastik_alemler_04_ruya_treni.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Gökyüzü Esintisi",
           "defaultAmbienceVolume": 0.55,
           "musicTracks": [
@@ -2376,7 +2376,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/fantastik_alemler_05_kristal_orman.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/fantastik_alemler_05_kristal_orman.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Gökyüzü Esintisi",
           "defaultAmbienceVolume": 0.55,
           "musicTracks": [
@@ -2402,7 +2402,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/fantastik_alemler_06_aurora_katedrali.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/fantastik_alemler_06_aurora_katedrali.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Gökyüzü Esintisi",
           "defaultAmbienceVolume": 0.55,
           "musicTracks": [
@@ -2428,7 +2428,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/fantastik_alemler_07_altin_ejderha_vadisi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/fantastik_alemler_07_altin_ejderha_vadisi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Gökyüzü Esintisi",
           "defaultAmbienceVolume": 0.55,
           "musicTracks": [
@@ -2454,7 +2454,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/fantastik_alemler_08_zaman_saati_kulesi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/fantastik_alemler_08_zaman_saati_kulesi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Gökyüzü Esintisi",
           "defaultAmbienceVolume": 0.55,
           "musicTracks": [
@@ -2480,7 +2480,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/fantastik_alemler_09_dev_mantar_koyu.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/fantastik_alemler_09_dev_mantar_koyu.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Gökyüzü Esintisi",
           "defaultAmbienceVolume": 0.55,
           "musicTracks": [
@@ -2515,7 +2515,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sevimli_hayvanlar_01_somine_kedi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sevimli_hayvanlar_01_somine_kedi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Sıcak Ortam",
           "defaultAmbienceVolume": 0.55,
           "musicTracks": [
@@ -2541,7 +2541,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sevimli_hayvanlar_02_golden_yavrusu.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sevimli_hayvanlar_02_golden_yavrusu.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Sıcak Ortam",
           "defaultAmbienceVolume": 0.55,
           "musicTracks": [
@@ -2567,7 +2567,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sevimli_hayvanlar_03_tavsan_bahcesi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sevimli_hayvanlar_03_tavsan_bahcesi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Sıcak Ortam",
           "defaultAmbienceVolume": 0.55,
           "musicTracks": [
@@ -2593,7 +2593,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sevimli_hayvanlar_04_kizil_panda.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sevimli_hayvanlar_04_kizil_panda.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Sıcak Ortam",
           "defaultAmbienceVolume": 0.55,
           "musicTracks": [
@@ -2619,7 +2619,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sevimli_hayvanlar_05_kedi_yavrulari.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sevimli_hayvanlar_05_kedi_yavrulari.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Sıcak Ortam",
           "defaultAmbienceVolume": 0.55,
           "musicTracks": [
@@ -2645,7 +2645,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sevimli_hayvanlar_06_corgi_sonbahar.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sevimli_hayvanlar_06_corgi_sonbahar.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Sıcak Ortam",
           "defaultAmbienceVolume": 0.55,
           "musicTracks": [
@@ -2671,7 +2671,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sevimli_hayvanlar_07_su_samuru.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sevimli_hayvanlar_07_su_samuru.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Sıcak Ortam",
           "defaultAmbienceVolume": 0.55,
           "musicTracks": [
@@ -2697,7 +2697,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sevimli_hayvanlar_08_bebek_geyik.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sevimli_hayvanlar_08_bebek_geyik.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Sıcak Ortam",
           "defaultAmbienceVolume": 0.55,
           "musicTracks": [
@@ -2723,7 +2723,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sevimli_hayvanlar_09_uyuyan_yavru_kopekler.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sevimli_hayvanlar_09_uyuyan_yavru_kopekler.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Sıcak Ortam",
           "defaultAmbienceVolume": 0.55,
           "musicTracks": [
@@ -2749,7 +2749,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sevimli_hayvanlar_10_cayirda_minik_tavsan.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sevimli_hayvanlar_10_cayirda_minik_tavsan.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Sıcak Ortam",
           "defaultAmbienceVolume": 0.55,
           "musicTracks": [
@@ -2784,7 +2784,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yirtici_hayvanlar_01_savana_aslani.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yirtici_hayvanlar_01_savana_aslani.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Vahşi Rüzgar",
           "defaultAmbienceVolume": 0.6,
           "musicTracks": [
@@ -2810,7 +2810,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yirtici_hayvanlar_02_bengal_kaplani.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yirtici_hayvanlar_02_bengal_kaplani.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Vahşi Rüzgar",
           "defaultAmbienceVolume": 0.6,
           "musicTracks": [
@@ -2836,7 +2836,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yirtici_hayvanlar_03_kar_leopari.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yirtici_hayvanlar_03_kar_leopari.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Vahşi Rüzgar",
           "defaultAmbienceVolume": 0.6,
           "musicTracks": [
@@ -2862,7 +2862,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yirtici_hayvanlar_04_gece_kurdu.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yirtici_hayvanlar_04_gece_kurdu.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Vahşi Rüzgar",
           "defaultAmbienceVolume": 0.6,
           "musicTracks": [
@@ -2888,7 +2888,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yirtici_hayvanlar_05_kara_panter.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yirtici_hayvanlar_05_kara_panter.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Vahşi Rüzgar",
           "defaultAmbienceVolume": 0.6,
           "musicTracks": [
@@ -2914,7 +2914,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yirtici_hayvanlar_06_kutup_ayisi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yirtici_hayvanlar_06_kutup_ayisi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Vahşi Rüzgar",
           "defaultAmbienceVolume": 0.6,
           "musicTracks": [
@@ -2940,7 +2940,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yirtici_hayvanlar_07_cita_savana.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yirtici_hayvanlar_07_cita_savana.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Vahşi Rüzgar",
           "defaultAmbienceVolume": 0.6,
           "musicTracks": [
@@ -2966,7 +2966,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yirtici_hayvanlar_08_boz_ayi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yirtici_hayvanlar_08_boz_ayi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Vahşi Rüzgar",
           "defaultAmbienceVolume": 0.6,
           "musicTracks": [
@@ -2992,7 +2992,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yirtici_hayvanlar_09_savana_aslanlari.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yirtici_hayvanlar_09_savana_aslanlari.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Vahşi Rüzgar",
           "defaultAmbienceVolume": 0.6,
           "musicTracks": [
@@ -3018,7 +3018,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yirtici_hayvanlar_10_karli_kurt.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yirtici_hayvanlar_10_karli_kurt.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Vahşi Rüzgar",
           "defaultAmbienceVolume": 0.6,
           "musicTracks": [
@@ -3053,7 +3053,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yirtici_kuslar_01_altin_kartal.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yirtici_kuslar_01_altin_kartal.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Zirve Rüzgarı",
           "defaultAmbienceVolume": 0.65,
           "musicTracks": [
@@ -3079,7 +3079,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yirtici_kuslar_02_kar_baykusu.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yirtici_kuslar_02_kar_baykusu.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Zirve Rüzgarı",
           "defaultAmbienceVolume": 0.65,
           "musicTracks": [
@@ -3105,7 +3105,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yirtici_kuslar_03_gok_dogani.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yirtici_kuslar_03_gok_dogani.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Zirve Rüzgarı",
           "defaultAmbienceVolume": 0.65,
           "musicTracks": [
@@ -3131,7 +3131,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yirtici_kuslar_04_orman_puhusu.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yirtici_kuslar_04_orman_puhusu.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Zirve Rüzgarı",
           "defaultAmbienceVolume": 0.65,
           "musicTracks": [
@@ -3157,7 +3157,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yirtici_kuslar_05_kel_kartal.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yirtici_kuslar_05_kel_kartal.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Zirve Rüzgarı",
           "defaultAmbienceVolume": 0.65,
           "musicTracks": [
@@ -3183,7 +3183,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yirtici_kuslar_06_pece_baykusu.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yirtici_kuslar_06_pece_baykusu.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Zirve Rüzgarı",
           "defaultAmbienceVolume": 0.65,
           "musicTracks": [
@@ -3209,7 +3209,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yirtici_kuslar_07_kizil_sahin.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yirtici_kuslar_07_kizil_sahin.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Zirve Rüzgarı",
           "defaultAmbienceVolume": 0.65,
           "musicTracks": [
@@ -3235,7 +3235,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yirtici_kuslar_08_balik_kartali.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yirtici_kuslar_08_balik_kartali.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Zirve Rüzgarı",
           "defaultAmbienceVolume": 0.65,
           "musicTracks": [
@@ -3261,7 +3261,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yirtici_kuslar_09_daglarda_suzen_kartal.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yirtici_kuslar_09_daglarda_suzen_kartal.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Zirve Rüzgarı",
           "defaultAmbienceVolume": 0.65,
           "musicTracks": [
@@ -3287,7 +3287,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yirtici_kuslar_10_turuncu_gozlu_baykus.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yirtici_kuslar_10_turuncu_gozlu_baykus.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Zirve Rüzgarı",
           "defaultAmbienceVolume": 0.65,
           "musicTracks": [
@@ -3322,7 +3322,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sevimli_kuslar_01_sinek_kusu.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sevimli_kuslar_01_sinek_kusu.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.ogg",
           "ambienceLabel": "Kuş Sesleri",
           "defaultAmbienceVolume": 0.85,
           "musicTracks": [
@@ -3348,7 +3348,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sevimli_kuslar_02_yalicapkini.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sevimli_kuslar_02_yalicapkini.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.ogg",
           "ambienceLabel": "Kuş Sesleri",
           "defaultAmbienceVolume": 0.85,
           "musicTracks": [
@@ -3374,7 +3374,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sevimli_kuslar_03_cennet_papaganlari.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sevimli_kuslar_03_cennet_papaganlari.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.ogg",
           "ambienceLabel": "Kuş Sesleri",
           "defaultAmbienceVolume": 0.85,
           "musicTracks": [
@@ -3400,7 +3400,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sevimli_kuslar_04_kizilgerdan_bahar.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sevimli_kuslar_04_kizilgerdan_bahar.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.ogg",
           "ambienceLabel": "Kuş Sesleri",
           "defaultAmbienceVolume": 0.85,
           "musicTracks": [
@@ -3426,7 +3426,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sevimli_kuslar_05_mavi_alkus.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sevimli_kuslar_05_mavi_alkus.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.ogg",
           "ambienceLabel": "Kuş Sesleri",
           "defaultAmbienceVolume": 0.85,
           "musicTracks": [
@@ -3452,7 +3452,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sevimli_kuslar_06_tukan_ormani.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sevimli_kuslar_06_tukan_ormani.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.ogg",
           "ambienceLabel": "Kuş Sesleri",
           "defaultAmbienceVolume": 0.85,
           "musicTracks": [
@@ -3478,7 +3478,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sevimli_kuslar_07_kardinal_kar.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sevimli_kuslar_07_kardinal_kar.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.ogg",
           "ambienceLabel": "Kuş Sesleri",
           "defaultAmbienceVolume": 0.85,
           "musicTracks": [
@@ -3504,7 +3504,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sevimli_kuslar_08_uzun_kuyruk_bastankara.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sevimli_kuslar_08_uzun_kuyruk_bastankara.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.ogg",
           "ambienceLabel": "Kuş Sesleri",
           "defaultAmbienceVolume": 0.85,
           "musicTracks": [
@@ -3530,7 +3530,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sevimli_kuslar_09_tropik_papagan_ucusu.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sevimli_kuslar_09_tropik_papagan_ucusu.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.ogg",
           "ambienceLabel": "Kuş Sesleri",
           "defaultAmbienceVolume": 0.85,
           "musicTracks": [
@@ -3556,7 +3556,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/sevimli_kuslar_10_renkli_bahar_kusu.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/sevimli_kuslar_10_renkli_bahar_kusu.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_forest.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_forest.ogg",
           "ambienceLabel": "Kuş Sesleri",
           "defaultAmbienceVolume": 0.85,
           "musicTracks": [
@@ -3591,7 +3591,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/manzara_01_pukaki_golu_zirve.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/manzara_01_pukaki_golu_zirve.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.ogg",
           "ambienceLabel": "Şelale & Dere",
           "defaultAmbienceVolume": 0.7,
           "musicTracks": [
@@ -3617,7 +3617,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/manzara_02_glacier_vadisi_gun_batimi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/manzara_02_glacier_vadisi_gun_batimi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.ogg",
           "ambienceLabel": "Şelale & Dere",
           "defaultAmbienceVolume": 0.7,
           "musicTracks": [
@@ -3643,7 +3643,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/manzara_03_atesli_bulutlar_golu.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/manzara_03_atesli_bulutlar_golu.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.ogg",
           "ambienceLabel": "Şelale & Dere",
           "defaultAmbienceVolume": 0.7,
           "musicTracks": [
@@ -3669,7 +3669,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/manzara_04_yesil_kanyon_selalesi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/manzara_04_yesil_kanyon_selalesi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.ogg",
           "ambienceLabel": "Şelale & Dere",
           "defaultAmbienceVolume": 0.7,
           "musicTracks": [
@@ -3695,7 +3695,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/manzara_05_sonbahar_granit_zirveler.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/manzara_05_sonbahar_granit_zirveler.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.ogg",
           "ambienceLabel": "Şelale & Dere",
           "defaultAmbienceVolume": 0.7,
           "musicTracks": [
@@ -3721,7 +3721,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/manzara_06_buyuk_kanyon_safagi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/manzara_06_buyuk_kanyon_safagi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.ogg",
           "ambienceLabel": "Şelale & Dere",
           "defaultAmbienceVolume": 0.7,
           "musicTracks": [
@@ -3747,7 +3747,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/manzara_07_ayna_golu_gun_batimi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/manzara_07_ayna_golu_gun_batimi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.ogg",
           "ambienceLabel": "Şelale & Dere",
           "defaultAmbienceVolume": 0.7,
           "musicTracks": [
@@ -3773,7 +3773,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/manzara_08_altin_kumullar_nehir.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/manzara_08_altin_kumullar_nehir.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.ogg",
           "ambienceLabel": "Şelale & Dere",
           "defaultAmbienceVolume": 0.7,
           "musicTracks": [
@@ -3799,7 +3799,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/manzara_09_sisli_fiyort_daglari.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/manzara_09_sisli_fiyort_daglari.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.ogg",
           "ambienceLabel": "Şelale & Dere",
           "defaultAmbienceVolume": 0.7,
           "musicTracks": [
@@ -3825,7 +3825,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/manzara_10_selale_ve_dag_golu.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/manzara_10_selale_ve_dag_golu.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_waterfall.ogg",
           "ambienceLabel": "Şelale & Dere",
           "defaultAmbienceVolume": 0.7,
           "musicTracks": [
@@ -3860,7 +3860,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/uzay_01_mavi_mor_galaksi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/uzay_01_mavi_mor_galaksi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
           "ambienceLabel": "Kozmik Derinlik",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -3886,7 +3886,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/uzay_02_samanyolu_kusagi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/uzay_02_samanyolu_kusagi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
           "ambienceLabel": "Kozmik Derinlik",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -3912,7 +3912,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/uzay_03_derin_bulutsu.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/uzay_03_derin_bulutsu.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
           "ambienceLabel": "Kozmik Derinlik",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -3938,7 +3938,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/uzay_04_rocky_daglari_samanyolu.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/uzay_04_rocky_daglari_samanyolu.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
           "ambienceLabel": "Kozmik Derinlik",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -3964,7 +3964,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/uzay_05_kizil_yildiz_bulutu.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/uzay_05_kizil_yildiz_bulutu.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
           "ambienceLabel": "Kozmik Derinlik",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -3990,7 +3990,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/uzay_06_parlak_yildiz_denizi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/uzay_06_parlak_yildiz_denizi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
           "ambienceLabel": "Kozmik Derinlik",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -4016,7 +4016,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/uzay_07_daglar_ustunde_samanyolu.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/uzay_07_daglar_ustunde_samanyolu.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
           "ambienceLabel": "Kozmik Derinlik",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -4042,7 +4042,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/uzay_08_kozmik_toz_galaksi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/uzay_08_kozmik_toz_galaksi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
           "ambienceLabel": "Kozmik Derinlik",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -4068,7 +4068,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/uzay_09_gece_gogu_yildizlar.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/uzay_09_gece_gogu_yildizlar.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
           "ambienceLabel": "Kozmik Derinlik",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -4094,7 +4094,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/uzay_10_renkli_kozmik_gok.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/uzay_10_renkli_kozmik_gok.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
           "ambienceLabel": "Kozmik Derinlik",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -4129,7 +4129,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/gunes_sistemi_01_gunes.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/gunes_sistemi_01_gunes.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
           "ambienceLabel": "Kozmik Derinlik",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -4155,7 +4155,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/gunes_sistemi_02_merkur.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/gunes_sistemi_02_merkur.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
           "ambienceLabel": "Kozmik Derinlik",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -4181,7 +4181,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/gunes_sistemi_03_venus.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/gunes_sistemi_03_venus.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
           "ambienceLabel": "Kozmik Derinlik",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -4207,7 +4207,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/gunes_sistemi_04_dunya.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/gunes_sistemi_04_dunya.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
           "ambienceLabel": "Kozmik Derinlik",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -4233,7 +4233,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/gunes_sistemi_05_ay.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/gunes_sistemi_05_ay.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
           "ambienceLabel": "Kozmik Derinlik",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -4259,7 +4259,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/gunes_sistemi_06_mars.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/gunes_sistemi_06_mars.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
           "ambienceLabel": "Kozmik Derinlik",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -4285,7 +4285,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/gunes_sistemi_07_jupiter.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/gunes_sistemi_07_jupiter.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
           "ambienceLabel": "Kozmik Derinlik",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -4311,7 +4311,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/gunes_sistemi_08_saturn.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/gunes_sistemi_08_saturn.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
           "ambienceLabel": "Kozmik Derinlik",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -4337,7 +4337,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/gunes_sistemi_09_uranus.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/gunes_sistemi_09_uranus.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
           "ambienceLabel": "Kozmik Derinlik",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -4363,7 +4363,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/gunes_sistemi_10_neptun.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/gunes_sistemi_10_neptun.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_space.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_space.ogg",
           "ambienceLabel": "Kozmik Derinlik",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -4398,7 +4398,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yanardag_01_izlanda_lav_akintisi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yanardag_01_izlanda_lav_akintisi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Lav & Ateş",
           "defaultAmbienceVolume": 0.8,
           "musicTracks": [
@@ -4424,7 +4424,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yanardag_02_gece_volkan_patlamasi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yanardag_02_gece_volkan_patlamasi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Lav & Ateş",
           "defaultAmbienceVolume": 0.8,
           "musicTracks": [
@@ -4450,7 +4450,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yanardag_03_okyanusa_akan_lav.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yanardag_03_okyanusa_akan_lav.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Lav & Ateş",
           "defaultAmbienceVolume": 0.8,
           "musicTracks": [
@@ -4476,7 +4476,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yanardag_04_kizgin_krater_patlamasi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yanardag_04_kizgin_krater_patlamasi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Lav & Ateş",
           "defaultAmbienceVolume": 0.8,
           "musicTracks": [
@@ -4502,7 +4502,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yanardag_05_gunduz_volkan_dumani.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yanardag_05_gunduz_volkan_dumani.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Lav & Ateş",
           "defaultAmbienceVolume": 0.8,
           "musicTracks": [
@@ -4528,7 +4528,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yanardag_06_gece_lav_fiskiyesi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yanardag_06_gece_lav_fiskiyesi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Lav & Ateş",
           "defaultAmbienceVolume": 0.8,
           "musicTracks": [
@@ -4554,7 +4554,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yanardag_07_gun_batimi_volkan.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yanardag_07_gun_batimi_volkan.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Lav & Ateş",
           "defaultAmbienceVolume": 0.8,
           "musicTracks": [
@@ -4580,7 +4580,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yanardag_08_dag_lav_nehri.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yanardag_08_dag_lav_nehri.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Lav & Ateş",
           "defaultAmbienceVolume": 0.8,
           "musicTracks": [
@@ -4606,7 +4606,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yanardag_09_kor_lav_zemini.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yanardag_09_kor_lav_zemini.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Lav & Ateş",
           "defaultAmbienceVolume": 0.8,
           "musicTracks": [
@@ -4632,7 +4632,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yanardag_10_volkanik_krater_zirvesi.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yanardag_10_volkanik_krater_zirvesi.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_fire.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_fire.ogg",
           "ambienceLabel": "Lav & Ateş",
           "defaultAmbienceVolume": 0.8,
           "musicTracks": [
@@ -4667,7 +4667,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/gun_batimi_01.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/gun_batimi_01.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
           "ambienceLabel": "Kumsal Dalgaları",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -4693,7 +4693,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/gun_batimi_02.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/gun_batimi_02.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
           "ambienceLabel": "Kumsal Dalgaları",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -4719,7 +4719,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/gun_batimi_03.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/gun_batimi_03.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
           "ambienceLabel": "Kumsal Dalgaları",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -4745,7 +4745,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/gun_batimi_04.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/gun_batimi_04.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
           "ambienceLabel": "Kumsal Dalgaları",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -4771,7 +4771,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/gun_batimi_05.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/gun_batimi_05.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
           "ambienceLabel": "Kumsal Dalgaları",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -4797,7 +4797,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/gun_batimi_06.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/gun_batimi_06.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
           "ambienceLabel": "Kumsal Dalgaları",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -4823,7 +4823,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/gun_batimi_07.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/gun_batimi_07.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
           "ambienceLabel": "Kumsal Dalgaları",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -4849,7 +4849,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/gun_batimi_08.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/gun_batimi_08.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
           "ambienceLabel": "Kumsal Dalgaları",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -4875,7 +4875,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/gun_batimi_09.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/gun_batimi_09.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
           "ambienceLabel": "Kumsal Dalgaları",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -4901,7 +4901,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/gun_batimi_10.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/gun_batimi_10.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_ocean.ogg",
           "ambienceLabel": "Kumsal Dalgaları",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -4936,7 +4936,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/bulutlar_01.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/bulutlar_01.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Gökyüzü Esintisi",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -4962,7 +4962,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/bulutlar_02.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/bulutlar_02.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Gökyüzü Esintisi",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -4988,7 +4988,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/bulutlar_03.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/bulutlar_03.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Gökyüzü Esintisi",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -5014,7 +5014,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/bulutlar_04.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/bulutlar_04.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Gökyüzü Esintisi",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -5040,7 +5040,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/bulutlar_05.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/bulutlar_05.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Gökyüzü Esintisi",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -5066,7 +5066,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/bulutlar_06.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/bulutlar_06.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Gökyüzü Esintisi",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -5092,7 +5092,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/bulutlar_07.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/bulutlar_07.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Gökyüzü Esintisi",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -5118,7 +5118,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/bulutlar_08.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/bulutlar_08.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Gökyüzü Esintisi",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -5144,7 +5144,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/bulutlar_09.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/bulutlar_09.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Gökyüzü Esintisi",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -5170,7 +5170,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/bulutlar_10.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/bulutlar_10.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Gökyüzü Esintisi",
           "defaultAmbienceVolume": 0.45,
           "musicTracks": [
@@ -5205,7 +5205,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/daglar_01.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/daglar_01.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Zirve Rüzgarı",
           "defaultAmbienceVolume": 0.55,
           "musicTracks": [
@@ -5231,7 +5231,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/daglar_02.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/daglar_02.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Zirve Rüzgarı",
           "defaultAmbienceVolume": 0.55,
           "musicTracks": [
@@ -5257,7 +5257,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/daglar_03.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/daglar_03.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Zirve Rüzgarı",
           "defaultAmbienceVolume": 0.55,
           "musicTracks": [
@@ -5283,7 +5283,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/daglar_04.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/daglar_04.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Zirve Rüzgarı",
           "defaultAmbienceVolume": 0.55,
           "musicTracks": [
@@ -5309,7 +5309,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/daglar_05.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/daglar_05.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Zirve Rüzgarı",
           "defaultAmbienceVolume": 0.55,
           "musicTracks": [
@@ -5335,7 +5335,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/daglar_06.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/daglar_06.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Zirve Rüzgarı",
           "defaultAmbienceVolume": 0.55,
           "musicTracks": [
@@ -5361,7 +5361,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/daglar_07.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/daglar_07.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Zirve Rüzgarı",
           "defaultAmbienceVolume": 0.55,
           "musicTracks": [
@@ -5387,7 +5387,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/daglar_08.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/daglar_08.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Zirve Rüzgarı",
           "defaultAmbienceVolume": 0.55,
           "musicTracks": [
@@ -5413,7 +5413,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/daglar_09.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/daglar_09.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Zirve Rüzgarı",
           "defaultAmbienceVolume": 0.55,
           "musicTracks": [
@@ -5439,7 +5439,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/daglar_10.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/daglar_10.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_wind.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_wind.ogg",
           "ambienceLabel": "Zirve Rüzgarı",
           "defaultAmbienceVolume": 0.55,
           "musicTracks": [
@@ -5474,7 +5474,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yagmur_01.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yagmur_01.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_rain.ogg",
           "ambienceLabel": "Camda Yağmur",
           "defaultAmbienceVolume": 0.85,
           "musicTracks": [
@@ -5505,7 +5505,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yagmur_02.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yagmur_02.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_rain.ogg",
           "ambienceLabel": "Camda Yağmur",
           "defaultAmbienceVolume": 0.85,
           "musicTracks": [
@@ -5536,7 +5536,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yagmur_03.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yagmur_03.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_thunder_rain.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_thunder_rain.ogg",
           "ambienceLabel": "Yağmur & Gök Gürültüsü",
           "defaultAmbienceVolume": 0.85,
           "musicTracks": [
@@ -5567,7 +5567,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yagmur_04.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yagmur_04.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_rain.ogg",
           "ambienceLabel": "Camda Yağmur",
           "defaultAmbienceVolume": 0.85,
           "musicTracks": [
@@ -5598,7 +5598,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yagmur_05.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yagmur_05.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_thunder_rain.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_thunder_rain.ogg",
           "ambienceLabel": "Yağmur & Gök Gürültüsü",
           "defaultAmbienceVolume": 0.85,
           "musicTracks": [
@@ -5629,7 +5629,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yagmur_06.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yagmur_06.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_rain.ogg",
           "ambienceLabel": "Camda Yağmur",
           "defaultAmbienceVolume": 0.85,
           "musicTracks": [
@@ -5660,7 +5660,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yagmur_07.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yagmur_07.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_thunder_rain.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_thunder_rain.ogg",
           "ambienceLabel": "Yağmur & Gök Gürültüsü",
           "defaultAmbienceVolume": 0.85,
           "musicTracks": [
@@ -5691,7 +5691,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yagmur_08.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yagmur_08.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_rain.ogg",
           "ambienceLabel": "Camda Yağmur",
           "defaultAmbienceVolume": 0.85,
           "musicTracks": [
@@ -5722,7 +5722,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yagmur_09.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yagmur_09.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_rain.ogg",
           "ambienceLabel": "Camda Yağmur",
           "defaultAmbienceVolume": 0.85,
           "musicTracks": [
@@ -5753,7 +5753,7 @@
           "visualType": "IMAGE",
           "visualUri": "file:///android_asset/media/image/yagmur_10.jpg",
           "thumbnailUri": "file:///android_asset/media/thumbs/yagmur_10.jpg",
-          "ambienceAudioUri": "asset:///media/audio/ambience_rain.m4a",
+          "ambienceAudioUri": "asset:///media/audio/ambience_rain.ogg",
           "ambienceLabel": "Camda Yağmur",
           "defaultAmbienceVolume": 0.85,
           "musicTracks": [

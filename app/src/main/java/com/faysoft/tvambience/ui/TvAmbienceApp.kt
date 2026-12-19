@@ -38,6 +38,7 @@ import androidx.lifecycle.viewmodel.compose.viewModel
 import com.faysoft.tvambience.R
 import com.faysoft.tvambience.data.preferences.AppLanguage
 import com.faysoft.tvambience.player.AmbienceViewModel
+import com.faysoft.tvambience.player.ExternalMusicBridge
 import com.faysoft.tvambience.player.PlayerUiState
 import com.faysoft.tvambience.ui.home.HomeDonateModal
 import com.faysoft.tvambience.ui.home.HomeScreen
@@ -122,6 +123,7 @@ fun TvAmbienceApp(
         val removedToast = stringResource(R.string.player_favorite_removed_toast)
         val effectOnToast = stringResource(R.string.player_effect_on_toast)
         val effectOffToast = stringResource(R.string.player_effect_off_toast)
+        val externalMusicToast = stringResource(R.string.external_music_switched_toast)
 
         TvAmbienceTheme {
             val activeAccentHex = uiState.currentScene?.accentHex
@@ -190,11 +192,20 @@ fun TvAmbienceApp(
                         onSelectScene = viewModel::selectSceneInPlayer,
                         onTogglePlayPause = viewModel::togglePlayPause,
                         onToggleSlideshow = viewModel::toggleSlideshow,
+                        onSwitchToVideo = viewModel::switchToCategoryVideo,
                         onCycleSlideshowInterval = viewModel::cycleSlideshowInterval,
                         onSelectAudioMode = viewModel::setAudioMode,
                         onAdjustAmbienceVolume = viewModel::adjustAmbienceVolume,
                         onAdjustMusicVolume = viewModel::adjustMusicVolume,
                         onSelectMusicTrack = viewModel::selectMusicTrack,
+                        onLaunchExternalMusic = { app ->
+                            viewModel.prepareForExternalMusic(externalMusicToast)
+                            ExternalMusicBridge.launchApp(activityContext, app)
+                        },
+                        onExternalMediaControl = { keyCode ->
+                            viewModel.prepareForExternalMusic(null)
+                            ExternalMusicBridge.dispatchMediaKey(activityContext, keyCode)
+                        },
                         onCycleSleepTimer = viewModel::cycleSleepTimer,
                         onCycleClockMode = viewModel::cycleClockMode,
                         onCycleDimmerLevel = viewModel::cycleDimmerLevel,
