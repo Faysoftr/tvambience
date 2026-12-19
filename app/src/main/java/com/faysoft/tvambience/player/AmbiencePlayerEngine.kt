@@ -6,6 +6,7 @@ import androidx.annotation.OptIn
 import androidx.media3.common.AudioAttributes
 import androidx.media3.common.C
 import androidx.media3.common.MediaItem
+import androidx.media3.common.PlaybackException
 import androidx.media3.common.Player
 import androidx.media3.common.util.UnstableApi
 import androidx.media3.datasource.DataSource
@@ -20,11 +21,26 @@ import com.faysoft.tvambience.TvAmbienceApplication
 import com.faysoft.tvambience.data.model.MusicTrack
 import com.faysoft.tvambience.data.model.SceneItem
 import com.faysoft.tvambience.data.model.VisualType
+import com.faysoft.tvambience.data.repository.RadioStation
 
 @OptIn(UnstableApi::class)
 class AmbiencePlayerEngine(context: Context) {
 
     private val mediaSourceFactory = DefaultMediaSourceFactory(createSmartDataSourceFactory(context))
+    private val liveHttpMediaSourceFactory = DefaultMediaSourceFactory(
+        DefaultHttpDataSource.Factory()
+            .setAllowCrossProtocolRedirects(true)
+            .setConnectTimeoutMs(10_000)
+            .setReadTimeoutMs(15_000)
+            .setUserAgent("OmniAtmosTV/1.0")
+    )
+
+    var onRadioPlaybackError: ((String) -> Unit)? = null
+
+    private var currentSceneId: String? = null
+    private var currentAmbienceUri: String? = null
+    private var currentMusicUri: String? = null
+    private var isLiveRadioLoaded: Boolean = false
 
     val videoPlayer: ExoPlayer = ExoPlayer.Builder(context)
         .setMediaSourceFactory(mediaSourceFactory)
@@ -68,6 +84,17 @@ class AmbiencePlayerEngine(context: Context) {
                     .build(),
                 /* handleAudioFocus = */ false
             )
+            addListener(object : Player.Listener {
+                override fun onPlayerError(error: PlaybackException) {
+                    if (isLiveRadioLoaded) {
+                        isLiveRadioLoaded = false
+                        currentMusicUri = null
+                        stop()
+                        clearMediaItems()
+                        onRadioPlaybackError?.invoke(error.errorCodeName)
+                    }
+                }
+            })
         }
 
     private fun createSmartDataSourceFactory(context: Context): DataSource.Factory {
@@ -126,9 +153,19 @@ class AmbiencePlayerEngine(context: Context) {
         }
     }
 
-    private var currentSceneId: String? = null
-    private var currentAmbienceUri: String? = null
-    private var currentMusicUri: String? = null
+    fun isOwnMusicCurrentlyPlaying(): Boolean =
+        musicPlayer.playWhenReady && currentMusicUri != null && musicPlayer.volume > 0f
+
+    fun playRadioStation(station: RadioStation, state: PlayerUiState) {
+        isLiveRadioLoaded = true
+        currentMusicUri = station.streamUrl
+        musicPlayer.repeatMode = Player.REPEAT_MODE_OFF
+        musicPlayer.setMediaSource(
+            liveHttpMediaSourceFactory.createMediaSource(MediaItem.fromUri(station.streamUrl))
+        )
+        musicPlayer.prepare()
+        applyPlaybackAndVolumes(state)
+    }
 
     fun loadScene(scene: SceneItem, state: PlayerUiState) {
         currentSceneId = scene.id
@@ -156,7 +193,19 @@ class AmbiencePlayerEngine(context: Context) {
             ambiencePlayer.clearMediaItems()
         }
 
-        // 3. Music channel
+        // 3. Music channel (preserve active live radio across theme switches)
+        val radio = state.activeRadioStation
+        if (radio != null) {
+            if (isLiveRadioLoaded && currentMusicUri == radio.streamUrl) {
+                applyPlaybackAndVolumes(state)
+            } else {
+                playRadioStation(radio, state)
+            }
+            return
+        }
+
+        isLiveRadioLoaded = false
+        musicPlayer.repeatMode = Player.REPEAT_MODE_ONE
         val track = state.activeMusicTrack
         if (track != null) {
             currentMusicUri = track.assetUri
@@ -224,7 +273,10 @@ class AmbiencePlayerEngine(context: Context) {
     }
 
     fun switchMusicTrack(track: MusicTrack, state: PlayerUiState) {
-        if (currentMusicUri != track.assetUri) {
+        val wasLiveRadio = isLiveRadioLoaded
+        isLiveRadioLoaded = false
+        musicPlayer.repeatMode = Player.REPEAT_MODE_ONE
+        if (wasLiveRadio || currentMusicUri != track.assetUri) {
             currentMusicUri = track.assetUri
             musicPlayer.setMediaItem(MediaItem.fromUri(track.assetUri))
             musicPlayer.prepare()
@@ -242,7 +294,7 @@ class AmbiencePlayerEngine(context: Context) {
         val effectiveMusic = AudioMixCalculator.effectiveMusicVolume(
             mode = state.audioMode,
             volume = state.musicVolume,
-            hasMusic = scene.hasMusic
+            hasMusic = state.hasAnyMusicSource
         )
 
         if (scene.visualType == VisualType.VIDEO) {
@@ -262,6 +314,7 @@ class AmbiencePlayerEngine(context: Context) {
         currentSceneId = null
         currentAmbienceUri = null
         currentMusicUri = null
+        isLiveRadioLoaded = false
         videoPlayer.stop()
         videoPlayer.clearMediaItems()
         ambiencePlayer.stop()

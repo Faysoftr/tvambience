@@ -73,6 +73,7 @@ import com.faysoft.tvambience.data.model.AudioMode
 import com.faysoft.tvambience.data.model.SceneItem
 import com.faysoft.tvambience.data.model.VisualType
 import com.faysoft.tvambience.data.preferences.ClockStyle
+import com.faysoft.tvambience.data.repository.RadioStation
 import com.faysoft.tvambience.player.ExternalMusicApp
 import com.faysoft.tvambience.player.PlayerUiState
 import com.faysoft.tvambience.ui.components.requestFocusSafely
@@ -102,6 +103,10 @@ fun PlayerScreen(
     onAdjustAmbienceVolume: (Float) -> Unit,
     onAdjustMusicVolume: (Float) -> Unit,
     onSelectMusicTrack: (Int) -> Unit,
+    onOpenRadioDefaults: () -> Unit,
+    onSearchRadio: (String) -> Unit,
+    onSelectRadioStation: (RadioStation) -> Unit,
+    onStopRadio: () -> Unit,
     onLaunchExternalMusic: (ExternalMusicApp) -> Unit,
     onExternalMediaControl: (Int) -> Unit,
     onCycleSleepTimer: () -> Unit,
@@ -130,9 +135,11 @@ fun PlayerScreen(
     val barPrimaryFocus = remember { FocusRequester() }
     val barSlideshowFocus = remember { FocusRequester() }
     val barAudioMixerBtnFocus = remember { FocusRequester() }
+    val barRadioBtnFocus = remember { FocusRequester() }
     val barScenesBtnFocus = remember { FocusRequester() }
     val barSettingsBtnFocus = remember { FocusRequester() }
     val audioDrawerInitialFocus = remember { FocusRequester() }
+    val radioModalInitialFocus = remember { FocusRequester() }
     val settingsDrawerInitialFocus = remember { FocusRequester() }
     val filmstripInitialFocus = remember { FocusRequester() }
 
@@ -159,7 +166,8 @@ fun PlayerScreen(
     // Auto-hide timeout depending on active overlay mode
     LaunchedEffect(overlayMode, lastInteractionTick) {
         val timeoutMs = when (overlayMode) {
-            PlayerOverlayMode.HIDDEN -> return@LaunchedEffect
+            PlayerOverlayMode.HIDDEN,
+            PlayerOverlayMode.RADIO_SEARCH -> return@LaunchedEffect
             PlayerOverlayMode.BOTTOM_BAR -> 7000L
             PlayerOverlayMode.AUDIO_MIXER,
             PlayerOverlayMode.SETTINGS,
@@ -170,7 +178,7 @@ fun PlayerScreen(
         overlayMode = PlayerOverlayMode.HIDDEN
     }
 
-    // Clean focus hand-off across all 5 overlay modes
+    // Clean focus hand-off across all overlay modes
     LaunchedEffect(overlayMode) {
         when (overlayMode) {
             PlayerOverlayMode.HIDDEN -> {
@@ -180,6 +188,7 @@ fun PlayerScreen(
             PlayerOverlayMode.BOTTOM_BAR -> {
                 val target = when (previousOverlayMode) {
                     PlayerOverlayMode.AUDIO_MIXER -> barAudioMixerBtnFocus
+                    PlayerOverlayMode.RADIO_SEARCH -> barRadioBtnFocus
                     PlayerOverlayMode.SETTINGS -> barSettingsBtnFocus
                     PlayerOverlayMode.SCENE_FILMSTRIP -> barScenesBtnFocus
                     else -> {
@@ -193,6 +202,7 @@ fun PlayerScreen(
                 requestFocusSafely(target)
             }
             PlayerOverlayMode.AUDIO_MIXER -> requestFocusSafely(audioDrawerInitialFocus)
+            PlayerOverlayMode.RADIO_SEARCH -> requestFocusSafely(radioModalInitialFocus)
             PlayerOverlayMode.SETTINGS -> requestFocusSafely(settingsDrawerInitialFocus)
             PlayerOverlayMode.SCENE_FILMSTRIP -> requestFocusSafely(filmstripInitialFocus)
         }
@@ -201,6 +211,7 @@ fun PlayerScreen(
     BackHandler {
         when (overlayMode) {
             PlayerOverlayMode.AUDIO_MIXER,
+            PlayerOverlayMode.RADIO_SEARCH,
             PlayerOverlayMode.SETTINGS -> touchInteraction(PlayerOverlayMode.BOTTOM_BAR)
             PlayerOverlayMode.SCENE_FILMSTRIP -> {
                 if (filmstripOpenedFromHidden) {
@@ -215,6 +226,7 @@ fun PlayerScreen(
     }
 
     val isDrawerOpen = overlayMode == PlayerOverlayMode.AUDIO_MIXER ||
+        overlayMode == PlayerOverlayMode.RADIO_SEARCH ||
         overlayMode == PlayerOverlayMode.SETTINGS
 
     val backdropBlurDp by animateDpAsState(
@@ -406,6 +418,7 @@ fun PlayerScreen(
                 primaryFocusRequester = barPrimaryFocus,
                 slideshowFocusRequester = barSlideshowFocus,
                 audioMixerButtonRequester = barAudioMixerBtnFocus,
+                radioButtonRequester = barRadioBtnFocus,
                 scenesButtonRequester = barScenesBtnFocus,
                 settingsButtonRequester = barSettingsBtnFocus,
                 onInteraction = { touchInteraction() },
@@ -431,6 +444,10 @@ fun PlayerScreen(
                 },
                 onOpenAudioMixer = {
                     touchInteraction(PlayerOverlayMode.AUDIO_MIXER)
+                },
+                onOpenRadioSearch = {
+                    onOpenRadioDefaults()
+                    touchInteraction(PlayerOverlayMode.RADIO_SEARCH)
                 },
                 onOpenFilmstrip = {
                     filmstripOpenedFromHidden = false
@@ -488,6 +505,14 @@ fun PlayerScreen(
                     touchInteraction()
                     onSelectMusicTrack(index)
                 },
+                onOpenRadioSearch = {
+                    onOpenRadioDefaults()
+                    touchInteraction(PlayerOverlayMode.RADIO_SEARCH)
+                },
+                onStopRadio = {
+                    touchInteraction()
+                    onStopRadio()
+                },
                 onLaunchExternalMusic = { app ->
                     touchInteraction()
                     onLaunchExternalMusic(app)
@@ -495,6 +520,33 @@ fun PlayerScreen(
                 onExternalMediaControl = { keyCode ->
                     touchInteraction()
                     onExternalMediaControl(keyCode)
+                }
+            )
+        }
+
+        // 7B-2. Layer 2 — Centered In-App Live Radio & Music Search Modal
+        AnimatedVisibility(
+            visible = overlayMode == PlayerOverlayMode.RADIO_SEARCH,
+            enter = fadeIn(tween(220)) + scaleIn(tween(240), initialScale = 0.94f),
+            exit = fadeOut(tween(180)) + scaleOut(tween(180), targetScale = 0.96f),
+            modifier = Modifier.align(Alignment.Center)
+        ) {
+            PlayerRadioSearchModal(
+                uiState = uiState,
+                accent = accent,
+                initialFocusRequester = radioModalInitialFocus,
+                onInteraction = { touchInteraction() },
+                onSearchRadio = { query ->
+                    touchInteraction()
+                    onSearchRadio(query)
+                },
+                onSelectRadioStation = { station ->
+                    touchInteraction()
+                    onSelectRadioStation(station)
+                },
+                onStopRadio = {
+                    touchInteraction()
+                    onStopRadio()
                 }
             )
         }

@@ -233,4 +233,19 @@
     <string name="external_music_play_pause">Пауза / Старт</string>
     <string name="external_music_next">Вперёд</string>
     <string name="external_music_switched_toast">Режим внешней музыки: атмосфера включена</string>
+    <string name="player_live_radio">Онлайн-радио</string>
+    <string name="radio_modal_title">Онлайн-радио и музыка</string>
+    <string name="radio_modal_subtitle">Ищите станции и слушайте их вместе с фоновыми звуками</string>
+    <string name="radio_search_placeholder">Жанр или станция (напр. Disco, Jazz)</string>
+    <string name="radio_search_action">Поиск</string>
+    <string name="radio_quick_genres_label">Быстрые жанры</string>
+    <string name="radio_searching">Поиск станций...</string>
+    <string name="radio_search_empty">HTTPS-станции не найдены. Попробуйте другой жанр.</string>
+    <string name="radio_search_error">Нет связи с каталогом радио. Проверьте интернет.</string>
+    <string name="radio_now_playing_prefix">Играет</string>
+    <string name="radio_stop_action">Стоп</string>
+    <string name="radio_playing_toast_fmt">Радио: %1$s</string>
+    <string name="radio_stopped_toast">Возврат к встроенной музыке</string>
+    <string name="radio_stream_error_toast">Радиопоток недоступен</string>
+    <string name="external_music_auto_muted_toast">Обнаружена внешняя музыка — фон активен</string>
 </resources>

@@ -233,4 +233,19 @@
     <string name="external_music_play_pause">播放 / 暂停</string>
     <string name="external_music_next">下一首</string>
     <string name="external_music_switched_toast">外部音乐模式：环境音已开启</string>
+    <string name="player_live_radio">在线电台</string>
+    <string name="radio_modal_title">在线电台与音乐</string>
+    <string name="radio_modal_subtitle">搜索在线电台，与环境音效同时播放</string>
+    <string name="radio_search_placeholder">搜索风格或电台（如 Disco、Jazz、Lo-Fi）</string>
+    <string name="radio_search_action">搜索</string>
+    <string name="radio_quick_genres_label">热门风格</string>
+    <string name="radio_searching">正在搜索电台...</string>
+    <string name="radio_search_empty">未找到 HTTPS 电台，请尝试其他风格。</string>
+    <string name="radio_search_error">无法连接电台目录，请检查网络。</string>
+    <string name="radio_now_playing_prefix">正在播放</string>
+    <string name="radio_stop_action">停止</string>
+    <string name="radio_playing_toast_fmt">电台：%1$s</string>
+    <string name="radio_stopped_toast">已返回内置音乐</string>
+    <string name="radio_stream_error_toast">电台流暂不可用</string>
+    <string name="external_music_auto_muted_toast">检测到外部音乐 — 环境音保持开启</string>
 </resources>

@@ -233,4 +233,19 @@
     <string name="external_music_play_pause">Play / Pause</string>
     <string name="external_music_next">Weiter</string>
     <string name="external_music_switched_toast">Externer Musikmodus: Atmosphäre aktiv</string>
+    <string name="player_live_radio">Live-Radio</string>
+    <string name="radio_modal_title">Live-Radio &amp; Musik</string>
+    <string name="radio_modal_subtitle">Suche Live-Sender und höre sie mit deiner Ambience</string>
+    <string name="radio_search_placeholder">Genre oder Sender suchen (z. B. Disco, Jazz)</string>
+    <string name="radio_search_action">Suchen</string>
+    <string name="radio_quick_genres_label">Schnellauswahl</string>
+    <string name="radio_searching">Sender werden gesucht...</string>
+    <string name="radio_search_empty">Keine HTTPS-Sender gefunden. Versuche ein anderes Genre.</string>
+    <string name="radio_search_error">Radioverzeichnis nicht erreichbar. Prüfe die Verbindung.</string>
+    <string name="radio_now_playing_prefix">Läuft</string>
+    <string name="radio_stop_action">Stopp</string>
+    <string name="radio_playing_toast_fmt">Radio: %1$s</string>
+    <string name="radio_stopped_toast">Zur integrierten Musik gewechselt</string>
+    <string name="radio_stream_error_toast">Radiostream nicht verfügbar</string>
+    <string name="external_music_auto_muted_toast">Externe Musik erkannt — Ambience bleibt aktiv</string>
 </resources>

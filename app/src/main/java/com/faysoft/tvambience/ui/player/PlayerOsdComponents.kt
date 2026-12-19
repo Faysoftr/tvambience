@@ -24,12 +24,17 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyRow
+import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.BasicTextField
+import androidx.compose.foundation.text.KeyboardActions
+import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
@@ -53,10 +58,13 @@ import androidx.compose.material.icons.rounded.Pause
 import androidx.compose.material.icons.rounded.PhotoLibrary
 import androidx.compose.material.icons.rounded.PlayArrow
 import androidx.compose.material.icons.rounded.PlayCircle
+import androidx.compose.material.icons.rounded.Radio
 import androidx.compose.material.icons.rounded.Remove
+import androidx.compose.material.icons.rounded.Search
 import androidx.compose.material.icons.rounded.Settings
 import androidx.compose.material.icons.rounded.SkipNext
 import androidx.compose.material.icons.rounded.SkipPrevious
+import androidx.compose.material.icons.rounded.Stop
 import androidx.compose.material.icons.rounded.Tune
 import androidx.compose.material.icons.rounded.Videocam
 import androidx.compose.runtime.Composable
@@ -78,6 +86,7 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.input.key.KeyEventType
 import androidx.compose.ui.input.key.onPreviewKeyEvent
@@ -85,7 +94,9 @@ import androidx.compose.ui.input.key.type
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
@@ -111,6 +122,8 @@ import com.faysoft.tvambience.data.model.SceneItem
 import com.faysoft.tvambience.data.model.VisualType
 import com.faysoft.tvambience.data.preferences.AppLanguage
 import com.faysoft.tvambience.data.preferences.ClockStyle
+import com.faysoft.tvambience.data.repository.RadioBrowserRepository
+import com.faysoft.tvambience.data.repository.RadioStation
 import com.faysoft.tvambience.player.ExternalMusicApp
 import com.faysoft.tvambience.player.PlayerUiState
 import com.faysoft.tvambience.ui.components.TvPivotBringIntoViewSpec
@@ -126,6 +139,7 @@ enum class PlayerOverlayMode {
     HIDDEN,
     BOTTOM_BAR,
     AUDIO_MIXER,
+    RADIO_SEARCH,
     SETTINGS,
     SCENE_FILMSTRIP
 }
@@ -139,6 +153,7 @@ fun PlayerMinimalBottomBar(
     primaryFocusRequester: FocusRequester,
     slideshowFocusRequester: FocusRequester,
     audioMixerButtonRequester: FocusRequester,
+    radioButtonRequester: FocusRequester,
     scenesButtonRequester: FocusRequester,
     settingsButtonRequester: FocusRequester,
     onInteraction: () -> Unit,
@@ -148,6 +163,7 @@ fun PlayerMinimalBottomBar(
     onToggleSlideshow: () -> Unit,
     onSwitchToVideo: () -> Unit,
     onOpenAudioMixer: () -> Unit,
+    onOpenRadioSearch: () -> Unit,
     onOpenFilmstrip: () -> Unit,
     onOpenSettings: () -> Unit,
     onToggleFavorite: () -> Unit,
@@ -232,6 +248,15 @@ fun PlayerMinimalBottomBar(
                         )
                     }
 
+                    uiState.activeRadioStation?.let { station ->
+                        StatusChip(
+                            icon = Icons.Rounded.Radio,
+                            text = station.name.take(22),
+                            accent = accent,
+                            highlighted = true
+                        )
+                    }
+
                     StatusChip(
                         icon = audioModeIcon(uiState.audioMode),
                         text = audioModeShortLabel(uiState.audioMode),
@@ -282,7 +307,7 @@ fun PlayerMinimalBottomBar(
             }
 
             // Row 1.5: Instant Quick Dual-Channel Volume Controls
-            if (scene.hasAmbienceAudio || scene.hasMusic) {
+            if (scene.hasAmbienceAudio || uiState.hasAnyMusicSource) {
                 Row(
                     modifier = Modifier.fillMaxWidth(),
                     horizontalArrangement = Arrangement.spacedBy(12.dp),
@@ -302,10 +327,11 @@ fun PlayerMinimalBottomBar(
                             onIncrease = { onAdjustAmbienceVolume(0.10f) }
                         )
                     }
-                    if (scene.hasMusic) {
+                    if (uiState.hasAnyMusicSource) {
                         InlineQuickVolumeControl(
-                            icon = Icons.Rounded.Audiotrack,
-                            label = stringResource(R.string.volume_music_prefix),
+                            icon = if (uiState.activeRadioStation != null) Icons.Rounded.Radio else Icons.Rounded.Audiotrack,
+                            label = uiState.activeRadioStation?.name
+                                ?: stringResource(R.string.volume_music_prefix),
                             volume = uiState.musicVolume,
                             active = uiState.musicActive,
                             accent = accent,
@@ -396,6 +422,15 @@ fun PlayerMinimalBottomBar(
                     )
 
                     OsdActionPill(
+                        icon = Icons.Rounded.Radio,
+                        label = stringResource(R.string.player_live_radio),
+                        selected = uiState.activeRadioStation != null,
+                        accent = accent,
+                        modifier = Modifier.focusRequester(radioButtonRequester),
+                        onClick = onOpenRadioSearch
+                    )
+
+                    OsdActionPill(
                         icon = Icons.Rounded.PhotoLibrary,
                         label = stringResource(R.string.player_scenes),
                         selected = false,
@@ -477,6 +512,8 @@ fun PlayerAudioMixerDrawer(
     onAdjustAmbienceVolume: (Float) -> Unit,
     onAdjustMusicVolume: (Float) -> Unit,
     onSelectMusicTrack: (Int) -> Unit,
+    onOpenRadioSearch: () -> Unit,
+    onStopRadio: () -> Unit,
     onLaunchExternalMusic: (ExternalMusicApp) -> Unit,
     onExternalMediaControl: (Int) -> Unit,
     modifier: Modifier = Modifier
@@ -579,7 +616,7 @@ fun PlayerAudioMixerDrawer(
                     icon = Icons.Rounded.MusicNote,
                     label = stringResource(R.string.audio_mode_music),
                     selected = uiState.audioMode == AudioMode.MUSIC_ONLY,
-                    enabled = scene.hasMusic,
+                    enabled = uiState.hasAnyMusicSource,
                     accent = accent,
                     modifier = Modifier.weight(1f),
                     onClick = { onSelectAudioMode(AudioMode.MUSIC_ONLY) }
@@ -588,7 +625,7 @@ fun PlayerAudioMixerDrawer(
                     icon = Icons.Rounded.LibraryMusic,
                     label = stringResource(R.string.audio_mode_both),
                     selected = uiState.audioMode == AudioMode.BOTH,
-                    enabled = scene.hasAmbienceAudio && scene.hasMusic,
+                    enabled = scene.hasAmbienceAudio && uiState.hasAnyMusicSource,
                     accent = accent,
                     modifier = Modifier.weight(1f),
                     onClick = { onSelectAudioMode(AudioMode.BOTH) }
@@ -597,7 +634,7 @@ fun PlayerAudioMixerDrawer(
         }
 
         // Section 2: Stacked Vertical Sliders (No horizontal neighbors -> zero D-pad trap)
-        if (scene.hasAmbienceAudio || scene.hasMusic) {
+        if (scene.hasAmbienceAudio || uiState.hasAnyMusicSource) {
             Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 Row(
                     modifier = Modifier.fillMaxWidth(),
@@ -626,10 +663,11 @@ fun PlayerAudioMixerDrawer(
                     )
                 }
 
-                if (scene.hasMusic) {
+                if (uiState.hasAnyMusicSource) {
                     TvDrawerVolumeSlider(
-                        icon = Icons.Rounded.Audiotrack,
-                        label = stringResource(R.string.volume_music_prefix),
+                        icon = if (uiState.activeRadioStation != null) Icons.Rounded.Radio else Icons.Rounded.Audiotrack,
+                        label = uiState.activeRadioStation?.name
+                            ?: stringResource(R.string.volume_music_prefix),
                         volume = uiState.musicVolume,
                         active = uiState.musicActive,
                         accent = accent,
@@ -644,7 +682,9 @@ fun PlayerAudioMixerDrawer(
             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 DrawerSectionHeader(title = stringResource(R.string.drawer_tracks_section))
                 scene.musicTracks.forEachIndexed { index, track ->
-                    val isSelected = index == uiState.selectedMusicIndex && uiState.musicActive
+                    val isSelected = index == uiState.selectedMusicIndex &&
+                        uiState.musicActive &&
+                        uiState.activeRadioStation == null
                     TrackSelectRow(
                         track = track,
                         selected = isSelected,
@@ -655,9 +695,35 @@ fun PlayerAudioMixerDrawer(
             }
         }
 
-        // Section 4: External Music (Spotify / YouTube Music) Co-existence & Media Controls
+        // Section 4: In-App Live Radio + External Music (Spotify / YouTube Music)
         Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
             DrawerSectionHeader(title = stringResource(R.string.drawer_external_music_section))
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(8.dp)
+            ) {
+                MixerModeButton(
+                    icon = Icons.Rounded.Radio,
+                    label = uiState.activeRadioStation?.name
+                        ?: stringResource(R.string.player_live_radio),
+                    selected = uiState.activeRadioStation != null,
+                    enabled = true,
+                    accent = accent,
+                    modifier = Modifier.weight(1f),
+                    onClick = onOpenRadioSearch
+                )
+                if (uiState.activeRadioStation != null) {
+                    MixerModeButton(
+                        icon = Icons.Rounded.Stop,
+                        label = stringResource(R.string.radio_stop_action),
+                        selected = false,
+                        enabled = true,
+                        accent = accent,
+                        modifier = Modifier.width(156.dp),
+                        onClick = onStopRadio
+                    )
+                }
+            }
             Text(
                 text = stringResource(R.string.drawer_external_music_hint),
                 color = AmbienceColors.MutedText,
@@ -1877,4 +1943,412 @@ internal fun atmosphericEffectModeLabel(mode: AtmosphericEffectMode): String = w
     AtmosphericEffectMode.DUST_WIND -> stringResource(R.string.effect_mode_dust)
     AtmosphericEffectMode.FIREFLIES -> stringResource(R.string.effect_mode_fireflies)
     AtmosphericEffectMode.STARLIGHT -> stringResource(R.string.effect_mode_starlight)
+}
+
+@OptIn(ExperimentalTvMaterial3Api::class)
+@Composable
+fun PlayerRadioSearchModal(
+    uiState: PlayerUiState,
+    accent: Color,
+    initialFocusRequester: FocusRequester,
+    onInteraction: () -> Unit,
+    onSearchRadio: (String) -> Unit,
+    onSelectRadioStation: (RadioStation) -> Unit,
+    onStopRadio: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    var localQuery by remember(uiState.radioSearchQuery) {
+        mutableStateOf(uiState.radioSearchQuery)
+    }
+    val focusedInk = contrastingOnAccent(accent)
+
+    Column(
+        modifier = modifier
+            .padding(18.dp)
+            .width(640.dp)
+            .heightIn(max = 510.dp)
+            .themeNeonGlassSurface(
+                accent = accent,
+                cornerRadius = 24.dp,
+                glowSpread = 16.dp,
+                glowAlpha = 0.30f
+            )
+            .onPreviewKeyEvent { event ->
+                if (event.type == KeyEventType.KeyDown) {
+                    onInteraction()
+                }
+                false
+            }
+            .padding(22.dp),
+        verticalArrangement = Arrangement.spacedBy(12.dp)
+    ) {
+        // Header
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.SpaceBetween,
+            verticalAlignment = Alignment.Top
+        ) {
+            Column(
+                modifier = Modifier.weight(1f),
+                verticalArrangement = Arrangement.spacedBy(2.dp)
+            ) {
+                Text(
+                    text = stringResource(R.string.radio_modal_title),
+                    color = AmbienceColors.OnSurface,
+                    fontSize = 20.sp,
+                    fontWeight = FontWeight.Bold
+                )
+                Text(
+                    text = stringResource(R.string.radio_modal_subtitle),
+                    color = AmbienceColors.SecondaryText,
+                    fontSize = 12.sp,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis
+                )
+            }
+            Spacer(modifier = Modifier.width(12.dp))
+            Text(
+                text = stringResource(R.string.modal_back_close_hint),
+                color = AmbienceColors.SecondaryText,
+                fontSize = 11.sp,
+                fontWeight = FontWeight.Medium,
+                modifier = Modifier
+                    .clip(RoundedCornerShape(8.dp))
+                    .background(AmbienceColors.GlassChip)
+                    .border(1.dp, AmbienceColors.GlassBorderSubtle, RoundedCornerShape(8.dp))
+                    .padding(horizontal = 10.dp, vertical = 5.dp)
+            )
+        }
+
+        // Active live radio banner
+        uiState.activeRadioStation?.let { activeStation ->
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clip(RoundedCornerShape(12.dp))
+                    .background(accent.copy(alpha = 0.16f))
+                    .border(1.dp, accent.copy(alpha = 0.55f), RoundedCornerShape(12.dp))
+                    .padding(horizontal = 12.dp, vertical = 8.dp),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Row(
+                    modifier = Modifier.weight(1f),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Icon(
+                        imageVector = Icons.Rounded.Radio,
+                        contentDescription = null,
+                        tint = accent,
+                        modifier = Modifier.size(18.dp)
+                    )
+                    Column(verticalArrangement = Arrangement.spacedBy(1.dp)) {
+                        Text(
+                            text = "${stringResource(R.string.radio_now_playing_prefix)}: ${activeStation.name}",
+                            color = AmbienceColors.OnSurface,
+                            fontSize = 13.sp,
+                            fontWeight = FontWeight.SemiBold,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis
+                        )
+                        if (activeStation.badgeText.isNotBlank()) {
+                            Text(
+                                text = activeStation.badgeText,
+                                color = accent,
+                                fontSize = 11.sp,
+                                maxLines = 1
+                            )
+                        }
+                    }
+                }
+                Spacer(modifier = Modifier.width(10.dp))
+                MixerModeButton(
+                    icon = Icons.Rounded.Stop,
+                    label = stringResource(R.string.radio_stop_action),
+                    selected = false,
+                    enabled = true,
+                    accent = accent,
+                    onClick = onStopRadio
+                )
+            }
+        }
+
+        // Quick Genre Chips Row (1-click instant search, initial D-pad focus)
+        Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            DrawerSectionHeader(title = stringResource(R.string.radio_quick_genres_label))
+            LazyRow(
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                itemsIndexed(RadioBrowserRepository.QUICK_GENRES) { idx, genre ->
+                    val isSelected = uiState.radioSearchQuery.equals(genre, ignoreCase = true)
+                    Button(
+                        onClick = {
+                            localQuery = genre
+                            onSearchRadio(genre)
+                        },
+                        modifier = if (idx == 0) {
+                            Modifier
+                                .height(36.dp)
+                                .focusRequester(initialFocusRequester)
+                        } else {
+                            Modifier.height(36.dp)
+                        },
+                        contentPadding = PaddingValues(horizontal = 14.dp, vertical = 6.dp),
+                        shape = ButtonDefaults.shape(shape = RoundedCornerShape(50)),
+                        scale = ButtonDefaults.scale(focusedScale = 1.05f),
+                        colors = ButtonDefaults.colors(
+                            containerColor = if (isSelected) {
+                                accent.copy(alpha = 0.25f)
+                            } else {
+                                neonSurfaceBase(accent, AmbienceColors.GlassChip, 0.09f)
+                            },
+                            contentColor = if (isSelected) accent else AmbienceColors.OnSurface,
+                            focusedContainerColor = accent,
+                            focusedContentColor = focusedInk
+                        ),
+                        border = ButtonDefaults.border(
+                            border = Border(
+                                border = BorderStroke(
+                                    1.dp,
+                                    if (isSelected) accent else accent.copy(alpha = 0.24f)
+                                ),
+                                shape = RoundedCornerShape(50)
+                            ),
+                            focusedBorder = Border(
+                                border = BorderStroke(1.5.dp, neonGlowAccent(accent)),
+                                shape = RoundedCornerShape(50)
+                            )
+                        )
+                    ) {
+                        Text(
+                            text = genre.replaceFirstChar { it.uppercase() },
+                            fontSize = 12.sp,
+                            fontWeight = FontWeight.SemiBold,
+                            maxLines = 1
+                        )
+                    }
+                }
+            }
+        }
+
+        // TV-friendly Search Input + Search Button
+        var inputFocused by remember { mutableStateOf(false) }
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Box(
+                modifier = Modifier
+                    .weight(1f)
+                    .height(44.dp)
+                    .clip(RoundedCornerShape(12.dp))
+                    .background(neonSurfaceBase(accent, AmbienceColors.GlassChip, 0.11f))
+                    .border(
+                        width = if (inputFocused) 1.5.dp else 1.dp,
+                        color = if (inputFocused) neonGlowAccent(accent) else accent.copy(alpha = 0.28f),
+                        shape = RoundedCornerShape(12.dp)
+                    )
+                    .onFocusChanged { inputFocused = it.hasFocus }
+                    .padding(horizontal = 14.dp),
+                contentAlignment = Alignment.CenterStart
+            ) {
+                if (localQuery.isEmpty()) {
+                    Text(
+                        text = stringResource(R.string.radio_search_placeholder),
+                        color = AmbienceColors.MutedText,
+                        fontSize = 14.sp,
+                        maxLines = 1
+                    )
+                }
+                BasicTextField(
+                    value = localQuery,
+                    onValueChange = { localQuery = it },
+                    singleLine = true,
+                    textStyle = TextStyle(
+                        color = AmbienceColors.OnSurface,
+                        fontSize = 14.sp,
+                        fontWeight = FontWeight.Medium
+                    ),
+                    cursorBrush = SolidColor(accent),
+                    keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search),
+                    keyboardActions = KeyboardActions(
+                        onSearch = { onSearchRadio(localQuery) }
+                    ),
+                    modifier = Modifier.fillMaxWidth()
+                )
+            }
+            MixerModeButton(
+                icon = Icons.Rounded.Search,
+                label = stringResource(R.string.radio_search_action),
+                selected = false,
+                enabled = true,
+                accent = accent,
+                onClick = { onSearchRadio(localQuery) }
+            )
+        }
+
+        // Results List
+        Box(
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(210.dp)
+        ) {
+            when {
+                uiState.radioSearchLoading -> {
+                    Box(
+                        modifier = Modifier.fillMaxSize(),
+                        contentAlignment = Alignment.Center
+                    ) {
+                        Text(
+                            text = stringResource(R.string.radio_searching),
+                            color = accent,
+                            fontSize = 14.sp,
+                            fontWeight = FontWeight.Medium
+                        )
+                    }
+                }
+
+                uiState.radioSearchError -> {
+                    Box(
+                        modifier = Modifier.fillMaxSize(),
+                        contentAlignment = Alignment.Center
+                    ) {
+                        Text(
+                            text = stringResource(R.string.radio_search_error),
+                            color = AmbienceColors.SecondaryText,
+                            fontSize = 14.sp,
+                            textAlign = TextAlign.Center
+                        )
+                    }
+                }
+
+                uiState.radioSearchResults.isEmpty() -> {
+                    Box(
+                        modifier = Modifier.fillMaxSize(),
+                        contentAlignment = Alignment.Center
+                    ) {
+                        Text(
+                            text = stringResource(R.string.radio_search_empty),
+                            color = AmbienceColors.SecondaryText,
+                            fontSize = 14.sp,
+                            textAlign = TextAlign.Center
+                        )
+                    }
+                }
+
+                else -> {
+                    LazyColumn(
+                        verticalArrangement = Arrangement.spacedBy(6.dp),
+                        modifier = Modifier.fillMaxSize()
+                    ) {
+                        items(
+                            items = uiState.radioSearchResults,
+                            key = { it.id }
+                        ) { station ->
+                            val isActive = uiState.activeRadioStation?.id == station.id
+                            RadioStationRow(
+                                station = station,
+                                selected = isActive,
+                                accent = accent,
+                                onClick = { onSelectRadioStation(station) }
+                            )
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@OptIn(ExperimentalTvMaterial3Api::class)
+@Composable
+private fun RadioStationRow(
+    station: RadioStation,
+    selected: Boolean,
+    accent: Color,
+    onClick: () -> Unit
+) {
+    val focusedInk = contrastingOnAccent(accent)
+    var isFocused by remember { mutableStateOf(false) }
+
+    Button(
+        onClick = onClick,
+        modifier = Modifier
+            .fillMaxWidth()
+            .onFocusChanged { isFocused = it.isFocused },
+        contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp),
+        shape = ButtonDefaults.shape(shape = RoundedCornerShape(12.dp)),
+        scale = ButtonDefaults.scale(focusedScale = 1.02f),
+        colors = ButtonDefaults.colors(
+            containerColor = if (selected) {
+                accent.copy(alpha = 0.22f)
+            } else {
+                neonSurfaceBase(accent, AmbienceColors.GlassChip, 0.08f)
+            },
+            contentColor = AmbienceColors.OnSurface,
+            focusedContainerColor = accent,
+            focusedContentColor = focusedInk
+        ),
+        border = ButtonDefaults.border(
+            border = Border(
+                border = BorderStroke(
+                    width = 1.dp,
+                    color = if (selected) accent else accent.copy(alpha = 0.20f)
+                ),
+                shape = RoundedCornerShape(12.dp)
+            ),
+            focusedBorder = Border(
+                border = BorderStroke(1.5.dp, neonGlowAccent(accent)),
+                shape = RoundedCornerShape(12.dp)
+            )
+        )
+    ) {
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.SpaceBetween,
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Row(
+                modifier = Modifier.weight(1f),
+                horizontalArrangement = Arrangement.spacedBy(10.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Icon(
+                    imageVector = if (selected) Icons.Rounded.GraphicEq else Icons.Rounded.Radio,
+                    contentDescription = null,
+                    tint = if (isFocused) focusedInk else if (selected) accent else AmbienceColors.SecondaryText,
+                    modifier = Modifier.size(18.dp)
+                )
+                Column(verticalArrangement = Arrangement.spacedBy(1.dp)) {
+                    Text(
+                        text = station.name,
+                        fontSize = 14.sp,
+                        fontWeight = if (selected || isFocused) FontWeight.Bold else FontWeight.Medium,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                    if (station.badgeText.isNotBlank()) {
+                        Text(
+                            text = station.badgeText,
+                            color = if (isFocused) focusedInk.copy(alpha = 0.85f) else if (selected) accent else AmbienceColors.MutedText,
+                            fontSize = 11.sp,
+                            maxLines = 1
+                        )
+                    }
+                }
+            }
+            if (selected) {
+                Spacer(modifier = Modifier.width(8.dp))
+                Icon(
+                    imageVector = Icons.Rounded.CheckCircle,
+                    contentDescription = null,
+                    tint = if (isFocused) focusedInk else accent,
+                    modifier = Modifier.size(18.dp)
+                )
+            }
+        }
+    }
 }

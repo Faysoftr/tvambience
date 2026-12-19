@@ -233,4 +233,19 @@
     <string name="external_music_play_pause">再生 / 停止</string>
     <string name="external_music_next">次へ</string>
     <string name="external_music_switched_toast">外部音楽モード：環境音オン</string>
+    <string name="player_live_radio">ライブラジオ</string>
+    <string name="radio_modal_title">ライブラジオ＆音楽</string>
+    <string name="radio_modal_subtitle">ライブ局を検索して環境音と一緒に再生</string>
+    <string name="radio_search_placeholder">ジャンルや局を検索 (例: Disco, Jazz)</string>
+    <string name="radio_search_action">検索</string>
+    <string name="radio_quick_genres_label">おすすめジャンル</string>
+    <string name="radio_searching">局を検索中...</string>
+    <string name="radio_search_empty">HTTPS局が見つかりませんでした。別のジャンルをお試しください。</string>
+    <string name="radio_search_error">ラジオ一覧に接続できません。接続を確認してください。</string>
+    <string name="radio_now_playing_prefix">再生中</string>
+    <string name="radio_stop_action">停止</string>
+    <string name="radio_playing_toast_fmt">ラジオ: %1$s</string>
+    <string name="radio_stopped_toast">内蔵音楽に戻りました</string>
+    <string name="radio_stream_error_toast">ラジオストリームを利用できません</string>
+    <string name="external_music_auto_muted_toast">外部音楽を検出 — 環境音を継続再生</string>
 </resources>

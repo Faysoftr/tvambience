@@ -124,6 +124,7 @@ fun TvAmbienceApp(
         val effectOnToast = stringResource(R.string.player_effect_on_toast)
         val effectOffToast = stringResource(R.string.player_effect_off_toast)
         val externalMusicToast = stringResource(R.string.external_music_switched_toast)
+        val radioStoppedToast = stringResource(R.string.radio_stopped_toast)
 
         TvAmbienceTheme {
             val activeAccentHex = uiState.currentScene?.accentHex
@@ -198,6 +199,20 @@ fun TvAmbienceApp(
                         onAdjustAmbienceVolume = viewModel::adjustAmbienceVolume,
                         onAdjustMusicVolume = viewModel::adjustMusicVolume,
                         onSelectMusicTrack = viewModel::selectMusicTrack,
+                        onOpenRadioDefaults = viewModel::openRadioSearchDefaults,
+                        onSearchRadio = viewModel::searchRadioStations,
+                        onSelectRadioStation = { station ->
+                            viewModel.selectRadioStation(
+                                station = station,
+                                playingToast = localizedContext.getString(
+                                    R.string.radio_playing_toast_fmt,
+                                    station.name
+                                )
+                            )
+                        },
+                        onStopRadio = {
+                            viewModel.stopRadioStation(radioStoppedToast)
+                        },
                         onLaunchExternalMusic = { app ->
                             viewModel.prepareForExternalMusic(externalMusicToast)
                             ExternalMusicBridge.launchApp(activityContext, app)

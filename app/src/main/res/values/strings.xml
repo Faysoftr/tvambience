@@ -233,4 +233,19 @@
     <string name="external_music_play_pause">Play / Pause</string>
     <string name="external_music_next">Next</string>
     <string name="external_music_switched_toast">External music mode: Ambience active</string>
+    <string name="player_live_radio">Live Radio</string>
+    <string name="radio_modal_title">Live Radio &amp; Music</string>
+    <string name="radio_modal_subtitle">Search live stations and listen alongside your ambience sound</string>
+    <string name="radio_search_placeholder">Search genre or station (e.g. Disco, Jazz, Lo-Fi)</string>
+    <string name="radio_search_action">Search</string>
+    <string name="radio_quick_genres_label">Quick Genres</string>
+    <string name="radio_searching">Searching stations...</string>
+    <string name="radio_search_empty">No HTTPS stations found. Try another genre.</string>
+    <string name="radio_search_error">Could not reach radio directory. Check your connection.</string>
+    <string name="radio_now_playing_prefix">Playing</string>
+    <string name="radio_stop_action">Stop</string>
+    <string name="radio_playing_toast_fmt">Radio: %1$s</string>
+    <string name="radio_stopped_toast">Returned to built-in music</string>
+    <string name="radio_stream_error_toast">Radio stream unavailable</string>
+    <string name="external_music_auto_muted_toast">External music detected — ambience active</string>
 </resources>

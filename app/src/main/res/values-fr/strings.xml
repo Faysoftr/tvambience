@@ -233,4 +233,19 @@
     <string name="external_music_play_pause">Lecture / Pause</string>
     <string name="external_music_next">Suivant</string>
     <string name="external_music_switched_toast">Mode musique externe : Ambiance active</string>
+    <string name="player_live_radio">Radio en direct</string>
+    <string name="radio_modal_title">Radio &amp; Musique en direct</string>
+    <string name="radio_modal_subtitle">Recherchez des stations en direct avec votre ambiance sonore</string>
+    <string name="radio_search_placeholder">Genre ou station (ex. Disco, Jazz, Lo-Fi)</string>
+    <string name="radio_search_action">Rechercher</string>
+    <string name="radio_quick_genres_label">Genres rapides</string>
+    <string name="radio_searching">Recherche de stations...</string>
+    <string name="radio_search_empty">Aucune station HTTPS trouvée. Essayez un autre genre.</string>
+    <string name="radio_search_error">Impossible de joindre l\'annuaire radio. Vérifiez la connexion.</string>
+    <string name="radio_now_playing_prefix">En cours</string>
+    <string name="radio_stop_action">Arrêter</string>
+    <string name="radio_playing_toast_fmt">Radio : %1$s</string>
+    <string name="radio_stopped_toast">Retour à la musique intégrée</string>
+    <string name="radio_stream_error_toast">Flux radio indisponible</string>
+    <string name="external_music_auto_muted_toast">Musique externe détectée — ambiance active</string>
 </resources>

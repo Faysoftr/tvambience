@@ -233,4 +233,19 @@
     <string name="external_music_play_pause">تشغيل / إيقاف</string>
     <string name="external_music_next">التالي</string>
     <string name="external_music_switched_toast">وضع الموسيقى الخارجية: الأجواء نشطة</string>
+    <string name="player_live_radio">راديو مباشر</string>
+    <string name="radio_modal_title">راديو وموسيقى مباشرة</string>
+    <string name="radio_modal_subtitle">ابحث عن المحطات المباشرة واستمع مع صوت الأجواء</string>
+    <string name="radio_search_placeholder">ابحث عن نوع أو محطة (مثل Disco أو Jazz)</string>
+    <string name="radio_search_action">بحث</string>
+    <string name="radio_quick_genres_label">أنواع سريعة</string>
+    <string name="radio_searching">جاري البحث عن المحطات...</string>
+    <string name="radio_search_empty">لم يتم العثور على محطات HTTPS. جرّب نوعًا آخر.</string>
+    <string name="radio_search_error">تعذر الاتصال بدليل الراديو. تحقق من الاتصال.</string>
+    <string name="radio_now_playing_prefix">يتم التشغيل</string>
+    <string name="radio_stop_action">إيقاف</string>
+    <string name="radio_playing_toast_fmt">راديو: %1$s</string>
+    <string name="radio_stopped_toast">تمت العودة إلى الموسيقى المدمجة</string>
+    <string name="radio_stream_error_toast">بث الراديو غير متاح</string>
+    <string name="external_music_auto_muted_toast">تم اكتشاف موسيقى خارجية — صوت الأجواء يعمل</string>
 </resources>

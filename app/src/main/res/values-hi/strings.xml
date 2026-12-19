@@ -233,4 +233,19 @@
     <string name="external_music_play_pause">चलाएं / रोकें</string>
     <string name="external_music_next">अगला</string>
     <string name="external_music_switched_toast">बाहरी संगीत मोड: परिवेश ध्वनि चालू</string>
+    <string name="player_live_radio">लाइव रेडियो</string>
+    <string name="radio_modal_title">लाइव रेडियो और संगीत</string>
+    <string name="radio_modal_subtitle">लाइव स्टेशन खोजें और वातावरण ध्वनि के साथ सुनें</string>
+    <string name="radio_search_placeholder">शैली या स्टेशन खोजें (जैसे Disco, Jazz)</string>
+    <string name="radio_search_action">खोजें</string>
+    <string name="radio_quick_genres_label">त्वरित शैलियाँ</string>
+    <string name="radio_searching">स्टेशन खोजे जा रहे हैं...</string>
+    <string name="radio_search_empty">कोई HTTPS स्टेशन नहीं मिला। दूसरी शैली आज़माएँ।</string>
+    <string name="radio_search_error">रेडियो डायरेक्टरी से कनेक्ट नहीं हो सका। कनेक्शन जाँचें।</string>
+    <string name="radio_now_playing_prefix">चल रहा है</string>
+    <string name="radio_stop_action">रोकें</string>
+    <string name="radio_playing_toast_fmt">रेडियो: %1$s</string>
+    <string name="radio_stopped_toast">अंतर्निर्मित संगीत पर वापस आए</string>
+    <string name="radio_stream_error_toast">रेडियो स्ट्रीम उपलब्ध नहीं है</string>
+    <string name="external_music_auto_muted_toast">बाहरी संगीत मिला — वातावरण ध्वनि चालू है</string>
 </resources>

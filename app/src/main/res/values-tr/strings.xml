@@ -233,4 +233,19 @@
     <string name="external_music_play_pause">Oynat / Duraklat</string>
     <string name="external_music_next">Sonraki</string>
     <string name="external_music_switched_toast">Harici müzik modu: Ambians açık</string>
+    <string name="player_live_radio">Canlı Radyo</string>
+    <string name="radio_modal_title">Canlı Radyo ve Müzik</string>
+    <string name="radio_modal_subtitle">Canlı istasyon arayın ve ortam sesiyle birlikte dinleyin</string>
+    <string name="radio_search_placeholder">Tür veya istasyon ara (ör. Disco, Jazz, Lo-Fi)</string>
+    <string name="radio_search_action">Ara</string>
+    <string name="radio_quick_genres_label">Hızlı Türler</string>
+    <string name="radio_searching">İstasyonlar aranıyor...</string>
+    <string name="radio_search_empty">HTTPS istasyon bulunamadı. Başka bir tür deneyin.</string>
+    <string name="radio_search_error">Radyo dizinine ulaşılamadı. Bağlantınızı kontrol edin.</string>
+    <string name="radio_now_playing_prefix">Çalıyor</string>
+    <string name="radio_stop_action">Durdur</string>
+    <string name="radio_playing_toast_fmt">Radyo: %1$s</string>
+    <string name="radio_stopped_toast">Dahili müziğe dönüldü</string>
+    <string name="radio_stream_error_toast">Radyo yayını açılamadı</string>
+    <string name="external_music_auto_muted_toast">Harici müzik algılandı — ortam sesi açık</string>
 </resources>

@@ -233,4 +233,19 @@
     <string name="external_music_play_pause">Reproducir / Pausa</string>
     <string name="external_music_next">Siguiente</string>
     <string name="external_music_switched_toast">Modo música externa: Ambiente activo</string>
+    <string name="player_live_radio">Radio en vivo</string>
+    <string name="radio_modal_title">Radio y música en vivo</string>
+    <string name="radio_modal_subtitle">Busca emisoras en vivo y escúchalas junto con tu ambiente</string>
+    <string name="radio_search_placeholder">Buscar género o emisora (ej. Disco, Jazz)</string>
+    <string name="radio_search_action">Buscar</string>
+    <string name="radio_quick_genres_label">Géneros rápidos</string>
+    <string name="radio_searching">Buscando emisoras...</string>
+    <string name="radio_search_empty">No se encontraron emisoras HTTPS. Prueba otro género.</string>
+    <string name="radio_search_error">No se pudo conectar al directorio. Revisa tu conexión.</string>
+    <string name="radio_now_playing_prefix">Reproduciendo</string>
+    <string name="radio_stop_action">Detener</string>
+    <string name="radio_playing_toast_fmt">Radio: %1$s</string>
+    <string name="radio_stopped_toast">Volviendo a la música integrada</string>
+    <string name="radio_stream_error_toast">Transmisión de radio no disponible</string>
+    <string name="external_music_auto_muted_toast">Música externa detectada — ambiente activo</string>
 </resources>

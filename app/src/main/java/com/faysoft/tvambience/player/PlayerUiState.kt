@@ -4,6 +4,7 @@ import com.faysoft.tvambience.data.model.AudioMode
 import com.faysoft.tvambience.data.model.MusicTrack
 import com.faysoft.tvambience.data.model.SceneItem
 import com.faysoft.tvambience.data.preferences.ClockStyle
+import com.faysoft.tvambience.data.repository.RadioStation
 import com.faysoft.tvambience.ui.player.AtmosphericEffectMode
 
 data class PlayerUiState(
@@ -29,16 +30,25 @@ data class PlayerUiState(
     val slideshowIntervalSeconds: Int = 15,
     val categoryImageIndex: Int = 0,
     val categoryImageCount: Int = 0,
-    val categoryHasVideo: Boolean = false
+    val categoryHasVideo: Boolean = false,
+    val activeRadioStation: RadioStation? = null,
+    val radioSearchQuery: String = "",
+    val radioSearchResults: List<RadioStation> = emptyList(),
+    val radioSearchLoading: Boolean = false,
+    val radioSearchError: Boolean = false,
+    val externalMusicDetected: Boolean = false
 ) {
     val activeMusicTrack: MusicTrack?
         get() = currentScene?.musicTracks?.getOrNull(selectedMusicIndex)
+
+    val hasAnyMusicSource: Boolean
+        get() = currentScene?.hasMusic == true || activeRadioStation != null
 
     val ambienceActive: Boolean
         get() = currentScene?.hasAmbienceAudio == true &&
             (audioMode == AudioMode.AMBIENCE_ONLY || audioMode == AudioMode.BOTH)
 
     val musicActive: Boolean
-        get() = currentScene?.hasMusic == true &&
+        get() = hasAnyMusicSource &&
             (audioMode == AudioMode.MUSIC_ONLY || audioMode == AudioMode.BOTH)
 }

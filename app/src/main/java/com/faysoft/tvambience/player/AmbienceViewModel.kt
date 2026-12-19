@@ -5,6 +5,7 @@ import android.app.Application
 import android.content.Context
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
+import com.faysoft.tvambience.R
 import com.faysoft.tvambience.billing.DonationBillingManager
 import com.faysoft.tvambience.billing.DonationTier
 import com.faysoft.tvambience.billing.DonationUiState
@@ -19,6 +20,8 @@ import com.faysoft.tvambience.data.preferences.SharedPreferencesUserStore
 import com.faysoft.tvambience.data.preferences.UserPreferencesState
 import com.faysoft.tvambience.data.preferences.UserPreferencesStore
 import com.faysoft.tvambience.data.repository.CatalogRepository
+import com.faysoft.tvambience.data.repository.RadioBrowserRepository
+import com.faysoft.tvambience.data.repository.RadioStation
 import com.faysoft.tvambience.data.repository.RemoteCatalogFetcher
 import com.faysoft.tvambience.data.repository.SlideshowNavigator
 import com.faysoft.tvambience.ui.home.HomeCatalogOrganizer
@@ -91,7 +94,16 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
     private var toastJob: Job? = null
     private var sleepJob: Job? = null
     private var slideshowJob: Job? = null
+    private var radioSearchJob: Job? = null
     private var appliedLangCode: String? = null
+    private var radioErrorToastText: String = "Radio stream unavailable"
+    private var externalAutoMutedToastText: String = "External music detected — ambience active"
+
+    private val externalAudioMonitor = ExternalAudioMonitor(
+        context = application.applicationContext,
+        isOwnMusicPlaying = { playerEngine.isOwnMusicCurrentlyPlaying() },
+        onExternalMusicDetected = { handleAutoDetectedExternalMusic() }
+    )
 
     @Volatile
     private var lastRemoteFetchAttemptMs: Long = 0L
@@ -100,6 +112,11 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
     private var lastKnownOnline: Boolean = false
 
     init {
+        playerEngine.onRadioPlaybackError = {
+            viewModelScope.launch(Dispatchers.Main) {
+                handleRadioPlaybackError()
+            }
+        }
         val initLangCode = LocaleHelper.resolveEffectiveCode(initialPrefs.languageTag)
         val initLocalizedCtx = LocaleHelper.createLocalizedContext(
             application.applicationContext,
@@ -209,6 +226,12 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
     fun applyLocalization(langCode: String, localizedContext: Context) {
         if (appliedLangCode == langCode) return
         appliedLangCode = langCode
+        radioErrorToastText = runCatching {
+            localizedContext.getString(R.string.radio_stream_error_toast)
+        }.getOrDefault(radioErrorToastText)
+        externalAutoMutedToastText = runCatching {
+            localizedContext.getString(R.string.external_music_auto_muted_toast)
+        }.getOrDefault(externalAutoMutedToastText)
         repository.updateLocalization(langCode, localizedContext)
         _catalog.value = repository.getCatalog()
 
@@ -257,16 +280,25 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
                 pinnedFirstId = if (scene.visualType == VisualType.IMAGE) scene.id else null
             )
         }
+        val current = _uiState.value
+        val prefs = _userPrefs.value
+        val keepRadio = current.currentScene != null && current.activeRadioStation != null
+        val keepExternalMute = current.currentScene != null && current.externalMusicDetected
         val prefsSnapshot = _userPrefs.value
-        val requestedMode = if (prefsSnapshot.hasCustomAudioPrefs) {
+        val baseRequestedMode = if (prefsSnapshot.hasCustomAudioPrefs) {
             prefsSnapshot.preferredAudioMode
         } else {
             scene.defaultAudioMode
         }
+        val effectiveRequestedMode = when {
+            keepExternalMute -> ExternalMusicBridge.resolveTargetModeForExternalMusic(scene.hasAmbienceAudio)
+            keepRadio -> if (scene.hasAmbienceAudio) AudioMode.BOTH else AudioMode.MUSIC_ONLY
+            else -> baseRequestedMode
+        }
         val resolvedMode = AudioMixCalculator.resolveModeForScene(
-            requested = requestedMode,
+            requested = effectiveRequestedMode,
             hasAmbience = scene.hasAmbienceAudio,
-            hasMusic = scene.hasMusic
+            hasMusic = scene.hasMusic || keepRadio
         )
         val (imgIdx, imgCount) = if (scene.visualType == VisualType.IMAGE) {
             SlideshowNavigator.positionInOrder(orderedImages, scene.id)
@@ -278,8 +310,6 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
 
         recordRecentScene(scene.id)
 
-        val current = _uiState.value
-        val prefs = _userPrefs.value
         val ambienceVol = if (!scene.hasAmbienceAudio) {
             0f
         } else if (prefs.hasCustomAudioPrefs) {
@@ -291,8 +321,10 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
         } else {
             scene.defaultAmbienceVolume.coerceAtLeast(0.15f)
         }
-        val musicVol = if (!scene.hasMusic) {
+        val musicVol = if (!scene.hasMusic && !keepRadio) {
             0f
+        } else if (keepRadio) {
+            current.musicVolume.coerceAtLeast(0.25f)
         } else if (prefs.hasCustomAudioPrefs) {
             if (resolvedMode == AudioMode.MUSIC_ONLY || resolvedMode == AudioMode.BOTH) {
                 prefs.preferredMusicVolume.coerceAtLeast(0.15f)
@@ -325,7 +357,11 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
             slideshowIntervalSeconds = current.slideshowIntervalSeconds,
             categoryImageIndex = imgIdx,
             categoryImageCount = imgCount,
-            categoryHasVideo = categoryScenes.any { it.visualType == VisualType.VIDEO }
+            categoryHasVideo = categoryScenes.any { it.visualType == VisualType.VIDEO },
+            activeRadioStation = if (keepRadio) current.activeRadioStation else null,
+            radioSearchQuery = current.radioSearchQuery,
+            radioSearchResults = current.radioSearchResults,
+            externalMusicDetected = keepExternalMute
         )
 
         _lastHomeSelection.value = HomeSelectionState(
@@ -334,6 +370,7 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
             isSlideshowCard = startSlideshow
         )
         _uiState.value = nextState
+        externalAudioMonitor.markOwnMusicTransition()
         playerEngine.loadScene(scene, nextState)
         restartSlideshowLoopIfActive()
         if (nextState.sleepTimerMinutes != null && sleepJob == null) {
@@ -563,11 +600,16 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
         scheduleToastClear()
     }
 
-    fun prepareForExternalMusic(toastMessage: String? = null) {
+    fun prepareForExternalMusic(
+        toastMessage: String? = null,
+        markExternalDetected: Boolean = true
+    ) {
         _uiState.update { state ->
             val scene = state.currentScene ?: return@update state
             val targetMode = ExternalMusicBridge.resolveTargetModeForExternalMusic(scene.hasAmbienceAudio)
             val updated = state.copy(
+                activeRadioStation = null,
+                externalMusicDetected = markExternalDetected,
                 audioMode = targetMode,
                 ambienceVolume = if (targetMode == AudioMode.AMBIENCE_ONLY) {
                     state.ambienceVolume.coerceAtLeast(0.2f)
@@ -580,6 +622,141 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
             updated
         }
         if (toastMessage != null) {
+            scheduleToastClear()
+        }
+    }
+
+    private fun handleAutoDetectedExternalMusic() {
+        val current = _uiState.value
+        if (current.currentScene == null) return
+        if (!current.musicActive && current.activeRadioStation == null) return
+        prepareForExternalMusic(
+            toastMessage = externalAutoMutedToastText,
+            markExternalDetected = true
+        )
+    }
+
+    private fun handleRadioPlaybackError() {
+        _uiState.update { state ->
+            val scene = state.currentScene ?: return@update state
+            val cleared = state.copy(
+                activeRadioStation = null,
+                sceneToastText = radioErrorToastText
+            )
+            val fallbackTrack = cleared.activeMusicTrack
+            if (scene.hasMusic && fallbackTrack != null &&
+                (cleared.audioMode == AudioMode.MUSIC_ONLY || cleared.audioMode == AudioMode.BOTH)
+            ) {
+                externalAudioMonitor.markOwnMusicTransition()
+                playerEngine.switchMusicTrack(fallbackTrack, cleared)
+                cleared
+            } else {
+                val resolved = AudioMixCalculator.resolveModeForScene(
+                    requested = cleared.audioMode,
+                    hasAmbience = scene.hasAmbienceAudio,
+                    hasMusic = scene.hasMusic
+                )
+                val updated = cleared.copy(audioMode = resolved)
+                playerEngine.applyPlaybackAndVolumes(updated)
+                updated
+            }
+        }
+        scheduleToastClear()
+    }
+
+    fun openRadioSearchDefaults() {
+        val current = _uiState.value
+        if (current.radioSearchResults.isEmpty() && !current.radioSearchLoading) {
+            val genre = RadioBrowserRepository.suggestedGenreForCategory(
+                current.currentScene?.categoryId.orEmpty()
+            )
+            searchRadioStations(genre)
+        }
+    }
+
+    fun searchRadioStations(query: String) {
+        radioSearchJob?.cancel()
+        val trimmed = query.trim()
+        _uiState.update {
+            it.copy(
+                radioSearchQuery = query,
+                radioSearchLoading = true,
+                radioSearchError = false
+            )
+        }
+        radioSearchJob = viewModelScope.launch {
+            val result = RadioBrowserRepository.searchStations(trimmed)
+            result.onSuccess { stations ->
+                _uiState.update {
+                    it.copy(
+                        radioSearchResults = stations,
+                        radioSearchLoading = false,
+                        radioSearchError = false
+                    )
+                }
+            }.onFailure {
+                _uiState.update {
+                    it.copy(
+                        radioSearchResults = emptyList(),
+                        radioSearchLoading = false,
+                        radioSearchError = true
+                    )
+                }
+            }
+        }
+    }
+
+    fun selectRadioStation(station: RadioStation, playingToast: String? = null) {
+        externalAudioMonitor.markOwnMusicTransition()
+        _uiState.update { state ->
+            val scene = state.currentScene ?: return@update state
+            val nextMode = if (state.audioMode == AudioMode.SILENT || state.audioMode == AudioMode.AMBIENCE_ONLY) {
+                if (scene.hasAmbienceAudio) AudioMode.BOTH else AudioMode.MUSIC_ONLY
+            } else {
+                state.audioMode
+            }
+            val updated = state.copy(
+                activeRadioStation = station,
+                externalMusicDetected = false,
+                audioMode = nextMode,
+                musicVolume = state.musicVolume.coerceAtLeast(0.35f),
+                isPlaying = true,
+                sceneToastText = playingToast ?: state.sceneToastText
+            )
+            playerEngine.playRadioStation(station, updated)
+            updated
+        }
+        if (playingToast != null) {
+            scheduleToastClear()
+        }
+        restartSlideshowLoopIfActive()
+    }
+
+    fun stopRadioStation(stoppedToast: String? = null) {
+        externalAudioMonitor.markOwnMusicTransition()
+        _uiState.update { state ->
+            val scene = state.currentScene ?: return@update state
+            val cleared = state.copy(
+                activeRadioStation = null,
+                externalMusicDetected = false,
+                sceneToastText = stoppedToast ?: state.sceneToastText
+            )
+            val fallbackTrack = cleared.activeMusicTrack
+            if (scene.hasMusic && fallbackTrack != null) {
+                playerEngine.switchMusicTrack(fallbackTrack, cleared)
+                cleared
+            } else {
+                val resolved = AudioMixCalculator.resolveModeForScene(
+                    requested = cleared.audioMode,
+                    hasAmbience = scene.hasAmbienceAudio,
+                    hasMusic = false
+                )
+                val updated = cleared.copy(audioMode = resolved)
+                playerEngine.applyPlaybackAndVolumes(updated)
+                updated
+            }
+        }
+        if (stoppedToast != null) {
             scheduleToastClear()
         }
     }
@@ -613,15 +790,20 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
     }
 
     fun setAudioMode(requested: AudioMode) {
+        val enablingMusic = requested == AudioMode.MUSIC_ONLY || requested == AudioMode.BOTH
+        if (enablingMusic) {
+            externalAudioMonitor.markOwnMusicTransition()
+        }
         _uiState.update { state ->
             val scene = state.currentScene ?: return@update state
             val resolved = AudioMixCalculator.resolveModeForScene(
                 requested = requested,
                 hasAmbience = scene.hasAmbienceAudio,
-                hasMusic = scene.hasMusic
+                hasMusic = state.hasAnyMusicSource
             )
             val updated = state.copy(
                 audioMode = resolved,
+                externalMusicDetected = if (enablingMusic) false else state.externalMusicDetected,
                 ambienceVolume = if (resolved == AudioMode.AMBIENCE_ONLY || resolved == AudioMode.BOTH) {
                     state.ambienceVolume.coerceAtLeast(0.2f)
                 } else {
@@ -647,7 +829,7 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
                     } else {
                         prefs.preferredAmbienceVolume
                     },
-                    preferredMusicVolume = if (scene.hasMusic) {
+                    preferredMusicVolume = if (state.hasAnyMusicSource) {
                         state.musicVolume.coerceIn(0f, 1f)
                     } else {
                         prefs.preferredMusicVolume
@@ -702,7 +884,7 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
     fun adjustMusicVolume(delta: Float) {
         _uiState.update { state ->
             val scene = state.currentScene ?: return@update state
-            if (!scene.hasMusic) return@update state
+            if (!state.hasAnyMusicSource) return@update state
 
             val newVol = AudioMixCalculator.stepChannelVolume(
                 currentVolume = state.musicVolume,
@@ -716,12 +898,16 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
                 newVol > 0f && state.audioMode == AudioMode.AMBIENCE_ONLY -> AudioMode.BOTH
                 else -> state.audioMode
             }
+            if (newVol > 0f && !state.musicActive) {
+                externalAudioMonitor.markOwnMusicTransition()
+            }
             val updated = state.copy(
                 musicVolume = newVol,
+                externalMusicDetected = if (newVol > 0f) false else state.externalMusicDetected,
                 audioMode = AudioMixCalculator.resolveModeForScene(
                     nextMode,
                     scene.hasAmbienceAudio,
-                    scene.hasMusic
+                    state.hasAnyMusicSource
                 )
             )
             playerEngine.applyPlaybackAndVolumes(updated)
@@ -729,7 +915,7 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
         }
         val state = _uiState.value
         val scene = state.currentScene
-        if (scene != null && scene.hasMusic) {
+        if (scene != null && state.hasAnyMusicSource) {
             updateAndSavePrefs { prefs ->
                 prefs.copy(
                     preferredAudioMode = state.audioMode,
@@ -753,6 +939,7 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
     }
 
     fun selectMusicTrack(index: Int) {
+        externalAudioMonitor.markOwnMusicTransition()
         _uiState.update { state ->
             val scene = state.currentScene ?: return@update state
             if (index !in scene.musicTracks.indices) return@update state
@@ -767,6 +954,8 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
             }
             val updated = state.copy(
                 selectedMusicIndex = index,
+                activeRadioStation = null,
+                externalMusicDetected = false,
                 audioMode = nextMode,
                 isPlaying = true,
                 musicVolume = state.musicVolume.coerceAtLeast(0.25f)
@@ -778,6 +967,7 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
     }
 
     private fun stepMusicTrack(delta: Int) {
+        externalAudioMonitor.markOwnMusicTransition()
         _uiState.update { state ->
             val scene = state.currentScene ?: return@update state
             if (scene.musicTracks.size <= 1) return@update state
@@ -797,6 +987,8 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
             }
             val updated = state.copy(
                 selectedMusicIndex = nextIdx,
+                activeRadioStation = null,
+                externalMusicDetected = false,
                 audioMode = nextMode,
                 isPlaying = true,
                 musicVolume = state.musicVolume.coerceAtLeast(0.25f)
@@ -810,7 +1002,7 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
     fun toggleMusicPlayPause() {
         _uiState.update { state ->
             val scene = state.currentScene ?: return@update state
-            if (!scene.hasMusic) return@update state
+            if (!state.hasAnyMusicSource) return@update state
 
             val nextMode = if (!state.isPlaying) {
                 if (state.musicActive) {
@@ -819,21 +1011,25 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
                     AudioMixCalculator.toggleMusicInMode(
                         current = state.audioMode,
                         hasAmbience = scene.hasAmbienceAudio,
-                        hasMusic = scene.hasMusic
+                        hasMusic = state.hasAnyMusicSource
                     )
                 }
             } else {
                 AudioMixCalculator.toggleMusicInMode(
                     current = state.audioMode,
                     hasAmbience = scene.hasAmbienceAudio,
-                    hasMusic = scene.hasMusic
+                    hasMusic = state.hasAnyMusicSource
                 )
             }
 
             val musicWillBeActive = nextMode == AudioMode.MUSIC_ONLY || nextMode == AudioMode.BOTH
+            if (musicWillBeActive) {
+                externalAudioMonitor.markOwnMusicTransition()
+            }
             val updated = state.copy(
                 isPlaying = if (!state.isPlaying) true else state.isPlaying,
                 audioMode = nextMode,
+                externalMusicDetected = if (musicWillBeActive) false else state.externalMusicDetected,
                 musicVolume = if (musicWillBeActive) state.musicVolume.coerceAtLeast(0.25f) else state.musicVolume
             )
             playerEngine.applyPlaybackAndVolumes(updated)
@@ -958,6 +1154,19 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
     }
 
     fun onAppResume() {
+        val currentBeforeResume = _uiState.value
+        if (currentBeforeResume.currentScene != null && externalAudioMonitor.isExternalMusicActiveWhilePaused()) {
+            if (currentBeforeResume.musicActive || currentBeforeResume.activeRadioStation != null) {
+                prepareForExternalMusic(
+                    toastMessage = externalAutoMutedToastText,
+                    markExternalDetected = true
+                )
+            } else {
+                _uiState.update { it.copy(externalMusicDetected = true) }
+            }
+        } else if (currentBeforeResume.musicActive && currentBeforeResume.isPlaying) {
+            externalAudioMonitor.markOwnMusicTransition()
+        }
         playerEngine.onResume(_uiState.value)
         restartSlideshowLoopIfActive()
         refreshRemoteCatalog()
@@ -1115,6 +1324,8 @@ class AmbienceViewModel(application: Application) : AndroidViewModel(application
 
     override fun onCleared() {
         super.onCleared()
+        radioSearchJob?.cancel()
+        externalAudioMonitor.release()
         playerEngine.release()
         donationBillingManager.destroy()
     }
